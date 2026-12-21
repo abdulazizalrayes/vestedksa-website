@@ -21,6 +21,8 @@ const RATE_LIMIT_WINDOW_MS = 60 * 1000;
 const RATE_LIMIT_MAX_REQUESTS = 8;
 const RATE_LIMIT_MAX_KEYS = 1000;
 const CONTACT_SERVICE_IDS = {
+  vendor: "vendor-registration-procurement-readiness",
+  launch: "market-entry-planning",
   formation: "company-formation-setup",
   operations: "managed-local-operations",
   hr: "hr-payroll-saudization",
@@ -416,6 +418,7 @@ module.exports = async function handler(req, res) {
 
     json(res, 200, {
       ok: true,
+      mailAccepted: true,
       message: "Thank you for reaching out. We'll be in touch within 24 hours.",
     });
   } catch (error) {

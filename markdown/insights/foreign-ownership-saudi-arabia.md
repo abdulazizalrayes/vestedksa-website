@@ -48,7 +48,7 @@ For most international companies, the best answer is not simply "own 100% or use
 This guide is general information, not legal or tax advice. Confirm activity-specific requirements with the relevant Saudi authority or professional adviser before making filing decisions.
 Planning a Saudi entity or operating presence?
 [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
-[Talk to Vested KSA](https://vestedksa.com/contact)
+[Discuss these requirements](https://vestedksa.com/contact?service=formation)
 
 ## Public Page Resources
 
@@ -58,7 +58,7 @@ Planning a Saudi entity or operating presence?
 - [Invest Saudi - Investor Services Overview](https://eservices.misa.gov.sa/en/investorServicesOverview)
 - [Ministry of Commerce - Establish a limited liability company](https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=99)
 - [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
-- [Talk to Vested KSA](https://vestedksa.com/contact)
+- [Discuss these requirements](https://vestedksa.com/contact?service=formation)
 
 ## Public Structured Data
 

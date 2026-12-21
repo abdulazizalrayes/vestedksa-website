@@ -49,7 +49,7 @@ The strongest finance setup is boring in the best way: one tax owner, one clean 
 This guide is general information, not legal or tax advice. Confirm company-specific tax treatment with ZATCA, a licensed tax adviser, or another qualified professional.
 Need a Saudi finance and tax readiness plan?
 [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
-[Talk to Vested KSA](https://vestedksa.com/contact)
+[Discuss these requirements](https://vestedksa.com/contact?service=finance)
 
 ## Public Page Resources
 
@@ -59,7 +59,7 @@ Need a Saudi finance and tax readiness plan?
 - [ZATCA - VAT Journey](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/tax-journey.aspx)
 - [ZATCA - Zakat Journey](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/zakat-journey.aspx)
 - [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
-- [Talk to Vested KSA](https://vestedksa.com/contact)
+- [Discuss these requirements](https://vestedksa.com/contact?service=finance)
 
 ## Public Structured Data
 

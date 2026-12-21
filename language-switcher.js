@@ -21,17 +21,23 @@
   }
 
   function localeHref(locale) {
-    if (locale === 'en') {
-      if (currentLocale !== 'en') return '/';
-      return currentPath || '/';
+    const root = locale === 'en' ? '' : '/' + locale;
+    if (/^\/(?:ar\/|zh\/)?contact$/.test(currentPath)) {
+      const choice = document.querySelector('#service');
+      const service = choice?.value;
+      return root + '/contact' + (service ? '?service=' + encodeURIComponent(service) : '');
     }
-    return `/${locale}`;
+    if (/^\/(?:ar|zh)?$/.test(currentPath)) {
+      const anchors = ['#paths','#market-entry','#suppliers','#operations','#services','#governance','#faq','#contact'];
+      return (root || '/') + (anchors.includes(location.hash) ? location.hash : '');
+    }
+    return locale === 'en' ? currentPath : root;
   }
 
   function buildSwitcher(context) {
     const switcher = document.createElement('div');
     switcher.className = `vested-language-switcher vested-language-switcher--${context}`;
-    switcher.setAttribute('aria-label', 'Language selector');
+    switcher.setAttribute('aria-label', { en: 'Language', ar: 'اللغة', zh: '语言' }[currentLocale]);
 
     Object.keys(localeMeta).forEach((locale) => {
       const link = document.createElement('a');
@@ -45,7 +51,12 @@
         link.classList.add('is-active');
         link.setAttribute('aria-current', 'page');
       }
+      const refresh = () => { link.href = localeHref(locale); };
+      window.addEventListener('hashchange', refresh);
+      window.addEventListener('pageshow', refresh);
+      document.querySelector('#service')?.addEventListener('change', refresh);
       link.addEventListener('click', () => {
+        refresh();
         reportEvent('language_switch_click', {
           from_locale: currentLocale,
           to_locale: locale,
@@ -59,9 +70,10 @@
   }
 
   function trackGlobalConversionLinks() {
-    document.querySelectorAll('a[href^="mailto:"], a[href="/contact"], a[href="/contact/"], a[href$="ksa-entry-checklist.txt"], a[download]').forEach((link) => {
+    document.querySelectorAll('a[href^="mailto:"], a[href="/contact"], a[href="/contact/"], a[href^="/contact?service="], a[href="/ar/contact"], a[href="/zh/contact"], a[href^="/ar/contact?service="], a[href^="/zh/contact?service="], a[href$="ksa-entry-checklist.txt"], a[download]').forEach((link) => {
       if (link.dataset.vestedTracked === 'true') return;
       link.dataset.vestedTracked = 'true';
+      if (link.classList.contains('vested-language-link')) return;
       link.addEventListener('click', () => {
         const href = link.getAttribute('href') || '';
         const isEmail = href.startsWith('mailto:');

@@ -44,7 +44,7 @@ A Saudi HR plan should connect business needs and regulatory readiness. Start wi
 This guide is general information, not legal advice. Nitaqat requirements vary by activity and workforce size; verify current requirements in Qiwa or with qualified HR/legal advisers.
 Need a Saudi workforce readiness plan?
 [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
-[Talk to Vested KSA](https://vestedksa.com/contact)
+[Discuss these requirements](https://vestedksa.com/contact?service=hr)
 
 ## Public Page Resources
 
@@ -53,7 +53,7 @@ Need a Saudi workforce readiness plan?
 - [Qiwa - What is Nitaqat and how is it calculated?](https://www.qiwa.sa/en/business-owners/manage-establishment/what-nitaqat-and-how-it-calculated)
 - [Qiwa - Nitaqat Calculator](https://www.qiwa.sa/en/tools-and-calculators/nitaqat-calculator)
 - [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
-- [Talk to Vested KSA](https://vestedksa.com/contact)
+- [Discuss these requirements](https://vestedksa.com/contact?service=hr)
 
 ## Public Structured Data
 

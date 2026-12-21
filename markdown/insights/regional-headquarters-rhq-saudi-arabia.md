@@ -47,7 +47,7 @@ RHQ can be powerful when it matches a genuine regional operating mandate. Before
 This guide is general information, not legal or tax advice. Confirm RHQ eligibility and obligations with MISA, ZATCA, and qualified advisers before filing.
 Considering an RHQ or Saudi regional operating base?
 [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
-[Talk to Vested KSA](https://vestedksa.com/contact)
+[Discuss these requirements](https://vestedksa.com/contact?service=launch)
 
 ## Public Page Resources
 
@@ -57,7 +57,7 @@ Considering an RHQ or Saudi regional operating base?
 - [MISA Investor Guide 2026 - RHQ registration requirements](https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf)
 - [Invest Saudi - Investor Services Overview](https://eservices.misa.gov.sa/en/investorServicesOverview)
 - [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
-- [Talk to Vested KSA](https://vestedksa.com/contact)
+- [Discuss these requirements](https://vestedksa.com/contact?service=launch)
 
 ## Public Structured Data
 

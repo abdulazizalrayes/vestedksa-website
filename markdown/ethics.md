@@ -1,6 +1,6 @@
 ---
 title: "Ethics & Governance | Vested KSA"
-description: "Vested KSA operates with international-standard governance. We are transparent, ethical, and auditable. Trust is built on clear policies and consistent action."
+description: "How Vested KSA coordinates approvals, documents decisions and responds to business due diligence requests."
 canonical: "https://vestedksa.com/ethics"
 language: "en"
 content_signal: "search=yes, ai-input=yes, ai-train=no"
@@ -11,7 +11,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/ethics"},{"
 ---
 
 # Ethics & Governance | Vested KSA
-> Vested KSA operates with international-standard governance. We are transparent, ethical, and auditable. Trust is built on clear policies and consistent action.
+> How Vested KSA coordinates approvals, documents decisions and responds to business due diligence requests.
 ## Page Metadata
 - Canonical: https://vestedksa.com/ethics
 - Language: en
@@ -23,23 +23,16 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/ethics"},{"
 ## Ethics & Governance.
 How we operate. What we stand for. The standards we hold ourselves to.
 ### Our Governance Framework
-Vested operates with internationally aligned governance. Every process is documented, every transaction is auditable, and every client engagement is held to the highest ethical standards. We understand that international companies entering Saudi Arabia need more than good intentions, they need proof. That's why we build trust through transparency, clear policies, and rigorous compliance.
+Before work starts, we agree on responsibilities, approval limits and the records your team needs to review.
 #### Why This Matters
-International companies, especially those from the EU and North America, conduct due diligence on their partners. You need to know who you're working with, what standards they operate under, and what happens if something goes wrong. We don't ask you to trust us blindly. We provide documentation, audit reports, references, and full transparency into our operations.
-Our governance isn't theoretical, it's operational. Every team member is trained on compliance. Every transaction is logged. Every client relationship is documented. This isn't bureaucracy; it's professionalism at scale.
-#### What You Get
-- Full commercial registration and business license
-- Audited financial statements (available upon request)
-- ISO-aligned compliance certifications
-- Clear conflict-of-interest policies
-- Documented security and data protection protocols
-- Anti-bribery and anti-corruption commitment
-- Client references and due diligence documentation
-- Quarterly compliance reports to clients
+When you delegate local work, your team needs to know who can act, which decisions stay with headquarters and where to raise concerns.
+For example, your local coordinator can collect supplier quotations while your finance director retains the decision to approve spending.
+#### Due diligence requests
+Send your due diligence checklist to hello@vestedksa.com. We will confirm which records are available and any confidentiality conditions before sharing.
 ### Code of Conduct
 Our code of conduct applies to every employee, contractor, and partner. It's non-negotiable.
 #### Anti-Bribery & Anti-Corruption
-We comply with the UK Bribery Act, US FCPA, and Saudi anti-corruption laws. No bribes. No facilitation payments. No circumventing rules. If it's not clean, we don't do it.
+We prohibit bribery and facilitation payments. Raise any request to bypass an approval process with the engagement lead.
 #### Conflict of Interest
 We disclose all potential conflicts. If a team member has a financial interest in a decision, they recuse themselves. We document everything.
 #### Fair Dealing
@@ -57,22 +50,22 @@ Your money is yours. We are custodians, not owners. Here's how we protect it.
 Client funds are held in segregated bank accounts, separate from Vested's operational accounts. In the event of insolvency (which won't happen, but hypothetically), client funds are protected.
 #### Monthly Reporting
 Every client receives a monthly statement showing all deposits, expenses, transactions, and balances. You always know where your money is.
-#### Annual Audits
-Our financial statements are audited annually by SOCPA-approved auditors. The results are available to clients upon request.
+#### Financial review
+Specify the reporting period and evidence your procurement team needs.
 #### Clear Fee Structure
 All fees are quoted upfront and in writing. No surprise charges. No "miscellaneous" line items. What we quote is what you pay.
 ### Compliance Framework
 We operate under Saudi law, international best practices, and client contractual requirements. Compliance isn't optional, it's foundational.
 #### Saudi Regulatory Compliance
-We comply with all Saudi regulators: the Ministry of Investment (MISA), the Zakat, Tax & Customs Authority (ZATCA), the Ministry of Human Resources, and the General Organization for Social Insurance (GOSI). Our legal team monitors regulatory changes continuously.
+We identify filing requirements for the agreed activities, coordinate applications and track response dates. Licensed advisers address legal questions. Approval rests with the relevant authority.
 #### International Standards
-We align with ISO 27001 (information security), GDPR principles (data protection), and international anti-money laundering standards. If your company operates globally, we ensure your Saudi operations meet your global compliance standards.
+Share your organisation’s policies before the engagement so we can identify applicable controls, evidence requirements and gaps.
 #### AML & KYC Procedures
 We conduct Anti-Money Laundering and Know-Your-Customer checks on all clients and partners. We maintain transaction records. We report suspicious activity when required by law.
 #### Data Protection & Privacy
-We protect client data using industry-standard encryption and access controls. We comply with GDPR, PDPA (Saudi), and other data protection laws. We conduct regular security audits.
-#### Regular Internal Audits
-Our compliance team conducts quarterly internal audits of operations, finances, and processes. Issues are documented and resolved. Findings are shared with clients upon request.
+Agree on authorised recipients and a suitable channel before sharing confidential files. Keep identity documents and banking records out of the general contact form.
+#### Review schedule
+Agree review frequency, scope and reporting responsibilities in the engagement terms.
 ### We Welcome Due Diligence
 If you're a serious company considering engaging with us, we encourage you to vet us thoroughly. We provide everything you need to make an informed decision.
 We provide prospective clients with the due-diligence materials that can be shared for their engagement, including company identity records, governance policies, operating controls, and reference materials where confidentiality permits. Ask. We'll route the right evidence through the right process.
@@ -80,14 +73,13 @@ We provide prospective clients with the due-diligence materials that can be shar
 - Commercial registration and business license (CR)
 - Audit, insurance, or certification records where applicable to the engagement
 - Registration or good-standing evidence that can be shared through due-diligence channels
-- Client references or anonymized engagement summaries where confidentiality permits
 - Detailed organizational chart and key personnel backgrounds
 - Available ISO or equivalent compliance materials, if applicable
 - Security and data protection policies
 - Anti-bribery and conflict-of-interest policies
 - Client service level agreement templates
 #### How to Conduct Due Diligence
-Email hello@vestedksa.com with your due diligence request. Include what information you need and your timeline. We'll respond within 24 hours. We treat your due diligence seriously, not as an obstacle, but as validation that you're making the right choice.
+Email hello@vestedksa.com with the records you need and your deadline. We will confirm availability and the process for sharing them.
 [Download the partner due-diligence request list →](https://vestedksa.com/ksa-due-diligence-request-list.txt)
 ### What Clients Receive
 Transparency is built into our operations. Here's what you get, every month.
@@ -122,7 +114,7 @@ Need a special report for your board or auditors? We provide it. Transparency is
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ethics & Governance",
-  "description": "Vested KSA operates with international-standard governance. We are transparent, ethical, and auditable. Trust is built on clear policies and consistent action.",
+  "description": "How Vested KSA coordinates approvals, documents decisions and responds to business due diligence requests.",
   "url": "https://vestedksa.com/ethics",
   "publisher": {
     "@id": "https://vestedksa.com/#organization"

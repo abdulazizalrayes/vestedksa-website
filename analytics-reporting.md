@@ -9,16 +9,12 @@ Monthly review owner: Vested KSA marketing/operations
 3. Which languages are being used or requested?
 4. Where do visitors leave before contacting Vested KSA?
 
-## GA4 Key Events
+## Sales outcomes
+Count distinct, verified company inquiries in the sales record. Qualify only after confirming a Saudi milestone, responsible contact, timing and commercial fit. Track meetings held, scoped opportunities, proposals and wins separately. Exclude QA and duplicates.
 
-Mark these events as key events in GA4 Admin:
+The revised lead_form_submit signals SMTP acceptance only. Earlier client successes can include filtered submissions. Keep language switches, downloads, email, phone and WhatsApp clicks diagnostic. Never add overlapping CTA events together.
 
-- `lead_form_submit`
-- `email_click`
-- `checklist_download_click`
-- `language_switch_click`
-
-Track as supporting events:
+Supporting events
 
 - `lead_form_start`
 - `lead_cta_click`
@@ -85,3 +81,7 @@ npx vercel logs --project project-ivd9v --environment production --since 1h --qu
 The report counts discovery, A2A messages, good/maybe/not-fit outcomes, inquiry preparations, non-fit routes, errors, selected skills, and broad agent classes. It ignores raw Vercel envelope fields and excludes validation probes by default. Use `npm run --silent report:agent-funnel -- --json` for structured output. Do not treat request counts as unique people or companies.
 
 For durable trend reporting, configure `GA4_API_SECRET` on the Vested Vercel production project after owner approval. The server telemetry then sends the same allowlisted dimensions to Vested GA4 property `529693438` through Measurement Protocol with non-personalized ads enabled. Never reuse another company's GA4 secret or measurement ID.
+
+## Three-language sales review
+
+Group home interactions by page_locale and service_path_select (market-entry, suppliers, operations). Match the corresponding inquiry service values (launch, vendor, operations). Keep combined requests separate until Sales identifies the primary need. Preserve secondary needs in the sales record without double-counting the company. Compare verified inquiries, qualified conversations, meetings and proposals. No click, download or browser event alone proves receipt.
