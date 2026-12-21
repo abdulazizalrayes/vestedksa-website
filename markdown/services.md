@@ -22,12 +22,13 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 ## Main Content
 ## Our services.
 End-to-end operational support for international companies in Saudi Arabia. One partner. Every function covered.
-We handle everything that isn't your core business: formation, people, finance, legal, workspace, and day-to-day operations. You focus on growth. We handle the rest.
+We handle the administrative work behind your Saudi business, from formation and hiring to invoice checks and local follow-up. Start with one task or agree on ongoing support.
 Every engagement is tailored to your needs. Build a fully dedicated in-house team through Vested, or access our services on demand as your business requires. You choose the model, we deliver the execution.
-#### The Advantage of Scale
-Because we manage operations for dozens of companies across Saudi Arabia, we've built deep relationships with service providers, landlords, government liaisons, auditors, and vendors.
+#### How we compare suppliers
+We compare local suppliers against the same scope, delivery date and approval criteria.
 From office leases and staff accommodation to legal services, insurance, and government processing, we coordinate vendor selection with clear scopes, comparable quotes, and transparent approval records so clients can make informed local decisions.
 #### Company Formation & Setup
+[Discuss this service →](https://vestedksa.com/contact?service=formation)
 ##### What we do
 MISA licensing, Commercial Registration (CR), foreign-owned entity structuring (LLC, branch, representative office), Articles of Association, Memorandum of Association, Chamber of Commerce registration, and municipal licensing. We navigate every regulatory requirement to get your legal entity live.
 ##### How we do it
@@ -36,38 +37,44 @@ Timeline varies by activity, documents, approvals, and banking
 ##### What's included
 Initial regulatory assessment and entity structure recommendation, all MISA licensing and CR documentation preparation and filing, Articles and Memorandum of Association drafting, Chamber of Commerce registration and municipal licensing, government liaison and follow-ups, document management and filing archive, post-formation compliance checklist.
 #### Full Operational Outsourcing
+[Discuss this service →](https://vestedksa.com/contact?service=operations)
 ##### What we do
 Complete non-core operations management: admin, procurement, vendor management, logistics coordination, facility management, mail handling, and government relations (PRO services). We become the backbone that keeps your operation running smoothly.
 ##### Why it matters
-Eliminate the need to build an operations team from scratch. We become your back office on day one, handling everything from vendor negotiations to regulatory reporting, so your core team stays focused on business development.
+Your team can keep its focus on customers while we manage agreed tasks such as supplier comparisons, document follow-up and local reporting.
 ##### How it works
-You get a dedicated operations manager as your single point of contact. Monthly reporting and SLA-backed service levels ensure accountability and transparency. From daily admin to annual compliance, we've got it covered.
+Agree on a local contact, review schedule and approval limits. We report outstanding actions and escalate decisions to your team.
 #### People & HR
+[Discuss this service →](https://vestedksa.com/contact?service=hr)
 ##### What we do
 Recruitment, employment contracts, payroll processing, GOSI registration, Saudization compliance, annual leave management, end-of-service calculations, employee accommodation, transportation, work permits and visas (iqama processing). Every aspect of your workforce, fully managed.
 ##### Why it matters
-Saudi labor law is specific and strictly enforced. We ensure full compliance while handling every detail of your workforce, so you avoid costly violations and your team stays focused on delivering results.
+We flag gaps in employee records and coordinate follow-up with your HR team. Questions requiring legal interpretation go to qualified counsel.
 **Compliance Coverage:** Saudization ratios, Nitaqat system status, WPS (Wage Protection System) compliance, and ongoing labor law updates.
 #### Accounting & Finance
+[Discuss this service →](https://vestedksa.com/contact?service=finance)
 ##### What we do
 Bookkeeping, financial reporting, VAT filing, Zakat returns, invoicing, accounts payable/receivable, payroll accounting, audit preparation, and liaison with SOCPA-approved auditors. Accounting software setup and management included.
 ##### Standards
 All financial operations comply with IFRS and SOCPA standards. Your financials are audit-ready from day one.
 ##### Reporting
 Monthly financial statements, quarterly reviews, and annual audit-ready packages delivered on schedule. We integrate with ZAKAT and GAZT systems for seamless compliance reporting.
-#### Legal & Compliance
+#### Legal & compliance coordination
+[Discuss this service →](https://vestedksa.com/contact?service=legal)
 ##### What we do
-Legal entity structuring advice, regulatory compliance monitoring, contract review, employment law guidance, commercial dispute advisory, intellectual property registration, anti-money laundering (AML) compliance, and data protection advisory.
+We organise registration documents, track submissions and renewal dates, and follow up on outstanding requirements. For questions about contracts, employment or company structure, we coordinate with licensed counsel.
 ##### Governance
-We operate with internationally aligned governance frameworks: documented processes, clear accountability, and audit trails. Every decision is documented and traceable.
+We agree who can approve each step, record the documents submitted and flag decisions that need your sign-off.
 ##### Partners
-We work with approved legal firms and auditors across Saudi Arabia, providing you with access to expertise without the overhead of building your own legal team.
+Legal advice and formal opinions come from qualified professionals. The relevant authority decides whether to grant a licence or approval.
 #### Workspace & Facilities
+[Discuss this service →](https://vestedksa.com/contact?service=workspace)
 ##### What we do
 Office search and selection, fit-out and furnishing, IT infrastructure setup, reception and admin staffing, maintenance and facility management, executive accommodation, airport transfers, and transportation coordination.
 ##### Flexibility
 From serviced offices to full custom buildouts, we match your workspace to your stage and budget. Whether you're scaling up or establishing your first Saudi location, we find and manage the right space.
 #### Support Services & Logistics
+[Discuss this service →](https://vestedksa.com/contact?service=logistics)
 ##### Office Management & Facilities
 Office cleaning and maintenance, utility management (electricity, water, telecom), office consumables and supplies, mail and courier handling, and day-to-day operational support to keep your workspace running seamlessly.
 ##### Executive Hospitality & Transportation
@@ -75,18 +82,19 @@ Meet and greet services for visiting executives at the airport, ground transport
 ##### Visa & Government Services
 Work visa and iqama processing, visit visa coordination, Chamber of Commerce document attestation, ministry attestations, and all government-related paperwork and follow-ups handled on your behalf.
 ##### Specialized Registrations
-Depending on your industry, we handle registrations with SFDA (Saudi Food and Drug Authority), CITC (Communications, Space and Technology Commission), SASO (Saudi Standards, Metrology and Quality Organization), customs clearance setup, and any other sector-specific regulatory body. We identify what's required for your business and ensure every registration is completed accurately and on time.
+We check which sector registrations need attention, coordinate supporting records and track the application through the authority’s decision.
 ##### Additional Support
 Translation and document legalization, Saudization advisory and Nitaqat management, insurance procurement (medical, vehicle, property), bank account opening coordination, and any operational requirement unique to your business. If it's non-core, we handle it.
 #### Vendor Registration & Market Access
+[Discuss this service →](https://vestedksa.com/contact?service=vendor)
 ##### What we do
-We register your company as an approved vendor with Saudi Arabia's largest enterprises and government-backed entities. This opens the door to procurement opportunities, tender participation, and direct business relationships with the organizations driving the Kingdom's economic transformation.
+We prepare your supplier file, identify gaps and coordinate submission with your team. Each buyer decides whether to approve a supplier.
 ##### Key Registrations
 Saudi Aramco vendor registration, SABIC supplier qualification, PIF (Public Investment Fund) portfolio companies including Diriyah Gate, Red Sea Global, Qiddiya, ROSHN, and others. Telecom operators (STC, Mobily, Zain), NEOM, and other giga-project procurement platforms. We manage the full application process, documentation, qualification requirements, and follow-ups.
 ##### Why it matters
-Vendor registration with major Saudi entities can take months and requires deep knowledge of each organization's qualification criteria. We handle the entire process so you can start bidding on contracts and building relationships from day one. Many of our clients have secured their first Saudi contract within months of registration.
+A mismatch between the bank letter and the registered company name can hold up a submission. We flag inconsistencies and assign each correction to a named owner.
 ##### Government Procurement
-Registration with Etimad (the national government procurement platform), Ministry of Finance vendor qualification, and other public sector procurement systems. We ensure your company meets all eligibility requirements and is positioned to participate in government tenders.
+Registration with Etimad (the national government procurement platform), Ministry of Finance vendor qualification, and other public sector procurement systems. We help identify eligibility questions for the relevant procurement team.
 ### How Engagement Works
 ##### Consultation
 We understand your business, goals, and timeline. No cookie-cutter approach, just a real conversation about what you need.
@@ -102,6 +110,14 @@ Questions? Reach out: [hello@vestedksa.com](mailto:hello@vestedksa.com)
 
 ### Links
 
+- [Discuss this service →](https://vestedksa.com/contact?service=formation)
+- [Discuss this service →](https://vestedksa.com/contact?service=operations)
+- [Discuss this service →](https://vestedksa.com/contact?service=hr)
+- [Discuss this service →](https://vestedksa.com/contact?service=finance)
+- [Discuss this service →](https://vestedksa.com/contact?service=legal)
+- [Discuss this service →](https://vestedksa.com/contact?service=workspace)
+- [Discuss this service →](https://vestedksa.com/contact?service=logistics)
+- [Discuss this service →](https://vestedksa.com/contact?service=vendor)
 - [Get a custom proposal →](https://vestedksa.com/contact)
 - [hello@vestedksa.com](mailto:hello@vestedksa.com)
 
@@ -251,7 +267,7 @@ Questions? Reach out: [hello@vestedksa.com](mailto:hello@vestedksa.com)
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Accounting & Finance",
-  "description": "Bookkeeping, financial reporting, VAT filing, audit preparation, and IFRS/SOCPA compliant accounting services",
+  "description": "Bookkeeping, financial reporting, tax filing coordination and preparation for audit",
   "provider": {
     "@id": "https://vestedksa.com/#organization"
   },
@@ -268,8 +284,8 @@ Questions? Reach out: [hello@vestedksa.com](mailto:hello@vestedksa.com)
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Legal & Compliance",
-  "description": "Entity structuring, regulatory compliance, contract review, AML compliance, and intellectual property services",
+  "name": "Legal and compliance coordination",
+  "description": "Registration and renewal tracking, document preparation and coordination with licensed advisers",
   "provider": {
     "@id": "https://vestedksa.com/#organization"
   },

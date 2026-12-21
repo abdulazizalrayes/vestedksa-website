@@ -46,8 +46,8 @@ Vendor registration should begin before the sales team needs it. Companies that 
 - [PIF - Portfolio Companies Supplier Development Program directory](https://www.pif.gov.sa/-/media/project/pif-corporate/pif-corporate-site/private-sector-hub/pdfs/supplier-development-program-initiatives-directory-english.pdf)
 This guide is general information. Buyer requirements change and can be sector-specific; always confirm the current portal, registration process, and documents with the buyer directly.
 Need a Saudi vendor-readiness pack?
-[Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
-[Talk to Vested KSA](https://vestedksa.com/contact)
+[Download the vendor registration pack](https://vestedksa.com/ksa-vendor-registration-pack.txt)
+[Request a vendor review](https://vestedksa.com/contact?service=vendor)
 
 ## Public Page Resources
 
@@ -58,8 +58,8 @@ Need a Saudi vendor-readiness pack?
 - [NEOM - Suppliers portal](https://www.neom.com/en-us/our-business/suppliers)
 - [Red Sea Global - Vendor registration](https://www.redseaglobal.com/en/vendor-registration/)
 - [PIF - Portfolio Companies Supplier Development Program directory](https://www.pif.gov.sa/-/media/project/pif-corporate/pif-corporate-site/private-sector-hub/pdfs/supplier-development-program-initiatives-directory-english.pdf)
-- [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
-- [Talk to Vested KSA](https://vestedksa.com/contact)
+- [Download the vendor registration pack](https://vestedksa.com/ksa-vendor-registration-pack.txt)
+- [Request a vendor review](https://vestedksa.com/contact?service=vendor)
 
 ## Public Structured Data
 

@@ -126,6 +126,20 @@ export const MARKDOWN_ROUTES = [
     "canonical": "https://vestedksa.com/contact"
   },
   {
+    "path": "/ar/contact",
+    "sidecar": "/markdown/ar/contact.md",
+    "direct": "/ar/contact.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/contact"
+  },
+  {
+    "path": "/zh/contact",
+    "sidecar": "/markdown/zh/contact.md",
+    "direct": "/zh/contact.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/contact"
+  },
+  {
     "path": "/privacy",
     "sidecar": "/markdown/privacy.md",
     "direct": "/privacy.md",

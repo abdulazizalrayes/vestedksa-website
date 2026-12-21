@@ -49,7 +49,7 @@ A good Saudi setup plan should combine legal formation and operating design. The
 This guide is general information, not legal or tax advice. Confirm activity-specific requirements with the relevant Saudi authority or professional adviser before making filing decisions.
 Need a setup sequence for your Saudi launch?
 [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
-[Talk to Vested KSA](https://vestedksa.com/contact)
+[Discuss these requirements](https://vestedksa.com/contact?service=formation)
 
 ## Public Page Resources
 
@@ -59,7 +59,7 @@ Need a setup sequence for your Saudi launch?
 - [Ministry of Commerce - Establish a limited liability company](https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=99)
 - [ZATCA - Zakat Journey](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/zakat-journey.aspx)
 - [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
-- [Talk to Vested KSA](https://vestedksa.com/contact)
+- [Discuss these requirements](https://vestedksa.com/contact?service=formation)
 
 ## Public Structured Data
 

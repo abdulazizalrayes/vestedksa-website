@@ -34,7 +34,7 @@ Clear answers to the most common questions about establishing your business in S
 - **VAT is 15%** on most goods and services sold in Saudi Arabia. If your company's annual revenue exceeds 375,000 SAR (about $100,000), you must register for VAT. We handle registration and filing. VAT-registered companies can claim back VAT on business expenses, which often results in a net credit. Zakat (Islamic tax) applies only to Saudi and GCC-owned entities, not foreign companies.
 - **Saudization is a government policy** requiring companies to employ a minimum percentage of Saudi nationals. The Nitaqat system defines compliance levels based on your sector and company size. For example, a software company with 10 employees might need 2-3 Saudi employees; a construction firm might need a different ratio. We manage full Saudization compliance. You hire, we ensure you meet the regulatory requirement. If you don't meet it, there are fines and operational restrictions. We make sure you stay compliant.
 #### Trust & Governance
-- **We provide full documentation upon request.** That includes: commercial registration and business license, audited financial statements (SOCPA approved), compliance certifications, references from existing clients, and detailed governance and conflict-of-interest policies. We encourage due diligence. Email hello@vestedksa.com with what you need, and we'll provide it within 24 hours. The more you vet us, the more confident you'll be.
+- Send your due diligence checklist to hello@vestedksa.com. We will confirm which records are available and any confidentiality conditions before sharing.
 - **A founder.** Every client relationship at Vested is personally led by a founding partner. You don't get shuffled to a junior person or passed around. Your founder partner is your primary point of contact, supported by a dedicated operations team. This ensures continuity, accountability, and a deep understanding of your business.
 ### Still have questions?
 [Get in touch →](https://vestedksa.com/contact)
@@ -138,7 +138,7 @@ Clear answers to the most common questions about establishing your business in S
       "name": "How can we verify Vested's credentials?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We provide full documentation upon request: commercial registration and business license, audited financial statements, compliance certifications, references from existing clients, and detailed governance policies. We encourage due diligence. Email hello@vestedksa.com with what you need."
+        "text": "Send your due diligence checklist to hello@vestedksa.com. We will confirm which records are available and any confidentiality conditions before sharing."
       }
     },
     {

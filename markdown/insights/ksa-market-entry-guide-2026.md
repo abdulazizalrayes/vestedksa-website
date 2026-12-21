@@ -65,7 +65,7 @@ Before hiring or spending locally, define who can approve contracts, payments, s
 This guide is general information, not legal or tax advice. Confirm activity-specific requirements with the relevant Saudi authority or qualified adviser before filing or operating.
 Need a practical launch plan for your company?
 [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
-[Talk to Vested KSA](https://vestedksa.com/contact)
+[Discuss these requirements](https://vestedksa.com/contact?service=launch)
 
 ## Public Page Resources
 
@@ -83,7 +83,7 @@ Need a practical launch plan for your company?
 - [Qiwa - Nitaqat](https://www.qiwa.sa/en/business-owners/manage-establishment/what-nitaqat-and-how-it-calculated)
 - [Aramco - Supplier hub](https://www.aramco.com/en/what-we-do/suppliers)
 - [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
-- [Talk to Vested KSA](https://vestedksa.com/contact)
+- [Discuss these requirements](https://vestedksa.com/contact?service=launch)
 
 ## Public Structured Data
 

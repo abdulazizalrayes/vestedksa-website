@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "mapVersion": "2026-09-08",
+  "mapVersion": "2026-12-21",
   "title": "Vested KSA Website Architecture",
   "description": "Authoritative machine-readable map of the Vested KSA public website, agent-readiness layer, data contracts, runtime flows, integrations, deployment boundaries, and change guidance.",
   "identityLock": {
@@ -126,6 +126,7 @@
     "human": [
       {
         "id": "home-en",
+        "inquiryPaths": {"#market-entry": "launch", "#suppliers": "vendor", "#operations": "operations", "multiple": "combined"},
         "method": "GET",
         "url": "https://vestedksa.com/",
         "source": "index.html",
@@ -143,6 +144,20 @@
         "method": "GET",
         "url": "https://vestedksa.com/zh",
         "source": "zh/index.html",
+        "language": "zh-Hans"
+      },
+      {
+        "id": "contact-ar",
+        "method": "GET",
+        "url": "https://vestedksa.com/ar/contact",
+        "source": "ar/contact.html",
+        "language": "ar"
+      },
+      {
+        "id": "contact-zh",
+        "method": "GET",
+        "url": "https://vestedksa.com/zh/contact",
+        "source": "zh/contact.html",
         "language": "zh-Hans"
       },
       {
@@ -214,6 +229,12 @@
         "url": "https://vestedksa.com/29b92482-dc1f-4e7d-8184-cf3de5f9937e.txt"
       }
     ]
+  },
+  "businessExperience": {
+    "routes": ["/", "/ar", "/zh", "/contact", "/ar/contact", "/zh/contact"],
+    "assets": ["assets/business.css", "assets/business.js", "assets/inquiry.js", "language-switcher.js"],
+    "routing": "Market entry, suppliers, operations, combined or an individual service. Shared POST /api/contact. Only explicit SMTP acceptance counts as lead_form_submit. Confirm receipt and qualification separately.",
+    "localizedDownloads": ["/ksa-vendor-registration-pack-ar.txt", "/ksa-vendor-registration-pack-zh.txt"]
   },
   "canonicalPages": [
     {
@@ -319,10 +340,23 @@
       "type": "faq"
     },
     {
+      "path": "/ar/contact",
+      "file": "ar/contact.html",
+      "language": "ar",
+      "type": "lead-intake"
+    },
+    {
+      "path": "/zh/contact",
+      "file": "zh/contact.html",
+      "language": "zh-Hans",
+      "type": "lead-intake"
+    },
+    {
       "path": "/contact",
       "file": "contact.html",
       "language": "en",
-      "type": "lead-intake"
+      "type": "lead-intake",
+      "intent": "Allowlisted service selection from links. lead_form_submit requires mailAccepted from SMTP. Sales verifies receipt and qualification separately."
     },
     {
       "path": "/privacy",
@@ -590,7 +624,7 @@
     "sidecarRoot": "markdown/",
     "directUrlPattern": "Clean page path plus .md, with /index.md for the root page",
     "legacyUrlPattern": "/markdown/<page>.md",
-    "coverage": "20 of 20 canonical, indexable HTML sitemap pages",
+    "coverage": "22 of 22 canonical, indexable HTML sitemap pages",
     "exclusions": [
       "Navigation",
       "Headers",
@@ -811,7 +845,7 @@
     "client": {
       "ga4MeasurementId": "G-7STG2HDV42",
       "gtmContainerId": "GTM-WL2FN4PR",
-      "consentMechanism": "One consent-aware analytics-loader.js on all 20 canonical pages; analytics and advertising storage default to denied and GA4/GTM load only after acceptance. Direct-entry pages without the homepage banner receive an English, Arabic, or Chinese accept/decline prompt; stored choices suppress it.",
+      "consentMechanism": "One consent-aware analytics-loader.js on all 22 canonical pages; analytics and advertising storage default to denied and GA4/GTM load only after acceptance. Direct-entry pages without the homepage banner receive an English, Arabic, or Chinese accept/decline prompt; stored choices suppress it.",
       "globalTracker": "analytics-loader.js plus language-switcher.js and page-level event helpers",
       "contactCampaignAttribution": "Contact start/submit events explicitly target the Vested measurement ID and include validated current-page UTM source, medium and campaign labels. No session reset or historical event replay. See docs/contact-attribution.md.",
       "qaIsolation": "Labelled QA emits qa_ diagnostics instead of business conversion names. A consented tab-local QA expiry lasts 30 minutes of activity; no identity or message is stored. Contact QA is labelled in email and excluded before demand persistence. Aggregate conversion reporting excludes QA and separates unverified legacy attribution. See docs/qa-exclusion.md."

@@ -1,0 +1,142 @@
+:root{--ink:#1d1d1f;--muted:#515154;--grey:#f5f5f7;--line:#e5e5e7;--blue:#0071e3;--link:#005bb5;--measure:1140px}
+*{box-sizing:border-box}
+html{scroll-padding-top:82px}
+body,h1,h2,h3,p,ul,dl,dd{margin:0}
+body{background:#fff;color:var(--ink);font:16px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+html:lang(ar) body{font-family:"Noto Sans Arabic",Tahoma,Arial,sans-serif;line-height:1.85}
+html:lang(zh) body{font-family:Inter,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8}
+h1,h2,h3{font-weight:600;line-height:1.18;text-wrap:balance}
+:lang(en):is(h1,h2,h3){letter-spacing:-.04em}
+:lang(ar):is(h1,h2,h3){line-height:1.55}
+:lang(zh):is(h1,h2,h3){line-height:1.4}
+p,dd,li{text-wrap:pretty}
+a{color:var(--link);text-decoration:none;text-underline-offset:.25em}
+a:hover,a:focus-visible{text-decoration:underline}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+.wrap,.nav-container{width:min(89%,var(--measure));margin-inline:auto}
+.skip{position:absolute;top:-180px;background:white;z-index:10;padding:12px}
+.skip:focus{top:0}
+nav{background:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
+.nav-container,.nav-links,.contact-links,.cookie-banner,.cookie-banner-buttons{display:flex;align-items:center;gap:24px}
+.nav-container{min-height:68px;gap:32px}
+.nav-links{margin-inline-start:auto;gap:32px;font-size:15px}
+.nav-links a,.logo{color:var(--ink)}
+.logo{font:700 25px/1 Inter,Arial,sans-serif;letter-spacing:-1.2px}
+.nav-container .vested-language-switcher{margin-inline:0;gap:1px;direction:ltr}
+.nav-container .vested-language-link{font-size:12px;font-weight:500;padding:0 5px;border:none;background:none;color:var(--muted);border-radius:0}
+.nav-container .vested-language-link.is-active{color:var(--link);background:none;box-shadow:inset 0 -2px var(--blue)}
+.nav-container .contact-link{font-size:15px;font-weight:500;color:var(--link)}
+.hero{background:#fafafa}
+.hero-inner{display:grid;grid-template-columns:1fr 47%;align-items:center;max-width:1480px;margin:auto}
+.intro{padding-block:72px;padding-inline-start:max(5.5vw,calc((100% - 570px) * .5));padding-inline-end:8%}
+@media(min-width:1280px){.intro{padding-inline-start:calc(100% - 570px - min(3vw,44.4px))}}
+.hero h1{font-size:clamp(43px,4.3vw,69px);line-height:1.08}
+.hero h1:lang(ar){font-size:clamp(38px,3.55vw,58px);line-height:1.48}
+.hero h1:lang(zh){font-size:clamp(36px,3.6vw,56px);line-height:1.35}
+.hero p{margin-top:22px;max-width:510px;font-size:clamp(17px,1.35vw,21px);color:var(--muted)}
+.scene{background:url('/assets/hero-market-entry-2026.jpg') right center/cover no-repeat;align-self:stretch;min-height:340px}
+.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;padding-block:48px 38px}
+.path{display:block;color:inherit}
+.path h2{font-size:clamp(20px,1.72vw,27px);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.path h2::after{content:'↓';font:400 24px/1 Arial;color:var(--blue)}
+.path p{margin-top:10px;color:var(--muted);font-size:16px}
+.path:hover,.path:focus-visible{text-decoration:none}
+.path:hover h2,.path:focus-visible h2{color:var(--link)}
+.combined{border-block-start:1px solid var(--line);padding:20px 0 38px;color:var(--muted)}
+.combined a{display:inline-block;margin-inline-start:6px}
+.journey,.local,.services{border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:10%;padding-block:68px}
+.label{font-size:15px;font-weight:500;color:var(--link);margin-bottom:12px}
+.split h2,.services h2,.closing h2{font-size:clamp(29px,2.5vw,40px)}
+.description,.closing p,.contact p{color:var(--muted);margin:16px 0 24px;max-width:610px}
+.action,.submit-button{display:inline-block;border:none;background:var(--blue);color:#fff;padding:12px 21px;font-family:inherit;font-weight:500;font-size:16px;line-height:1.4;border-radius:6px;cursor:pointer}
+.action:hover,.submit-button:hover{background:var(--link);text-decoration:none}
+.resource{display:block;width:fit-content;margin-top:16px;font-size:15px}
+.sample{align-self:center}
+.sample h3,.local h3{font-size:21px;margin-bottom:14px}
+.sample ul{padding-inline-start:19px;color:var(--muted)}
+.sample li{margin-bottom:9px;padding-inline-start:5px}
+.local,.closing{background:var(--grey)}
+.local p{color:var(--muted)}
+.local p+h3{margin-top:28px}
+.services{padding-block:60px}
+.services-list{display:grid;grid-template-columns:1fr 1fr;gap:0 8%;margin-block-start:28px}
+details{border-top:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-size:17px;font-weight:500}
+details p{margin:13px 0;color:var(--muted)}
+.closing{padding-block:58px}
+.contact-links{flex-wrap:wrap;gap:12px 28px;margin-top:26px}
+footer{padding-block:30px 95px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px}
+footer a{color:inherit}
+footer span{margin-inline-end:auto}
+.cookie-banner{display:none;justify-content:center;position:fixed;inset-inline:0;bottom:0;padding:12px 16px;background:white;box-shadow:0 -2px 14px #0001;border-top:1px solid var(--line);font-size:14px;z-index:8}
+.cookie-banner.show{display:flex}
+.cookie-banner-buttons{gap:12px}
+.cookie-banner button{border:1px solid #d2d2d7;border-radius:5px;background:#fff;padding:8px 15px;font:inherit;color:var(--link);cursor:pointer}
+.contact{padding-top:50px}
+.contact h1{font-size:clamp(32px,3vw,46px)}
+.contact-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:11%;padding-block:28px 68px}
+.contact h2{font-size:25px;margin-bottom:24px}
+.contact .contact-links{flex-direction:column;align-items:start;gap:14px}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
+form label{display:block;font-size:15px;font-weight:500;margin-bottom:6px}
+.wide,.success-message{grid-column:1/-1}
+.form-honeypot{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+input,textarea,select{width:100%;font:inherit;color:inherit;border:1px solid #b9b9bf;background:white;border-radius:5px;padding:10px 12px}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--blue);outline-offset:1px}
+textarea{resize:vertical;min-height:125px}
+#requestHint{font-size:15px;margin:0 0 9px;color:var(--muted)}
+.submit-button{font:inherit;justify-self:start}
+.submit-button:disabled{opacity:.65}
+.success-message{display:none}
+.success-message.show{display:block}
+.error{color:#ad1616}
+@media(max-width:940px){
+ .nav-container,.nav-links{gap:17px}
+ .nav-links{font-size:14px}
+ .split,.contact-layout{gap:6%}
+ .intro{padding-block:50px}
+ .choices{gap:4%}
+ .contact-layout{grid-template-columns:minmax(0,1.8fr) minmax(0,1fr)}
+}
+@media (max-width: 767px){
+ html{scroll-padding-top:63px}
+ .wrap,.nav-container{width:90%}
+ .nav-links,.scene{display:none}
+ .nav-container{min-height:56px;gap:8px}
+ .nav-container>.vested-language-switcher{margin-inline-start:6px;margin-inline-end:0}
+ .nav-container .contact-link{margin-inline-start:auto}
+ .logo{font-size:22px}
+ .nav-container .contact-link{font-size:14px}
+ .hero{background:linear-gradient(90deg,rgba(0, 0, 0, 0.88) 0%,rgba(0, 0, 0, 0.82) 100%),url('/assets/hero-market-entry-2026.jpg') 85% center/cover no-repeat;color:white}
+ .hero-inner,.choices,.split,.contact-layout,.services-list{display:block}
+ .intro{padding:34px 5%}
+ .hero h1{font-size:clamp(32px,8vw,44px);line-height:1.13}
+ .hero h1:lang(ar),.hero h1:lang(zh){font-size:clamp(27px,7vw,36px)}
+ .hero p{color:white;margin-top:14px;font-size:16px}
+ .choices{padding:5px 0}
+ .path{padding:18px 0}
+ .path+.path{border-top:1px solid var(--line)}
+ .path h2{font-size:20px}
+ .path p{font-size:15px;margin-top:4px}
+ .combined{padding:16px 0 24px;font-size:15px}
+ .combined a{margin:0}
+ .split,.services,.closing{padding-block:34px}
+ .sample,.local .split>div,.contact aside{margin-top:32px}
+ .contact{padding-top:30px}
+ .contact-layout{padding-top:8px}
+ .cookie-banner{flex-wrap:wrap;text-align:center;gap:6px 12px;font-size:13px;line-height:1.45;padding:9px 14px}
+ footer{padding-bottom:125px}
+}
+@media(max-width:540px){form{display:block}form>div{margin-bottom:15px}}
+@media (max-width: 767px) and (max-height:750px){
+ .intro{padding-block:22px}
+ .path{padding:12px 0}
+ .path p,.hero p{font-size:14px;line-height:1.5}
+ .hero h1{font-size:29px}
+ .hero h1:lang(ar),.hero h1:lang(zh){font-size:24px}
+ .hero p{margin-top:9px}
+ .path h2{font-size:18px}
+ .cookie-banner{font-size:12px;gap:5px 10px;padding:7px 10px}
+}

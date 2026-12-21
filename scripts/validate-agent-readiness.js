@@ -83,6 +83,8 @@ const htmlFiles = [
   "insights.html",
   "faq.html",
   "contact.html",
+  "ar/contact.html",
+  "zh/contact.html",
   "privacy.html",
   "terms.html",
 ];
@@ -139,6 +141,8 @@ const canonicalSitemapUrls = [
   ...insightHtmlFiles.map((file) => `https://vestedksa.com/${file.replace(/\.html$/, "")}`),
   "https://vestedksa.com/faq",
   "https://vestedksa.com/contact",
+  "https://vestedksa.com/ar/contact",
+  "https://vestedksa.com/zh/contact",
   "https://vestedksa.com/privacy",
   "https://vestedksa.com/terms",
 ];

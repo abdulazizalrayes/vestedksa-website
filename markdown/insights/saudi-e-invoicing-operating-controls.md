@@ -49,7 +49,7 @@ The best finance setup is designed before revenue. Keep the system simple, assig
 This guide is general information, not legal or tax advice. Confirm company-specific tax treatment and e-invoicing obligations with ZATCA, a licensed tax adviser, or another qualified professional.
 Need a Saudi finance-control plan?
 [Download the 90-day Saudi launch plan](https://vestedksa.com/ksa-90-day-launch-plan.txt)
-[Talk to Vested KSA](https://vestedksa.com/contact)
+[Discuss these requirements](https://vestedksa.com/contact?service=finance)
 
 ## Public Page Resources
 
@@ -59,7 +59,7 @@ Need a Saudi finance-control plan?
 - [ZATCA - What is e-invoicing?](https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/What-is-e-invoicing.aspx)
 - [ZATCA - Roll-out phases](https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/Roll-out-phases.aspx)
 - [Download the 90-day Saudi launch plan](https://vestedksa.com/ksa-90-day-launch-plan.txt)
-- [Talk to Vested KSA](https://vestedksa.com/contact)
+- [Discuss these requirements](https://vestedksa.com/contact?service=finance)
 
 ## Public Structured Data
 
