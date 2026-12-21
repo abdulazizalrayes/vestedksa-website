@@ -31,7 +31,9 @@
       const anchors = ['#paths','#market-entry','#suppliers','#operations','#services','#governance','#faq','#contact'];
       return (root || '/') + (anchors.includes(location.hash) ? location.hash : '');
     }
-    return locale === 'en' ? currentPath : root;
+    const pagePath = currentPath.replace(/^\/(ar|zh)(?=\/)/, '');
+    const fragment = document.getElementById(location.hash.slice(1)) ? location.hash : '';
+    return root + pagePath + fragment;
   }
 
   function buildSwitcher(context) {

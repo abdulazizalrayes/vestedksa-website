@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -21,6 +22,13 @@ function relativeToOutput(file) {
 assert.ok(fs.existsSync(OUTPUT_ROOT), "Vercel output is missing; run `vercel build --prod` first");
 assert.ok(fs.existsSync(STATIC_ROOT), "Vercel static output is missing");
 
+const middleware = JSON.parse(fs.readFileSync(path.join(OUTPUT_ROOT, "functions/middleware.func/.vc-config.json"), "utf8"));
+assert.match(middleware.runtime, /^nodejs/, "Routing middleware must run on Node.js");
+
+// The hosted Node.js launcher cannot require ESM from a compiled CommonJS handler.
+const handler = path.join(OUTPUT_ROOT, "functions/middleware.func", middleware.handler);
+execFileSync(process.execPath, ["--no-experimental-require-module", "-e", "require(process.argv[1])", handler]);
+
 const outputFiles = walk(OUTPUT_ROOT).map(relativeToOutput);
 const duplicateFiles = outputFiles.filter((file) => DUPLICATE_SUFFIX.test(file));
 assert.deepEqual(duplicateFiles, [], `deployment contains suffixed duplicate files:\n${duplicateFiles.join("\n")}`);
@@ -31,7 +39,7 @@ const forbiddenStaticFiles = outputFiles.filter((file) => (
   file.startsWith("static/previews/") ||
   file.startsWith("static/node_modules/") ||
   file === "static/README.md" ||
-  file === "static/CLAUDE.md" ||
+  ["AGENTS.md", "CLAUDE.md", "ARCHITECTURE.json", "ARCHITECTURE.html"].includes(file.replace(/^static\//, "")) ||
   /(?:^|\/)\.env(?:\.|$)/.test(file) ||
   /\.(?:key|pem)$/.test(file)
 ));

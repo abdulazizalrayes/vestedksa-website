@@ -5,7 +5,7 @@ import {
   resolveMarkdownEntry,
   resolveSidecarEntry,
   selectRepresentation,
-} from './lib/markdown-negotiation.mjs';
+} from './lib/markdown-negotiation.cjs';
 import { MARKDOWN_ROUTES } from './markdown-routes';
 
 const manifest = {
@@ -13,10 +13,11 @@ const manifest = {
 };
 
 export const config = {
+  runtime: 'nodejs',
   matcher: [
     '/',
-    '/ar',
-    '/zh',
+    '/ar/:path*',
+    '/zh/:path*',
     '/about',
     '/services',
     '/why-saudi',
@@ -25,8 +26,6 @@ export const config = {
     '/insights/:path*',
     '/faq',
     '/contact',
-    '/ar/contact',
-    '/zh/contact',
     '/privacy',
     '/terms',
     '/index.md',
@@ -39,8 +38,6 @@ export const config = {
     '/insights.md',
     '/faq.md',
     '/contact.md',
-    '/ar/contact.md',
-    '/zh/contact.md',
     '/privacy.md',
     '/terms.md',
     '/markdown/:path*',

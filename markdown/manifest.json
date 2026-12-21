@@ -111,6 +111,74 @@
           "href": "https://vestedksa.com/about"
         },
         {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/about"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/about"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/about"
+        }
+      ],
+      "publicLinkCount": 1,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/about",
+      "canonical": "https://vestedksa.com/ar/about",
+      "source": "/ar/about.html",
+      "sidecar": "/markdown/ar/about.md",
+      "direct": "/ar/about.md",
+      "language": "ar",
+      "title": "نبذة عن فستد | شريك الشركات الدولية في إدارة أعمالها في المملكة العربية السعودية",
+      "description": "تعرّفوا إلى فستد السعودية (Vested KSA)، شريك الشركات الدولية في دخول السوق السعودية وتأسيس أعمالها وإدارتها محليًا.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/about"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/about"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/about"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/about"
+        }
+      ],
+      "publicLinkCount": 1,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/about",
+      "canonical": "https://vestedksa.com/zh/about",
+      "source": "/zh/about.html",
+      "sidecar": "/markdown/zh/about.md",
+      "direct": "/zh/about.md",
+      "language": "zh-Hans",
+      "title": "关于 Vested | 国际企业在沙特阿拉伯的运营伙伴",
+      "description": "了解 Vested KSA 如何作为市场进入与运营伙伴，协助国际企业在沙特阿拉伯设立公司并开展业务。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/about"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/about"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/about"
+        },
+        {
           "hreflang": "x-default",
           "href": "https://vestedksa.com/about"
         }
@@ -126,11 +194,79 @@
       "direct": "/services.md",
       "language": "en",
       "title": "Services - Vested KSA",
-      "description": "Explore Saudi market-entry services from Vested KSA: company formation, MISA licensing, PEO and HR, finance, legal, and vendor registration support.",
+      "description": "Explore Saudi business services from Vested KSA, including company formation, MISA investment registration, HR, finance, legal coordination and vendor registration.",
       "alternates": [
         {
           "hreflang": "en",
           "href": "https://vestedksa.com/services"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/services"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/services"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/services"
+        }
+      ],
+      "publicLinkCount": 10,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/services",
+      "canonical": "https://vestedksa.com/ar/services",
+      "source": "/ar/services.html",
+      "sidecar": "/markdown/ar/services.md",
+      "direct": "/ar/services.md",
+      "language": "ar",
+      "title": "الخدمات | فستد السعودية",
+      "description": "تعرّف على خدمات فستد السعودية، من تأسيس الشركات وتسجيل الاستثمار لدى وزارة الاستثمار إلى الموارد البشرية والشؤون المالية والتنسيق القانوني وتسجيل الموردين.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/services"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/services"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/services"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/services"
+        }
+      ],
+      "publicLinkCount": 10,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/services",
+      "canonical": "https://vestedksa.com/zh/services",
+      "source": "/zh/services.html",
+      "sidecar": "/markdown/zh/services.md",
+      "direct": "/zh/services.md",
+      "language": "zh-Hans",
+      "title": "服务 | Vested KSA",
+      "description": "了解 Vested KSA 在沙特提供的公司设立、投资部（MISA）投资登记、人力资源、财务、法律事务协调和供应商注册服务。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/services"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/services"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/services"
         },
         {
           "hreflang": "x-default",
@@ -155,6 +291,74 @@
           "href": "https://vestedksa.com/why-saudi"
         },
         {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/why-saudi"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/why-saudi"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/why-saudi"
+        }
+      ],
+      "publicLinkCount": 1,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/why-saudi",
+      "canonical": "https://vestedksa.com/ar/why-saudi",
+      "source": "/ar/why-saudi.html",
+      "sidecar": "/markdown/ar/why-saudi.md",
+      "direct": "/ar/why-saudi.md",
+      "language": "ar",
+      "title": "لماذا السعودية؟ | فستد السعودية",
+      "description": "تعرّف على فرص رؤية السعودية 2030 والقطاعات ذات الأولوية وبيئة الاستثمار وما ينبغي للشركات الدولية مراعاته عند دخول السوق السعودية.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/why-saudi"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/why-saudi"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/why-saudi"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/why-saudi"
+        }
+      ],
+      "publicLinkCount": 1,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/why-saudi",
+      "canonical": "https://vestedksa.com/zh/why-saudi",
+      "source": "/zh/why-saudi.html",
+      "sidecar": "/markdown/zh/why-saudi.md",
+      "direct": "/zh/why-saudi.md",
+      "language": "zh-Hans",
+      "title": "为什么选择沙特 | Vested KSA",
+      "description": "了解沙特“2030愿景”带来的机遇、重点行业、投资环境及国际企业进入沙特市场时需要考虑的事项。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/why-saudi"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/why-saudi"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/why-saudi"
+        },
+        {
           "hreflang": "x-default",
           "href": "https://vestedksa.com/why-saudi"
         }
@@ -175,6 +379,74 @@
         {
           "hreflang": "en",
           "href": "https://vestedksa.com/ethics"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/ethics"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/ethics"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/ethics"
+        }
+      ],
+      "publicLinkCount": 2,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/ethics",
+      "canonical": "https://vestedksa.com/ar/ethics",
+      "source": "/ar/ethics.html",
+      "sidecar": "/markdown/ar/ethics.md",
+      "direct": "/ar/ethics.md",
+      "language": "ar",
+      "title": "أخلاقيات العمل والحوكمة | فستد السعودية",
+      "description": "كيف تنسّق فستد السعودية (Vested KSA) إجراءات الموافقة، وتوثّق القرارات، وتستجيب لطلبات العناية الواجبة من الشركات.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/ethics"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/ethics"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/ethics"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/ethics"
+        }
+      ],
+      "publicLinkCount": 2,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/ethics",
+      "canonical": "https://vestedksa.com/zh/ethics",
+      "source": "/zh/ethics.html",
+      "sidecar": "/markdown/zh/ethics.md",
+      "direct": "/zh/ethics.md",
+      "language": "zh-Hans",
+      "title": "商业道德与公司治理 | Vested KSA",
+      "description": "了解 Vested KSA 如何协调审批、记录决策并回应企业的尽职调查请求。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/ethics"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/ethics"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/ethics"
         },
         {
           "hreflang": "x-default",
@@ -199,11 +471,79 @@
           "href": "https://vestedksa.com/insights"
         },
         {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights"
+        },
+        {
           "hreflang": "x-default",
           "href": "https://vestedksa.com/insights"
         }
       ],
-      "publicLinkCount": 13,
+      "publicLinkCount": 24,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/insights",
+      "canonical": "https://vestedksa.com/ar/insights",
+      "source": "/ar/insights.html",
+      "sidecar": "/markdown/ar/insights.md",
+      "direct": "/ar/insights.md",
+      "language": "ar",
+      "title": "رؤى وأدلة | فستد السعودية",
+      "description": "أدلة وتحليلات ومستجدات للشركات الدولية التي تدخل السوق السعودية، تشمل رؤى السوق وإرشادات الامتثال والتحليل الاستراتيجي.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights"
+        }
+      ],
+      "publicLinkCount": 24,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/insights",
+      "canonical": "https://vestedksa.com/zh/insights",
+      "source": "/zh/insights.html",
+      "sidecar": "/markdown/zh/insights.md",
+      "direct": "/zh/insights.md",
+      "language": "zh-Hans",
+      "title": "洞察与指南 | Vested KSA",
+      "description": "面向进入沙特市场的国际企业，提供市场洞察、合规指南、战略分析和最新动态。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights"
+        }
+      ],
+      "publicLinkCount": 24,
       "publicImageCount": 0
     },
     {
@@ -215,7 +555,84 @@
       "language": "en",
       "title": "Saudi Market Entry Guide 2026 | Vested KSA",
       "description": "A practical 2026 Saudi market-entry guide for international companies: entity choice, licensing, tax, HR, workspace, vendors, and first-90-day execution.",
-      "alternates": [],
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/ksa-market-entry-guide-2026"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/ksa-market-entry-guide-2026"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/ksa-market-entry-guide-2026"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/ksa-market-entry-guide-2026"
+        }
+      ],
+      "publicLinkCount": 13,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/insights/ksa-market-entry-guide-2026",
+      "canonical": "https://vestedksa.com/ar/insights/ksa-market-entry-guide-2026",
+      "source": "/ar/insights/ksa-market-entry-guide-2026.html",
+      "sidecar": "/markdown/ar/insights/ksa-market-entry-guide-2026.md",
+      "direct": "/ar/insights/ksa-market-entry-guide-2026.md",
+      "language": "ar",
+      "title": "دليل دخول السوق السعودية لعام 2026 | Vested KSA",
+      "description": "دليل عملي للشركات الدولية لدخول السوق السعودية في 2026، يشمل اختيار الكيان والتراخيص والضرائب والموارد البشرية ومقر العمل والموردين وتنفيذ خطة أول 90 يومًا.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/ksa-market-entry-guide-2026"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/ksa-market-entry-guide-2026"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/ksa-market-entry-guide-2026"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/ksa-market-entry-guide-2026"
+        }
+      ],
+      "publicLinkCount": 13,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/insights/ksa-market-entry-guide-2026",
+      "canonical": "https://vestedksa.com/zh/insights/ksa-market-entry-guide-2026",
+      "source": "/zh/insights/ksa-market-entry-guide-2026.html",
+      "sidecar": "/markdown/zh/insights/ksa-market-entry-guide-2026.md",
+      "direct": "/zh/insights/ksa-market-entry-guide-2026.md",
+      "language": "zh-Hans",
+      "title": "2026 年沙特市场进入指南 | Vested KSA",
+      "description": "面向国际企业的 2026 年沙特市场进入实务指南，涵盖实体选择、许可、税务、人力资源、办公场地、供应商和前 90 天的执行计划。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/ksa-market-entry-guide-2026"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/ksa-market-entry-guide-2026"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/ksa-market-entry-guide-2026"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/ksa-market-entry-guide-2026"
+        }
+      ],
       "publicLinkCount": 13,
       "publicImageCount": 0
     },
@@ -228,7 +645,84 @@
       "language": "en",
       "title": "100% Foreign Ownership in Saudi Arabia | Vested KSA",
       "description": "A practical guide to foreign ownership in Saudi Arabia for international companies: MISA registration, excluded activities, entity setup, and operating readiness.",
-      "alternates": [],
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/foreign-ownership-saudi-arabia"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/foreign-ownership-saudi-arabia"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/foreign-ownership-saudi-arabia"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/foreign-ownership-saudi-arabia"
+        }
+      ],
+      "publicLinkCount": 5,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/insights/foreign-ownership-saudi-arabia",
+      "canonical": "https://vestedksa.com/ar/insights/foreign-ownership-saudi-arabia",
+      "source": "/ar/insights/foreign-ownership-saudi-arabia.html",
+      "sidecar": "/markdown/ar/insights/foreign-ownership-saudi-arabia.md",
+      "direct": "/ar/insights/foreign-ownership-saudi-arabia.md",
+      "language": "ar",
+      "title": "التملك الأجنبي بنسبة 100% في السعودية | Vested KSA",
+      "description": "دليل عملي للشركات الدولية عن التملك الأجنبي في السعودية، يشمل التسجيل لدى وزارة الاستثمار والأنشطة المستثناة وتأسيس الكيان والاستعداد للتشغيل.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/foreign-ownership-saudi-arabia"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/foreign-ownership-saudi-arabia"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/foreign-ownership-saudi-arabia"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/foreign-ownership-saudi-arabia"
+        }
+      ],
+      "publicLinkCount": 5,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/insights/foreign-ownership-saudi-arabia",
+      "canonical": "https://vestedksa.com/zh/insights/foreign-ownership-saudi-arabia",
+      "source": "/zh/insights/foreign-ownership-saudi-arabia.html",
+      "sidecar": "/markdown/zh/insights/foreign-ownership-saudi-arabia.md",
+      "direct": "/zh/insights/foreign-ownership-saudi-arabia.md",
+      "language": "zh-Hans",
+      "title": "沙特阿拉伯的 100% 外资持股 | Vested KSA",
+      "description": "面向国际企业的沙特外资持股实务指南，涵盖沙特投资部（MISA）登记、除外活动、实体设立和运营准备。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/foreign-ownership-saudi-arabia"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/foreign-ownership-saudi-arabia"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/foreign-ownership-saudi-arabia"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/foreign-ownership-saudi-arabia"
+        }
+      ],
       "publicLinkCount": 5,
       "publicImageCount": 0
     },
@@ -239,10 +733,87 @@
       "sidecar": "/markdown/insights/misa-licensing-commercial-registration-saudi-arabia.md",
       "direct": "/insights/misa-licensing-commercial-registration-saudi-arabia.md",
       "language": "en",
-      "title": "MISA Licensing & Commercial Registration | Vested KSA",
-      "description": "A practical guide to MISA licensing, Commercial Registration, Chamber, tax, HR, and post-formation readiness for foreign companies entering Saudi Arabia.",
-      "alternates": [],
-      "publicLinkCount": 5,
+      "title": "MISA Investment Registration and Commercial Registration | Vested KSA",
+      "description": "A guide to MISA investment registration, commercial registration, activity-specific licences, Chamber membership, tax, HR and launch preparations for foreign companies in Saudi Arabia.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/misa-licensing-commercial-registration-saudi-arabia"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/misa-licensing-commercial-registration-saudi-arabia"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia"
+        }
+      ],
+      "publicLinkCount": 6,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/insights/misa-licensing-commercial-registration-saudi-arabia",
+      "canonical": "https://vestedksa.com/ar/insights/misa-licensing-commercial-registration-saudi-arabia",
+      "source": "/ar/insights/misa-licensing-commercial-registration-saudi-arabia.html",
+      "sidecar": "/markdown/ar/insights/misa-licensing-commercial-registration-saudi-arabia.md",
+      "direct": "/ar/insights/misa-licensing-commercial-registration-saudi-arabia.md",
+      "language": "ar",
+      "title": "التسجيل الاستثماري لدى وزارة الاستثمار والسجل التجاري | Vested KSA",
+      "description": "دليل للشركات الأجنبية في السعودية عن التسجيل الاستثماري لدى وزارة الاستثمار، والسجل التجاري، وتراخيص الأنشطة، والاشتراك في الغرفة التجارية، والضرائب والموارد البشرية والاستعداد للتشغيل.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/misa-licensing-commercial-registration-saudi-arabia"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/misa-licensing-commercial-registration-saudi-arabia"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia"
+        }
+      ],
+      "publicLinkCount": 6,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/insights/misa-licensing-commercial-registration-saudi-arabia",
+      "canonical": "https://vestedksa.com/zh/insights/misa-licensing-commercial-registration-saudi-arabia",
+      "source": "/zh/insights/misa-licensing-commercial-registration-saudi-arabia.html",
+      "sidecar": "/markdown/zh/insights/misa-licensing-commercial-registration-saudi-arabia.md",
+      "direct": "/zh/insights/misa-licensing-commercial-registration-saudi-arabia.md",
+      "language": "zh-Hans",
+      "title": "沙特投资部（MISA）投资登记与商业登记 | Vested KSA",
+      "description": "本指南面向在沙特开展业务的外国企业，介绍沙特投资部（MISA）投资登记、商业登记、具体经营活动许可、商会入会、税务、人力资源及开业准备。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/misa-licensing-commercial-registration-saudi-arabia"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/misa-licensing-commercial-registration-saudi-arabia"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia"
+        }
+      ],
+      "publicLinkCount": 6,
       "publicImageCount": 0
     },
     {
@@ -254,8 +825,85 @@
       "language": "en",
       "title": "VAT and Zakat in Saudi Arabia | Vested KSA",
       "description": "A practical VAT and Zakat guide for international companies entering Saudi Arabia: registration thresholds, TIN, certificates, returns, and operating controls.",
-      "alternates": [],
-      "publicLinkCount": 5,
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/vat-zakat-saudi-arabia"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/vat-zakat-saudi-arabia"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/vat-zakat-saudi-arabia"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/vat-zakat-saudi-arabia"
+        }
+      ],
+      "publicLinkCount": 6,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/insights/vat-zakat-saudi-arabia",
+      "canonical": "https://vestedksa.com/ar/insights/vat-zakat-saudi-arabia",
+      "source": "/ar/insights/vat-zakat-saudi-arabia.html",
+      "sidecar": "/markdown/ar/insights/vat-zakat-saudi-arabia.md",
+      "direct": "/ar/insights/vat-zakat-saudi-arabia.md",
+      "language": "ar",
+      "title": "ضريبة القيمة المضافة والزكاة في السعودية | Vested KSA",
+      "description": "دليل عملي لضريبة القيمة المضافة والزكاة للشركات الدولية التي تدخل السوق السعودية، يشمل حدود التسجيل والرقم المميز للمكلّف (TIN) والشهادات والإقرارات وضوابط التشغيل.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/vat-zakat-saudi-arabia"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/vat-zakat-saudi-arabia"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/vat-zakat-saudi-arabia"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/vat-zakat-saudi-arabia"
+        }
+      ],
+      "publicLinkCount": 6,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/insights/vat-zakat-saudi-arabia",
+      "canonical": "https://vestedksa.com/zh/insights/vat-zakat-saudi-arabia",
+      "source": "/zh/insights/vat-zakat-saudi-arabia.html",
+      "sidecar": "/markdown/zh/insights/vat-zakat-saudi-arabia.md",
+      "direct": "/zh/insights/vat-zakat-saudi-arabia.md",
+      "language": "zh-Hans",
+      "title": "沙特增值税与天课（Zakat） | Vested KSA",
+      "description": "本指南面向准备进入沙特市场的国际企业，介绍增值税与天课（Zakat）的登记门槛、纳税人识别号（TIN）、证明文件、申报及运营内控。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/vat-zakat-saudi-arabia"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/vat-zakat-saudi-arabia"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/vat-zakat-saudi-arabia"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/vat-zakat-saudi-arabia"
+        }
+      ],
+      "publicLinkCount": 6,
       "publicImageCount": 0
     },
     {
@@ -267,7 +915,84 @@
       "language": "en",
       "title": "Saudi E-Invoicing and Finance Controls | Vested KSA",
       "description": "A practical guide to Saudi e-invoicing and finance operating controls for international companies entering Saudi Arabia.",
-      "alternates": [],
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/saudi-e-invoicing-operating-controls"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/saudi-e-invoicing-operating-controls"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/saudi-e-invoicing-operating-controls"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/saudi-e-invoicing-operating-controls"
+        }
+      ],
+      "publicLinkCount": 5,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/insights/saudi-e-invoicing-operating-controls",
+      "canonical": "https://vestedksa.com/ar/insights/saudi-e-invoicing-operating-controls",
+      "source": "/ar/insights/saudi-e-invoicing-operating-controls.html",
+      "sidecar": "/markdown/ar/insights/saudi-e-invoicing-operating-controls.md",
+      "direct": "/ar/insights/saudi-e-invoicing-operating-controls.md",
+      "language": "ar",
+      "title": "الفوترة الإلكترونية والضوابط المالية في السعودية | Vested KSA",
+      "description": "دليل عملي للشركات الدولية التي تدخل السوق السعودية حول الفوترة الإلكترونية والضوابط التشغيلية للأعمال المالية.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/saudi-e-invoicing-operating-controls"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/saudi-e-invoicing-operating-controls"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/saudi-e-invoicing-operating-controls"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/saudi-e-invoicing-operating-controls"
+        }
+      ],
+      "publicLinkCount": 5,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/insights/saudi-e-invoicing-operating-controls",
+      "canonical": "https://vestedksa.com/zh/insights/saudi-e-invoicing-operating-controls",
+      "source": "/zh/insights/saudi-e-invoicing-operating-controls.html",
+      "sidecar": "/markdown/zh/insights/saudi-e-invoicing-operating-controls.md",
+      "direct": "/zh/insights/saudi-e-invoicing-operating-controls.md",
+      "language": "zh-Hans",
+      "title": "沙特电子发票与财务内控 | Vested KSA",
+      "description": "本指南面向准备进入沙特市场的国际企业，介绍电子发票和日常财务内控的实务要点。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/saudi-e-invoicing-operating-controls"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/saudi-e-invoicing-operating-controls"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/saudi-e-invoicing-operating-controls"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/saudi-e-invoicing-operating-controls"
+        }
+      ],
       "publicLinkCount": 5,
       "publicImageCount": 0
     },
@@ -280,7 +1005,84 @@
       "language": "en",
       "title": "Regional Headquarters (RHQ) Program in Saudi Arabia | Vested KSA",
       "description": "A practical guide to Saudi Arabia's Regional Headquarters program for multinational companies evaluating RHQ licensing, local operations, and governance.",
-      "alternates": [],
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/regional-headquarters-rhq-saudi-arabia"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/regional-headquarters-rhq-saudi-arabia"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia"
+        }
+      ],
+      "publicLinkCount": 5,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/insights/regional-headquarters-rhq-saudi-arabia",
+      "canonical": "https://vestedksa.com/ar/insights/regional-headquarters-rhq-saudi-arabia",
+      "source": "/ar/insights/regional-headquarters-rhq-saudi-arabia.html",
+      "sidecar": "/markdown/ar/insights/regional-headquarters-rhq-saudi-arabia.md",
+      "direct": "/ar/insights/regional-headquarters-rhq-saudi-arabia.md",
+      "language": "ar",
+      "title": "برنامج المقرات الإقليمية (RHQ) في السعودية | Vested KSA",
+      "description": "دليل عملي لبرنامج المقرات الإقليمية في السعودية، موجّه للشركات متعددة الجنسيات التي تدرس متطلبات ترخيص المقر الإقليمي والتشغيل المحلي والحوكمة.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/regional-headquarters-rhq-saudi-arabia"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/regional-headquarters-rhq-saudi-arabia"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia"
+        }
+      ],
+      "publicLinkCount": 5,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/insights/regional-headquarters-rhq-saudi-arabia",
+      "canonical": "https://vestedksa.com/zh/insights/regional-headquarters-rhq-saudi-arabia",
+      "source": "/zh/insights/regional-headquarters-rhq-saudi-arabia.html",
+      "sidecar": "/markdown/zh/insights/regional-headquarters-rhq-saudi-arabia.md",
+      "direct": "/zh/insights/regional-headquarters-rhq-saudi-arabia.md",
+      "language": "zh-Hans",
+      "title": "沙特地区总部（RHQ）计划 | Vested KSA",
+      "description": "本指南介绍沙特地区总部计划，供跨国企业评估地区总部许可、当地运营及公司治理要求时参考。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/regional-headquarters-rhq-saudi-arabia"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/regional-headquarters-rhq-saudi-arabia"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia"
+        }
+      ],
       "publicLinkCount": 5,
       "publicImageCount": 0
     },
@@ -293,7 +1095,84 @@
       "language": "en",
       "title": "Saudi Vendor Registration: Aramco, SABIC, NEOM and PIF Companies | Vested KSA",
       "description": "A practical guide to Saudi vendor registration readiness for Aramco, SABIC, NEOM, Red Sea Global, and PIF portfolio opportunities.",
-      "alternates": [],
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/saudi-vendor-registration-aramco-pif"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/saudi-vendor-registration-aramco-pif"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif"
+        }
+      ],
+      "publicLinkCount": 7,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/insights/saudi-vendor-registration-aramco-pif",
+      "canonical": "https://vestedksa.com/ar/insights/saudi-vendor-registration-aramco-pif",
+      "source": "/ar/insights/saudi-vendor-registration-aramco-pif.html",
+      "sidecar": "/markdown/ar/insights/saudi-vendor-registration-aramco-pif.md",
+      "direct": "/ar/insights/saudi-vendor-registration-aramco-pif.md",
+      "language": "ar",
+      "title": "التسجيل كمورّد في السعودية لدى أرامكو وسابك ونيوم وشركات صندوق الاستثمارات العامة | Vested KSA",
+      "description": "دليل عملي للاستعداد للتسجيل كمورّد في السعودية واغتنام فرص التوريد لأرامكو وسابك ونيوم والبحر الأحمر الدولية وشركات محفظة صندوق الاستثمارات العامة.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/saudi-vendor-registration-aramco-pif"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/saudi-vendor-registration-aramco-pif"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif"
+        }
+      ],
+      "publicLinkCount": 7,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/insights/saudi-vendor-registration-aramco-pif",
+      "canonical": "https://vestedksa.com/zh/insights/saudi-vendor-registration-aramco-pif",
+      "source": "/zh/insights/saudi-vendor-registration-aramco-pif.html",
+      "sidecar": "/markdown/zh/insights/saudi-vendor-registration-aramco-pif.md",
+      "direct": "/zh/insights/saudi-vendor-registration-aramco-pif.md",
+      "language": "zh-Hans",
+      "title": "沙特供应商注册指南（沙特阿美、沙特基础工业公司、NEOM 及公共投资基金旗下企业） | Vested KSA",
+      "description": "本指南介绍如何为沙特供应商注册做好准备，以便把握沙特阿美、沙特基础工业公司（SABIC）、NEOM、红海国际（Red Sea Global）及沙特公共投资基金（PIF）所投企业的采购机会。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/saudi-vendor-registration-aramco-pif"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/saudi-vendor-registration-aramco-pif"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif"
+        }
+      ],
       "publicLinkCount": 7,
       "publicImageCount": 0
     },
@@ -306,8 +1185,85 @@
       "language": "en",
       "title": "Saudization and Nitaqat for International Companies | Vested KSA",
       "description": "A practical guide to Saudization, Nitaqat, HR readiness, payroll, and workforce planning for international companies operating in Saudi Arabia.",
-      "alternates": [],
-      "publicLinkCount": 4,
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/saudization-nitaqat-hr-saudi-arabia"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/saudization-nitaqat-hr-saudi-arabia"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia"
+        }
+      ],
+      "publicLinkCount": 5,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/insights/saudization-nitaqat-hr-saudi-arabia",
+      "canonical": "https://vestedksa.com/ar/insights/saudization-nitaqat-hr-saudi-arabia",
+      "source": "/ar/insights/saudization-nitaqat-hr-saudi-arabia.html",
+      "sidecar": "/markdown/ar/insights/saudization-nitaqat-hr-saudi-arabia.md",
+      "direct": "/ar/insights/saudization-nitaqat-hr-saudi-arabia.md",
+      "language": "ar",
+      "title": "التوطين وبرنامج نطاقات للشركات الدولية | Vested KSA",
+      "description": "دليل عملي للشركات الدولية العاملة في السعودية عن التوطين وبرنامج نطاقات وجاهزية الموارد البشرية والرواتب وتخطيط القوى العاملة.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/saudization-nitaqat-hr-saudi-arabia"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/saudization-nitaqat-hr-saudi-arabia"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia"
+        }
+      ],
+      "publicLinkCount": 5,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/insights/saudization-nitaqat-hr-saudi-arabia",
+      "canonical": "https://vestedksa.com/zh/insights/saudization-nitaqat-hr-saudi-arabia",
+      "source": "/zh/insights/saudization-nitaqat-hr-saudi-arabia.html",
+      "sidecar": "/markdown/zh/insights/saudization-nitaqat-hr-saudi-arabia.md",
+      "direct": "/zh/insights/saudization-nitaqat-hr-saudi-arabia.md",
+      "language": "zh-Hans",
+      "title": "国际企业的沙特就业本地化与 Nitaqat 计划 | Vested KSA",
+      "description": "本指南面向在沙特经营的国际企业，介绍沙特就业本地化、Nitaqat 计划、人力资源准备、工资发放及人员规划。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/insights/saudization-nitaqat-hr-saudi-arabia"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/insights/saudization-nitaqat-hr-saudi-arabia"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia"
+        }
+      ],
+      "publicLinkCount": 5,
       "publicImageCount": 0
     },
     {
@@ -323,6 +1279,74 @@
         {
           "hreflang": "en",
           "href": "https://vestedksa.com/faq"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/faq"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/faq"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/faq"
+        }
+      ],
+      "publicLinkCount": 1,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/faq",
+      "canonical": "https://vestedksa.com/ar/faq",
+      "source": "/ar/faq.html",
+      "sidecar": "/markdown/ar/faq.md",
+      "direct": "/ar/faq.md",
+      "language": "ar",
+      "title": "الأسئلة الشائعة | فستد السعودية",
+      "description": "إجابات من فستد السعودية عن الأسئلة الشائعة حول تأسيس شركتك وتشغيلها في المملكة العربية السعودية.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/faq"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/faq"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/faq"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/faq"
+        }
+      ],
+      "publicLinkCount": 1,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/faq",
+      "canonical": "https://vestedksa.com/zh/faq",
+      "source": "/zh/faq.html",
+      "sidecar": "/markdown/zh/faq.md",
+      "direct": "/zh/faq.md",
+      "language": "zh-Hans",
+      "title": "常见问题 | Vested KSA",
+      "description": "Vested KSA 解答有关在沙特阿拉伯设立企业和开展业务的常见问题。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/faq"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/faq"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/faq"
         },
         {
           "hreflang": "x-default",
@@ -437,6 +1461,74 @@
           "href": "https://vestedksa.com/privacy"
         },
         {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/privacy"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/privacy"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/privacy"
+        }
+      ],
+      "publicLinkCount": 5,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/privacy",
+      "canonical": "https://vestedksa.com/ar/privacy",
+      "source": "/ar/privacy.html",
+      "sidecar": "/markdown/ar/privacy.md",
+      "direct": "/ar/privacy.md",
+      "language": "ar",
+      "title": "سياسة الخصوصية | Vested KSA",
+      "description": "سياسة الخصوصية لدى Vested KSA. تعرّف على كيفية حماية بياناتك وخصوصيتك.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/privacy"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/privacy"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/privacy"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/privacy"
+        }
+      ],
+      "publicLinkCount": 5,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/privacy",
+      "canonical": "https://vestedksa.com/zh/privacy",
+      "source": "/zh/privacy.html",
+      "sidecar": "/markdown/zh/privacy.md",
+      "direct": "/zh/privacy.md",
+      "language": "zh-Hans",
+      "title": "隐私政策 | Vested KSA",
+      "description": "Vested KSA 隐私政策。了解我们如何保护您的数据和隐私。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/privacy"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/privacy"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/privacy"
+        },
+        {
           "hreflang": "x-default",
           "href": "https://vestedksa.com/privacy"
         }
@@ -457,6 +1549,74 @@
         {
           "hreflang": "en",
           "href": "https://vestedksa.com/terms"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/terms"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/terms"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/terms"
+        }
+      ],
+      "publicLinkCount": 4,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/terms",
+      "canonical": "https://vestedksa.com/ar/terms",
+      "source": "/ar/terms.html",
+      "sidecar": "/markdown/ar/terms.md",
+      "direct": "/ar/terms.md",
+      "language": "ar",
+      "title": "شروط الخدمة | Vested KSA",
+      "description": "شروط خدمة Vested KSA. اطّلع على الشروط والأحكام التي تنظّم استخدام خدماتنا وموقعنا الإلكتروني.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/terms"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/terms"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/terms"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/terms"
+        }
+      ],
+      "publicLinkCount": 4,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/terms",
+      "canonical": "https://vestedksa.com/zh/terms",
+      "source": "/zh/terms.html",
+      "sidecar": "/markdown/zh/terms.md",
+      "direct": "/zh/terms.md",
+      "language": "zh-Hans",
+      "title": "服务条款 | Vested KSA",
+      "description": "Vested KSA 服务条款。请查阅使用我们的网站和服务须遵守的条款与条件。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/terms"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/terms"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/terms"
         },
         {
           "hreflang": "x-default",

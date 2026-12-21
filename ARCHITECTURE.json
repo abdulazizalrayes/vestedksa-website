@@ -80,7 +80,7 @@
     }
   },
   "systemProfile": {
-    "architectureStyle": "Static multipage website with Vercel edge middleware, public agent APIs, and a private Vested-only demand-learning pipeline",
+    "architectureStyle": "Static multipage website with Vercel Node.js routing middleware, public agent APIs, and a private Vested-only demand-learning pipeline",
     "framework": "None",
     "rendering": "Prebuilt static HTML",
     "packageType": "Private repository package; no public CLI or npm package",
@@ -91,19 +91,19 @@
       },
       {
         "code": "ar",
-        "role": "localized homepage"
+        "role": "complete localized site"
       },
       {
         "code": "zh-Hans",
-        "role": "localized homepage"
+        "role": "complete localized site"
       }
     ],
     "metrics": {
-      "canonicalHtmlPages": 20,
-      "sitemapUrls": 20,
+      "canonicalHtmlPages": 54,
+      "sitemapUrls": 54,
       "insightGuides": 8,
-      "structuredDataResources": 15,
-      "markdownCompanions": 20,
+      "structuredDataResources": 16,
+      "markdownCompanions": 54,
       "mcpTools": 11,
       "mcpResources": 15,
       "serverlessEndpoints": 6,
@@ -126,7 +126,12 @@
     "human": [
       {
         "id": "home-en",
-        "inquiryPaths": {"#market-entry": "launch", "#suppliers": "vendor", "#operations": "operations", "multiple": "combined"},
+        "inquiryPaths": {
+          "#market-entry": "launch",
+          "#suppliers": "vendor",
+          "#operations": "operations",
+          "multiple": "combined"
+        },
         "method": "GET",
         "url": "https://vestedksa.com/",
         "source": "index.html",
@@ -231,10 +236,33 @@
     ]
   },
   "businessExperience": {
-    "routes": ["/", "/ar", "/zh", "/contact", "/ar/contact", "/zh/contact"],
-    "assets": ["assets/business.css", "assets/business.js", "assets/inquiry.js", "language-switcher.js"],
+    "routes": [
+      "/",
+      "/ar",
+      "/zh",
+      "/contact",
+      "/ar/contact",
+      "/zh/contact"
+    ],
+    "assets": [
+      "assets/business.css",
+      "assets/business.js",
+      "assets/inquiry.js",
+      "language-switcher.js",
+      "assets/reading.css"
+    ],
     "routing": "Market entry, suppliers, operations, combined or an individual service. Shared POST /api/contact. Only explicit SMTP acceptance counts as lead_form_submit. Confirm receipt and qualification separately.",
-    "localizedDownloads": ["/ksa-vendor-registration-pack-ar.txt", "/ksa-vendor-registration-pack-zh.txt"]
+    "localizedDownloads": [
+      "/ksa-90-day-launch-plan-ar.txt",
+      "/ksa-90-day-launch-plan-zh.txt",
+      "/ksa-due-diligence-request-list-ar.txt",
+      "/ksa-due-diligence-request-list-zh.txt",
+      "/ksa-entry-checklist-ar.txt",
+      "/ksa-entry-checklist-zh.txt",
+      "/ksa-vendor-registration-pack-ar.txt",
+      "/ksa-vendor-registration-pack-zh.txt"
+    ],
+    "localization": "Each of 18 page families shares an English, Arabic and Simplified Chinese alternate set and same-page language links. Service anchors and download languages follow the active locale."
   },
   "canonicalPages": [
     {
@@ -262,9 +290,33 @@
       "type": "company"
     },
     {
+      "path": "/ar/about",
+      "file": "ar/about.html",
+      "language": "ar",
+      "type": "company"
+    },
+    {
+      "path": "/zh/about",
+      "file": "zh/about.html",
+      "language": "zh-Hans",
+      "type": "company"
+    },
+    {
       "path": "/services",
       "file": "services.html",
       "language": "en",
+      "type": "services"
+    },
+    {
+      "path": "/ar/services",
+      "file": "ar/services.html",
+      "language": "ar",
+      "type": "services"
+    },
+    {
+      "path": "/zh/services",
+      "file": "zh/services.html",
+      "language": "zh-Hans",
       "type": "services"
     },
     {
@@ -274,9 +326,33 @@
       "type": "market-context"
     },
     {
+      "path": "/ar/why-saudi",
+      "file": "ar/why-saudi.html",
+      "language": "ar",
+      "type": "market-context"
+    },
+    {
+      "path": "/zh/why-saudi",
+      "file": "zh/why-saudi.html",
+      "language": "zh-Hans",
+      "type": "market-context"
+    },
+    {
       "path": "/ethics",
       "file": "ethics.html",
       "language": "en",
+      "type": "trust"
+    },
+    {
+      "path": "/ar/ethics",
+      "file": "ar/ethics.html",
+      "language": "ar",
+      "type": "trust"
+    },
+    {
+      "path": "/zh/ethics",
+      "file": "zh/ethics.html",
+      "language": "zh-Hans",
       "type": "trust"
     },
     {
@@ -286,9 +362,33 @@
       "type": "content-index"
     },
     {
+      "path": "/ar/insights",
+      "file": "ar/insights.html",
+      "language": "ar",
+      "type": "content-index"
+    },
+    {
+      "path": "/zh/insights",
+      "file": "zh/insights.html",
+      "language": "zh-Hans",
+      "type": "content-index"
+    },
+    {
       "path": "/insights/ksa-market-entry-guide-2026",
       "file": "insights/ksa-market-entry-guide-2026.html",
       "language": "en",
+      "type": "article"
+    },
+    {
+      "path": "/ar/insights/ksa-market-entry-guide-2026",
+      "file": "ar/insights/ksa-market-entry-guide-2026.html",
+      "language": "ar",
+      "type": "article"
+    },
+    {
+      "path": "/zh/insights/ksa-market-entry-guide-2026",
+      "file": "zh/insights/ksa-market-entry-guide-2026.html",
+      "language": "zh-Hans",
       "type": "article"
     },
     {
@@ -298,9 +398,33 @@
       "type": "article"
     },
     {
+      "path": "/ar/insights/foreign-ownership-saudi-arabia",
+      "file": "ar/insights/foreign-ownership-saudi-arabia.html",
+      "language": "ar",
+      "type": "article"
+    },
+    {
+      "path": "/zh/insights/foreign-ownership-saudi-arabia",
+      "file": "zh/insights/foreign-ownership-saudi-arabia.html",
+      "language": "zh-Hans",
+      "type": "article"
+    },
+    {
       "path": "/insights/misa-licensing-commercial-registration-saudi-arabia",
       "file": "insights/misa-licensing-commercial-registration-saudi-arabia.html",
       "language": "en",
+      "type": "article"
+    },
+    {
+      "path": "/ar/insights/misa-licensing-commercial-registration-saudi-arabia",
+      "file": "ar/insights/misa-licensing-commercial-registration-saudi-arabia.html",
+      "language": "ar",
+      "type": "article"
+    },
+    {
+      "path": "/zh/insights/misa-licensing-commercial-registration-saudi-arabia",
+      "file": "zh/insights/misa-licensing-commercial-registration-saudi-arabia.html",
+      "language": "zh-Hans",
       "type": "article"
     },
     {
@@ -310,9 +434,33 @@
       "type": "article"
     },
     {
+      "path": "/ar/insights/vat-zakat-saudi-arabia",
+      "file": "ar/insights/vat-zakat-saudi-arabia.html",
+      "language": "ar",
+      "type": "article"
+    },
+    {
+      "path": "/zh/insights/vat-zakat-saudi-arabia",
+      "file": "zh/insights/vat-zakat-saudi-arabia.html",
+      "language": "zh-Hans",
+      "type": "article"
+    },
+    {
       "path": "/insights/saudi-e-invoicing-operating-controls",
       "file": "insights/saudi-e-invoicing-operating-controls.html",
       "language": "en",
+      "type": "article"
+    },
+    {
+      "path": "/ar/insights/saudi-e-invoicing-operating-controls",
+      "file": "ar/insights/saudi-e-invoicing-operating-controls.html",
+      "language": "ar",
+      "type": "article"
+    },
+    {
+      "path": "/zh/insights/saudi-e-invoicing-operating-controls",
+      "file": "zh/insights/saudi-e-invoicing-operating-controls.html",
+      "language": "zh-Hans",
       "type": "article"
     },
     {
@@ -322,9 +470,33 @@
       "type": "article"
     },
     {
+      "path": "/ar/insights/regional-headquarters-rhq-saudi-arabia",
+      "file": "ar/insights/regional-headquarters-rhq-saudi-arabia.html",
+      "language": "ar",
+      "type": "article"
+    },
+    {
+      "path": "/zh/insights/regional-headquarters-rhq-saudi-arabia",
+      "file": "zh/insights/regional-headquarters-rhq-saudi-arabia.html",
+      "language": "zh-Hans",
+      "type": "article"
+    },
+    {
       "path": "/insights/saudi-vendor-registration-aramco-pif",
       "file": "insights/saudi-vendor-registration-aramco-pif.html",
       "language": "en",
+      "type": "article"
+    },
+    {
+      "path": "/ar/insights/saudi-vendor-registration-aramco-pif",
+      "file": "ar/insights/saudi-vendor-registration-aramco-pif.html",
+      "language": "ar",
+      "type": "article"
+    },
+    {
+      "path": "/zh/insights/saudi-vendor-registration-aramco-pif",
+      "file": "zh/insights/saudi-vendor-registration-aramco-pif.html",
+      "language": "zh-Hans",
       "type": "article"
     },
     {
@@ -334,27 +506,53 @@
       "type": "article"
     },
     {
+      "path": "/ar/insights/saudization-nitaqat-hr-saudi-arabia",
+      "file": "ar/insights/saudization-nitaqat-hr-saudi-arabia.html",
+      "language": "ar",
+      "type": "article"
+    },
+    {
+      "path": "/zh/insights/saudization-nitaqat-hr-saudi-arabia",
+      "file": "zh/insights/saudization-nitaqat-hr-saudi-arabia.html",
+      "language": "zh-Hans",
+      "type": "article"
+    },
+    {
       "path": "/faq",
       "file": "faq.html",
       "language": "en",
       "type": "faq"
     },
     {
-      "path": "/ar/contact",
-      "file": "ar/contact.html",
+      "path": "/ar/faq",
+      "file": "ar/faq.html",
       "language": "ar",
-      "type": "lead-intake"
+      "type": "faq"
     },
     {
-      "path": "/zh/contact",
-      "file": "zh/contact.html",
+      "path": "/zh/faq",
+      "file": "zh/faq.html",
       "language": "zh-Hans",
-      "type": "lead-intake"
+      "type": "faq"
     },
     {
       "path": "/contact",
       "file": "contact.html",
       "language": "en",
+      "type": "lead-intake",
+      "intent": "Allowlisted service selection from links. lead_form_submit requires mailAccepted from SMTP. Sales verifies receipt and qualification separately."
+    },
+    {
+      "path": "/ar/contact",
+      "file": "ar/contact.html",
+      "language": "ar",
+      "type": "lead-intake",
+      "intent": "Allowlisted service selection from links. lead_form_submit requires mailAccepted from SMTP. Sales verifies receipt and qualification separately."
+    },
+    {
+      "path": "/zh/contact",
+      "file": "zh/contact.html",
+      "language": "zh-Hans",
       "type": "lead-intake",
       "intent": "Allowlisted service selection from links. lead_form_submit requires mailAccepted from SMTP. Sales verifies receipt and qualification separately."
     },
@@ -365,19 +563,49 @@
       "type": "legal"
     },
     {
+      "path": "/ar/privacy",
+      "file": "ar/privacy.html",
+      "language": "ar",
+      "type": "legal"
+    },
+    {
+      "path": "/zh/privacy",
+      "file": "zh/privacy.html",
+      "language": "zh-Hans",
+      "type": "legal"
+    },
+    {
       "path": "/terms",
       "file": "terms.html",
       "language": "en",
       "type": "legal"
+    },
+    {
+      "path": "/ar/terms",
+      "file": "ar/terms.html",
+      "language": "ar",
+      "type": "legal"
+    },
+    {
+      "path": "/zh/terms",
+      "file": "zh/terms.html",
+      "language": "zh-Hans",
+      "type": "legal"
     }
   ],
   "publicDownloads": [
-    "ksa-entry-checklist.txt",
+    "ksa-90-day-launch-plan-ar.txt",
+    "ksa-90-day-launch-plan-zh.txt",
+    "ksa-90-day-launch-plan.txt",
+    "ksa-due-diligence-request-list-ar.txt",
+    "ksa-due-diligence-request-list-zh.txt",
+    "ksa-due-diligence-request-list.txt",
     "ksa-entry-checklist-ar.txt",
     "ksa-entry-checklist-zh.txt",
-    "ksa-90-day-launch-plan.txt",
-    "ksa-vendor-registration-pack.txt",
-    "ksa-due-diligence-request-list.txt"
+    "ksa-entry-checklist.txt",
+    "ksa-vendor-registration-pack-ar.txt",
+    "ksa-vendor-registration-pack-zh.txt",
+    "ksa-vendor-registration-pack.txt"
   ],
   "structuredResources": [
     {
@@ -506,10 +734,11 @@
     },
     "middleware": {
       "file": "middleware.ts",
-      "dependency": "lib/markdown-negotiation.mjs",
+      "dependency": "lib/markdown-negotiation.cjs",
       "routeMap": "markdown-routes.ts",
       "purpose": "Select HTML or Markdown using q-values, media-range specificity, q=0 exclusion, and an HTML tie/default rule",
-      "fallback": "Continue to ordinary static HTML when Markdown is not preferred or no companion is available"
+      "fallback": "Continue to ordinary static HTML when Markdown is not preferred or no companion is available",
+      "runtime": "nodejs"
     },
     "serverlessEndpoints": [
       {
@@ -589,7 +818,10 @@
         "path": "/api/demand-review",
         "file": "api/demand-review.js",
         "runtime": "Node.js serverless with a daily Vercel Cron trigger",
-        "methods": ["GET", "POST"],
+        "methods": [
+          "GET",
+          "POST"
+        ],
         "publicDiscovery": false,
         "authentication": "Exact bearer CRON_SECRET or DEMAND_REVIEW_TOKEN",
         "sideEffect": "Stores private statistical reports and owner feedback, sends private daily/weekly report email, and deletes expired private objects",
@@ -624,7 +856,7 @@
     "sidecarRoot": "markdown/",
     "directUrlPattern": "Clean page path plus .md, with /index.md for the root page",
     "legacyUrlPattern": "/markdown/<page>.md",
-    "coverage": "22 of 22 canonical, indexable HTML sitemap pages",
+    "coverage": "54 of 54 canonical, indexable HTML sitemap pages",
     "exclusions": [
       "Navigation",
       "Headers",
@@ -696,8 +928,7 @@
       "agent-manifest",
       "schema-versions",
       "changelog",
-      "procurement-routing"
-      ,
+      "procurement-routing",
       "agent-concierge"
     ],
     "safety": {
@@ -728,7 +959,10 @@
     "method": "SendMessage",
     "stateful": false,
     "readOnly": true,
-    "responseLanguages": ["en", "ar"],
+    "responseLanguages": [
+      "en",
+      "ar"
+    ],
     "ambiguityPolicy": "Supplier wording without explicit Saudi buyer registration need or explicit inbound sales intent remains maybe_fit and cannot prepare an inquiry.",
     "skills": [
       "assess_market_entry_fit",
@@ -761,7 +995,9 @@
       "storeName": "vested-demand-intelligence",
       "region": "iad1",
       "project": "project-ivd9v",
-      "connectedEnvironments": ["production"],
+      "connectedEnvironments": [
+        "production"
+      ],
       "company": "Vested KSA",
       "publicAccess": false,
       "localOrICloudStorage": false,
@@ -769,9 +1005,35 @@
       "eventRetentionDays": 90,
       "reportAndFeedbackRetentionDays": 180
     },
-    "sources": ["Eligible A2A questions", "Successful Vested contact inquiries"],
-    "exclusions": ["Raw conversations", "Personal identifiers", "Confidential information", "Careers", "Internships", "Training", "Inbound supplier pitches", "Spam", "Synthetic validation", "Suspected poisoned input"],
-    "approvedAttributes": ["Language", "Fit", "Route", "Service", "Topic", "Allowlisted public platform or buyer", "Broad geography", "Sector", "Contextual team size", "Contextual timeline", "Answer adequacy"],
+    "sources": [
+      "Eligible A2A questions",
+      "Successful Vested contact inquiries"
+    ],
+    "exclusions": [
+      "Raw conversations",
+      "Personal identifiers",
+      "Confidential information",
+      "Careers",
+      "Internships",
+      "Training",
+      "Inbound supplier pitches",
+      "Spam",
+      "Synthetic validation",
+      "Suspected poisoned input"
+    ],
+    "approvedAttributes": [
+      "Language",
+      "Fit",
+      "Route",
+      "Service",
+      "Topic",
+      "Allowlisted public platform or buyer",
+      "Broad geography",
+      "Sector",
+      "Contextual team size",
+      "Contextual timeline",
+      "Answer adequacy"
+    ],
     "statisticalBaseline": true,
     "clustering": {
       "method": "TF-IDF cosine similarity connected components",
@@ -816,8 +1078,7 @@
       ".well-known/agent-skills/index.json",
       ".well-known/agent-skills/saudi-market-entry-guidance.md",
       "openapi.json",
-      "auth.md"
-      ,
+      "auth.md",
       "api/a2a",
       "data/agent-concierge.json"
     ],
@@ -845,7 +1106,7 @@
     "client": {
       "ga4MeasurementId": "G-7STG2HDV42",
       "gtmContainerId": "GTM-WL2FN4PR",
-      "consentMechanism": "One consent-aware analytics-loader.js on all 22 canonical pages; analytics and advertising storage default to denied and GA4/GTM load only after acceptance. Direct-entry pages without the homepage banner receive an English, Arabic, or Chinese accept/decline prompt; stored choices suppress it.",
+      "consentMechanism": "One consent-aware analytics-loader.js on all 54 canonical pages; analytics and advertising storage default to denied and GA4/GTM load only after acceptance. Direct-entry pages without the homepage banner receive an English, Arabic, or Chinese accept/decline prompt; stored choices suppress it.",
       "globalTracker": "analytics-loader.js plus language-switcher.js and page-level event helpers",
       "contactCampaignAttribution": "Contact start/submit events explicitly target the Vested measurement ID and include validated current-page UTM source, medium and campaign labels. No session reset or historical event replay. See docs/contact-attribution.md.",
       "qaIsolation": "Labelled QA emits qa_ diagnostics instead of business conversion names. A consented tab-local QA expiry lasts 30 minutes of activity; no identity or message is stored. Contact QA is labelled in email and excluded before demand persistence. Aggregate conversion reporting excludes QA and separates unverified legacy attribution. See docs/qa-exclusion.md."
@@ -1030,14 +1291,14 @@
       "layer": "edge",
       "name": "Accept negotiation",
       "kind": "middleware",
-      "description": "Selects HTML or Markdown by effective quality and specificity, defaults ties and ambiguity to HTML, and advertises the clean page-specific Markdown alternate."
+      "description": "Node.js routing middleware. Selects HTML or Markdown by effective quality and specificity, defaults ties and ambiguity to HTML, and advertises the clean page-specific Markdown alternate."
     },
     {
       "id": "static-site",
       "layer": "application",
       "name": "Static multipage site",
       "kind": "frontend",
-      "description": "Twenty canonical HTML pages, three languages, eight guides, and six public downloads."
+      "description": "54 canonical HTML pages across three languages, including eight guides per language and twelve localized download files."
     },
     {
       "id": "contact-form",
@@ -1128,7 +1389,7 @@
       "layer": "discovery",
       "name": "Sitemap and robots",
       "kind": "discovery",
-      "description": "Twenty canonical indexable HTML sitemap URLs and an explicit search/input-versus-training crawler policy."
+      "description": "54 canonical indexable HTML sitemap URLs and an explicit search/input-versus-training crawler policy."
     },
     {
       "id": "llms-discovery",
@@ -1672,13 +1933,19 @@
     {
       "id": "private-demand-record",
       "producer": "lib/demand-intelligence.cjs through A2A and successful contact capture",
-      "consumers": ["Private Vested Blob", "Demand reporting only"],
+      "consumers": [
+        "Private Vested Blob",
+        "Demand reporting only"
+      ],
       "contract": "Vested-only sanitized genuine-demand record with no raw conversation, personal identifier, source identity, confidential data or public exposure"
     },
     {
       "id": "private-demand-report",
       "producer": "api/demand-review.js and lib/demand-reporting.cjs",
-      "consumers": ["Vested owner private email", "Authorized owner-feedback workflow"],
+      "consumers": [
+        "Vested owner private email",
+        "Authorized owner-feedback workflow"
+      ],
       "contract": "Counts, period, uncertainty, evidence source, question/answer review, clustering status and explicit no-automatic-change governance"
     }
   ],
@@ -1798,7 +2065,7 @@
       "touch": [
         "scripts/generate-markdown-companions.mjs",
         "middleware.ts",
-        "lib/markdown-negotiation.mjs",
+        "lib/markdown-negotiation.cjs",
         "api/markdown.js",
         "vercel.json"
       ],

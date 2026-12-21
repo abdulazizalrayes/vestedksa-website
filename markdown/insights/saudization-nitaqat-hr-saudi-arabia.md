@@ -7,7 +7,7 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 source_html: "/insights/saudization-nitaqat-hr-saudi-arabia.html"
 markdown_sidecar: "/markdown/insights/saudization-nitaqat-hr-saudi-arabia.md"
 direct_markdown: "/insights/saudization-nitaqat-hr-saudi-arabia.md"
-alternate_languages: []
+alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia"},{"hreflang":"ar","href":"https://vestedksa.com/ar/insights/saudization-nitaqat-hr-saudi-arabia"},{"hreflang":"zh-Hans","href":"https://vestedksa.com/zh/insights/saudization-nitaqat-hr-saudi-arabia"},{"hreflang":"x-default","href":"https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia"}]
 ---
 
 # Saudization and Nitaqat for International Companies | Vested KSA
@@ -18,6 +18,7 @@ alternate_languages: []
 - Source HTML: /insights/saudization-nitaqat-hr-saudi-arabia.html
 - Markdown sidecar: /markdown/insights/saudization-nitaqat-hr-saudi-arabia.md
 - Direct Markdown: /insights/saudization-nitaqat-hr-saudi-arabia.md
+- Alternate languages: en (https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia), ar (https://vestedksa.com/ar/insights/saudization-nitaqat-hr-saudi-arabia), zh-Hans (https://vestedksa.com/zh/insights/saudization-nitaqat-hr-saudi-arabia), x-default (https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia)
 ## Main Content
 ## Saudization and Nitaqat for International Companies
 Saudi workforce compliance should be planned before the first wave of hiring. Nitaqat status can affect visas, work permits, employee transfers, and the practical ability to scale a local team.
@@ -25,7 +26,7 @@ Published June 6, 2026 by Vested KSA
 ### What Nitaqat is
 Qiwa describes Nitaqat as a nationalization program from the Ministry of Human Resources that requires establishments operating in Saudi Arabia to hire a certain number of Saudi nationals. Qiwa explains that classification depends on nationalization percentage, industry, and establishment size.
 ### Why it matters operationally
-Nitaqat level can affect access to labor-market services. Qiwa states that higher Nitaqat levels receive certain benefits, while Red status can restrict services such as new visas, transfer visas, work-permit renewals, or opening files for new branches or facilities.
+Nitaqat affects which employment services an establishment can use. Under the Ministry’s 2026 guide, establishments in the Red band cannot apply for new visas, receive transfers of expatriate workers, or issue or renew expatriate work permits. Check the current status and available services in Qiwa before making hiring commitments.
 **Planning point:** Nitaqat is not a last-minute HR task. It should be part of the launch model, hiring plan, payroll setup, and visa strategy.
 ### What to plan before hiring
 - Entity activity classification and expected Nitaqat category.
@@ -41,6 +42,7 @@ A Saudi HR plan should connect business needs and regulatory readiness. Start wi
 ### Official sources
 - [Qiwa - What is Nitaqat and how is it calculated?](https://www.qiwa.sa/en/business-owners/manage-establishment/what-nitaqat-and-how-it-calculated)
 - [Qiwa - Nitaqat Calculator](https://www.qiwa.sa/en/tools-and-calculators/nitaqat-calculator)
+- [Ministry of Human Resources and Social Development | Nitaqat guide (Arabic PDF)](https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-alajray-y-ntaqat-almtwr-alnskht-2026.pdf#page=11)
 This guide is general information, not legal advice. Nitaqat requirements vary by activity and workforce size; verify current requirements in Qiwa or with qualified HR/legal advisers.
 Need a Saudi workforce readiness plan?
 [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
@@ -52,6 +54,7 @@ Need a Saudi workforce readiness plan?
 
 - [Qiwa - What is Nitaqat and how is it calculated?](https://www.qiwa.sa/en/business-owners/manage-establishment/what-nitaqat-and-how-it-calculated)
 - [Qiwa - Nitaqat Calculator](https://www.qiwa.sa/en/tools-and-calculators/nitaqat-calculator)
+- [Ministry of Human Resources and Social Development | Nitaqat guide (Arabic PDF)](https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-alajray-y-ntaqat-almtwr-alnskht-2026.pdf#page=11)
 - [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
 - [Discuss these requirements](https://vestedksa.com/contact?service=hr)
 
@@ -63,30 +66,22 @@ Need a Saudi workforce readiness plan?
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Saudization and Nitaqat for International Companies",
+  "name": "Saudization and Nitaqat for International Companies | Vested KSA",
+  "url": "https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia",
   "description": "A practical guide to Saudization, Nitaqat, HR readiness, payroll, and workforce planning for international companies operating in Saudi Arabia.",
+  "inLanguage": "en",
+  "publisher": {
+    "@id": "https://vestedksa.com/#organization"
+  },
   "datePublished": "2026-06-06",
-  "dateModified": "2026-06-06",
   "author": {
     "@type": "Organization",
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "publisher": {
-    "@id": "https://vestedksa.com/#organization"
-  },
-  "mainEntityOfPage": "https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia",
-  "about": [
-    "Saudization",
-    "Nitaqat",
-    "Saudi HR",
-    "Saudi payroll",
-    "Qiwa"
-  ],
-  "citation": [
-    "https://www.qiwa.sa/en/business-owners/manage-establishment/what-nitaqat-and-how-it-calculated",
-    "https://www.qiwa.sa/en/tools-and-calculators/nitaqat-calculator"
-  ]
+  "dateModified": "2026-06-06",
+  "headline": "Saudization and Nitaqat for International Companies",
+  "mainEntityOfPage": "https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia"
 }
 ```
 
@@ -112,7 +107,7 @@ Need a Saudi workforce readiness plan?
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Saudization and Nitaqat",
+      "name": "Saudization and Nitaqat for International Companies",
       "item": "https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia"
     }
   ]

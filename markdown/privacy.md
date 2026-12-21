@@ -7,7 +7,7 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 source_html: "/privacy.html"
 markdown_sidecar: "/markdown/privacy.md"
 direct_markdown: "/privacy.md"
-alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/privacy"},{"hreflang":"x-default","href":"https://vestedksa.com/privacy"}]
+alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/privacy"},{"hreflang":"ar","href":"https://vestedksa.com/ar/privacy"},{"hreflang":"zh-Hans","href":"https://vestedksa.com/zh/privacy"},{"hreflang":"x-default","href":"https://vestedksa.com/privacy"}]
 ---
 
 # Privacy Policy - Vested KSA
@@ -18,7 +18,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/privacy"},{
 - Source HTML: /privacy.html
 - Markdown sidecar: /markdown/privacy.md
 - Direct Markdown: /privacy.md
-- Alternate languages: en (https://vestedksa.com/privacy), x-default (https://vestedksa.com/privacy)
+- Alternate languages: en (https://vestedksa.com/privacy), ar (https://vestedksa.com/ar/privacy), zh-Hans (https://vestedksa.com/zh/privacy), x-default (https://vestedksa.com/privacy)
 ## Main Content
 ## Privacy Policy
 Last updated: March 23, 2026
@@ -74,14 +74,14 @@ You can control cookie settings through your browser preferences. Disabling cert
 ### 6. Third-Party Services
 We use third-party services that may collect information about you:
 #### Google Analytics
-We use Google Analytics to analyze Site traffic and user behavior. Google Analytics collects information anonymously and reports website trends. You can opt-out of Google Analytics by installing the [Google Analytics opt-out browser extension](https://tools.google.com/dlpage/gaoptout) .
+With your consent, we use Google Analytics to understand how visitors use this site. To opt out, you can install the [Google Analytics opt-out browser extension](https://tools.google.com/dlpage/gaoptout) .
 #### Email Service Providers
 We may use third-party email services to send communications. Your email address may be processed by these providers in accordance with their privacy policies.
 We encourage you to review the privacy policies of these third parties before providing information or interacting with their services.
 ### 7. Data Retention
 We retain your personal information for as long as necessary to fulfill the purposes for which it was collected, unless a longer retention period is required by law. Typically:
 - Contact form data: Up to 2 years
-- Analytics data: 26 months (default Google Analytics retention)
+- Analytics data: up to 26 months, depending on data type and Google Analytics settings.
 - Email communications: Until you unsubscribe or 2 years, whichever is longer
 - Transactional records: As required by applicable laws (typically 3-7 years)
 ### 8. Your Privacy Rights
@@ -106,7 +106,7 @@ Our Site may contain links to third-party websites. This Privacy Policy applies 
 We may update this Privacy Policy from time to time to reflect changes in our practices, technology, legal requirements, or other factors. We will notify you of material changes by updating the "Last updated" date at the top of this page. Your continued use of our Site following any changes constitutes your acceptance of the updated Privacy Policy.
 ### 13. Contact Us
 If you have questions about this Privacy Policy, wish to exercise your privacy rights, or want to report a privacy concern, please contact us:
-**Vested KSA** Email: [hello@vestedksa.com](mailto:hello@vestedksa.com) Phone: [+966 50 006 7865](tel:+966500067865) WhatsApp: [Message Vested KSA](https://wa.me/966500067865?text=Hello%20Vested%20KSA%2C%20I%20am%20contacting%20you%20through%20the%20Vested%20KSA%20website%20regarding%20Saudi%20market-entry%20support.) Location: Tahliyah St, Olaya Riyadh, Saudi Arabia Website: [https://vestedksa.com](https://vestedksa.com/)
+**Vested KSA** Email: [hello@vestedksa.com](mailto:hello@vestedksa.com) Phone: [+966 50 006 7865](tel:+966500067865) WhatsApp: [Message Vested KSA](https://wa.me/966500067865?text=Hello%20Vested%20KSA%2C%20I%20would%20like%20to%20discuss%20business%20support%20in%20Saudi%20Arabia.) Location: Tahliyah St, Olaya Riyadh, Saudi Arabia Website: [https://vestedksa.com](https://vestedksa.com/)
 We will respond to your request within 30 days or as required by applicable law.
 ### 14. Your Consent
 By using our Site and providing us with personal information, you consent to the collection, use, and processing of your data as described in this Privacy Policy.
@@ -118,7 +118,7 @@ By using our Site and providing us with personal information, you consent to the
 - [Google Analytics opt-out browser extension](https://tools.google.com/dlpage/gaoptout)
 - [hello@vestedksa.com](mailto:hello@vestedksa.com)
 - [+966 50 006 7865](tel:+966500067865)
-- [Message Vested KSA](https://wa.me/966500067865?text=Hello%20Vested%20KSA%2C%20I%20am%20contacting%20you%20through%20the%20Vested%20KSA%20website%20regarding%20Saudi%20market-entry%20support.)
+- [Message Vested KSA](https://wa.me/966500067865?text=Hello%20Vested%20KSA%2C%20I%20would%20like%20to%20discuss%20business%20support%20in%20Saudi%20Arabia.)
 - [https://vestedksa.com](https://vestedksa.com/)
 
 ## Public Structured Data
@@ -129,9 +129,10 @@ By using our Site and providing us with personal information, you consent to the
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Privacy Policy",
-  "description": "Privacy Policy for Vested KSA - Learn how we protect your data and privacy.",
+  "name": "Privacy Policy - Vested KSA",
   "url": "https://vestedksa.com/privacy",
+  "description": "Privacy Policy for Vested KSA - Learn how we protect your data and privacy.",
+  "inLanguage": "en",
   "publisher": {
     "@id": "https://vestedksa.com/#organization"
   }
@@ -149,7 +150,7 @@ By using our Site and providing us with personal information, you consent to the
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://vestedksa.com"
+      "item": "https://vestedksa.com/"
     },
     {
       "@type": "ListItem",
