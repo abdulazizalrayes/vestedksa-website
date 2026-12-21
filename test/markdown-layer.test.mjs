@@ -8,7 +8,7 @@ import {
   resolveMarkdownEntry,
   resolveSidecarEntry,
   selectRepresentation,
-} from "../lib/markdown-negotiation.mjs";
+} from "../lib/markdown-negotiation.cjs";
 import manifest from "../markdown/manifest.json" with { type: "json" };
 
 const require = createRequire(import.meta.url);

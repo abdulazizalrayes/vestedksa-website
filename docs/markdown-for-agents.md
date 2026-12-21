@@ -35,7 +35,7 @@ This means public search crawling is allowed, AI assistants may use public page 
 - `markdown-routes.ts`: generated route map consumed by Vercel Routing Middleware.
 - `middleware.ts`: performs standards-correct `Accept` negotiation, advertises clean Markdown alternates, and rewrites eligible requests.
 - `api/markdown.js`: serves Markdown with canonical, language, location, vary, and content policy headers.
-- `lib/markdown-negotiation.mjs`: shared Accept-header parsing and route resolution.
+- `lib/markdown-negotiation.cjs`: shared Accept-header parsing and route resolution.
 - `.well-known/ai-catalog.json`: static Agentic Resource Discovery catalog for the public MCP, OpenAPI, agent skills, and API catalog.
 - `scripts/generate-markdown-companions.mjs`: structured parser generator with `--check` mode.
 - `scripts/validate-markdown-layer.mjs`: repeatable local validation.

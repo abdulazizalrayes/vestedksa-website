@@ -8,7 +8,7 @@ import {
   resolveMarkdownEntry,
   resolveSidecarEntry,
   selectRepresentation,
-} from "../lib/markdown-negotiation.mjs";
+} from "../lib/markdown-negotiation.cjs";
 
 const ROOT = process.cwd();
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "markdown", "manifest.json"), "utf8"));

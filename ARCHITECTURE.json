@@ -734,7 +734,7 @@
     },
     "middleware": {
       "file": "middleware.ts",
-      "dependency": "lib/markdown-negotiation.mjs",
+      "dependency": "lib/markdown-negotiation.cjs",
       "routeMap": "markdown-routes.ts",
       "purpose": "Select HTML or Markdown using q-values, media-range specificity, q=0 exclusion, and an HTML tie/default rule",
       "fallback": "Continue to ordinary static HTML when Markdown is not preferred or no companion is available",
@@ -2065,7 +2065,7 @@
       "touch": [
         "scripts/generate-markdown-companions.mjs",
         "middleware.ts",
-        "lib/markdown-negotiation.mjs",
+        "lib/markdown-negotiation.cjs",
         "api/markdown.js",
         "vercel.json"
       ],
