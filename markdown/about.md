@@ -7,7 +7,7 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 source_html: "/about.html"
 markdown_sidecar: "/markdown/about.md"
 direct_markdown: "/about.md"
-alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/about"},{"hreflang":"x-default","href":"https://vestedksa.com/about"}]
+alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/about"},{"hreflang":"ar","href":"https://vestedksa.com/ar/about"},{"hreflang":"zh-Hans","href":"https://vestedksa.com/zh/about"},{"hreflang":"x-default","href":"https://vestedksa.com/about"}]
 ---
 
 # About Vested | Operations Partner for International Companies in Saudi Arabia
@@ -18,13 +18,13 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/about"},{"h
 - Source HTML: /about.html
 - Markdown sidecar: /markdown/about.md
 - Direct Markdown: /about.md
-- Alternate languages: en (https://vestedksa.com/about), x-default (https://vestedksa.com/about)
+- Alternate languages: en (https://vestedksa.com/about), ar (https://vestedksa.com/ar/about), zh-Hans (https://vestedksa.com/zh/about), x-default (https://vestedksa.com/about)
 ## Main Content
 ## Who we are.
 A team built to help international companies succeed in Saudi Arabia.
 ### Our Story
-When international companies decide to enter Saudi Arabia, they face a gap that no single consultant can fill. They need operational expertise, local market knowledge, compliance guidance, and a partner they can trust—someone who understands both the expectations of Western executives and the realities of Saudi business.
-Vested was founded by people who lived this gap. We've spent years working across the border, navigating the complexity, building networks, and understanding what it truly takes to help a foreign company not just establish itself in Saudi Arabia, but grow there—compliantly and confidently.
+When international companies decide to enter Saudi Arabia, they face a gap that no single consultant can fill. They need operational expertise, local market knowledge, compliance guidance, and a partner they can trust, someone who understands both the expectations of Western executives and the realities of Saudi business.
+Vested was founded by people who lived this gap. We've spent years working across the border, navigating the complexity, building networks, and understanding what it truly takes to help a foreign company not just establish itself in Saudi Arabia, but grow there with confidence and in compliance with local requirements.
 We built Vested because we realized that the best operations partner needed to be someone accountable, verified, and transparent. Someone who would be there from day one through year five. Someone who would move at startup speed while respecting Saudi Arabia's market dynamics. That's us.
 ### Mission & Vision
 #### Our Mission
@@ -37,7 +37,7 @@ We operate with full visibility. No hidden fees, no surprises, no ambiguity.
 #### Accountability
 Every engagement is founder-led. We take personal responsibility for your success.
 #### Speed
-We move fast because your opportunity won't wait. Weeks, not months.
+Before work starts, we agree on the timeline and identify which steps depend on other tasks or approvals.
 #### Integrity
 We do what we say. Our reputation is our most valuable asset.
 ### Leadership
@@ -74,10 +74,11 @@ Expanded public resources for international companies evaluating Saudi ownership
 {
   "@context": "https://schema.org",
   "@type": "AboutPage",
-  "name": "About Vested",
-  "description": "Learn about Vested KSA, the market-entry and operations partner helping international companies establish and operate in Saudi Arabia.",
+  "name": "About Vested | Operations Partner for International Companies in Saudi Arabia",
   "url": "https://vestedksa.com/about",
-  "organization": {
+  "description": "Learn about Vested KSA, the market-entry and operations partner helping international companies establish and operate in Saudi Arabia.",
+  "inLanguage": "en",
+  "publisher": {
     "@id": "https://vestedksa.com/#organization"
   }
 }
@@ -94,12 +95,12 @@ Expanded public resources for international companies evaluating Saudi ownership
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://vestedksa.com"
+      "item": "https://vestedksa.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "About",
+      "name": "Who we are.",
       "item": "https://vestedksa.com/about"
     }
   ]

@@ -7,7 +7,7 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 source_html: "/insights/regional-headquarters-rhq-saudi-arabia.html"
 markdown_sidecar: "/markdown/insights/regional-headquarters-rhq-saudi-arabia.md"
 direct_markdown: "/insights/regional-headquarters-rhq-saudi-arabia.md"
-alternate_languages: []
+alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia"},{"hreflang":"ar","href":"https://vestedksa.com/ar/insights/regional-headquarters-rhq-saudi-arabia"},{"hreflang":"zh-Hans","href":"https://vestedksa.com/zh/insights/regional-headquarters-rhq-saudi-arabia"},{"hreflang":"x-default","href":"https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia"}]
 ---
 
 # Regional Headquarters (RHQ) Program in Saudi Arabia | Vested KSA
@@ -18,9 +18,10 @@ alternate_languages: []
 - Source HTML: /insights/regional-headquarters-rhq-saudi-arabia.html
 - Markdown sidecar: /markdown/insights/regional-headquarters-rhq-saudi-arabia.md
 - Direct Markdown: /insights/regional-headquarters-rhq-saudi-arabia.md
+- Alternate languages: en (https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia), ar (https://vestedksa.com/ar/insights/regional-headquarters-rhq-saudi-arabia), zh-Hans (https://vestedksa.com/zh/insights/regional-headquarters-rhq-saudi-arabia), x-default (https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia)
 ## Main Content
 ## Regional Headquarters (RHQ) Program in Saudi Arabia
-Saudi Arabia's RHQ program is relevant for multinational companies that want the Kingdom to become a regional management base, not just a sales market. The decision should be made around substance, governance, and operating capability.
+A Saudi regional headquarters (RHQ) manages activities across the region. MISA limits its direct revenue-generating operations to activities covered by the RHQ licence. Decide which management functions, decision rights and resources will actually move to the Kingdom, and assess any separate sales operations on their own terms.
 Published June 6, 2026 by Vested KSA
 ### What the RHQ program is
 MISA describes RHQ as a program inviting global companies to relocate regional headquarters to Saudi Arabia, established as a joint initiative between the Ministry of Investment and the Royal Commission for Riyadh City. MISA's FAQ describes the program as a joint initiative to position the Kingdom as a leading regional hub for multinational companies.
@@ -67,30 +68,22 @@ Considering an RHQ or Saudi regional operating base?
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Regional Headquarters (RHQ) Program in Saudi Arabia",
+  "name": "Regional Headquarters (RHQ) Program in Saudi Arabia | Vested KSA",
+  "url": "https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia",
   "description": "A practical guide to Saudi Arabia's Regional Headquarters program for multinational companies evaluating RHQ licensing, local operations, and governance.",
+  "inLanguage": "en",
+  "publisher": {
+    "@id": "https://vestedksa.com/#organization"
+  },
   "datePublished": "2026-06-06",
-  "dateModified": "2026-06-06",
   "author": {
     "@type": "Organization",
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "publisher": {
-    "@id": "https://vestedksa.com/#organization"
-  },
-  "mainEntityOfPage": "https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia",
-  "about": [
-    "Regional Headquarters",
-    "RHQ Saudi Arabia",
-    "MISA",
-    "Riyadh headquarters"
-  ],
-  "citation": [
-    "https://eservices.misa.gov.sa/en/rhq",
-    "https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf",
-    "https://eservices.misa.gov.sa/en/investorServicesOverview"
-  ]
+  "dateModified": "2026-06-06",
+  "headline": "Regional Headquarters (RHQ) Program in Saudi Arabia",
+  "mainEntityOfPage": "https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia"
 }
 ```
 
@@ -116,7 +109,7 @@ Considering an RHQ or Saudi regional operating base?
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Regional Headquarters Program",
+      "name": "Regional Headquarters (RHQ) Program in Saudi Arabia",
       "item": "https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia"
     }
   ]

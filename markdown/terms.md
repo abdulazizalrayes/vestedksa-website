@@ -7,7 +7,7 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 source_html: "/terms.html"
 markdown_sidecar: "/markdown/terms.md"
 direct_markdown: "/terms.md"
-alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/terms"},{"hreflang":"x-default","href":"https://vestedksa.com/terms"}]
+alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/terms"},{"hreflang":"ar","href":"https://vestedksa.com/ar/terms"},{"hreflang":"zh-Hans","href":"https://vestedksa.com/zh/terms"},{"hreflang":"x-default","href":"https://vestedksa.com/terms"}]
 ---
 
 # Terms of Service - Vested KSA
@@ -18,7 +18,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/terms"},{"h
 - Source HTML: /terms.html
 - Markdown sidecar: /markdown/terms.md
 - Direct Markdown: /terms.md
-- Alternate languages: en (https://vestedksa.com/terms), x-default (https://vestedksa.com/terms)
+- Alternate languages: en (https://vestedksa.com/terms), ar (https://vestedksa.com/ar/terms), zh-Hans (https://vestedksa.com/zh/terms), x-default (https://vestedksa.com/terms)
 ## Main Content
 ## Terms of Service
 Last updated: March 23, 2026
@@ -99,7 +99,7 @@ If any provision of these Terms is determined to be invalid or unenforceable by 
 Vested KSA's failure to enforce any provision of these Terms shall not be construed as a waiver of such provision or the right to enforce it. The waiver of any one provision shall not constitute the waiver of any other provision.
 ### 18. Contact Information
 If you have any questions about these Terms or the Site, please contact us:
-**Vested KSA** Email: [hello@vestedksa.com](mailto:hello@vestedksa.com) Phone: [+966 50 006 7865](tel:+966500067865) WhatsApp: [Message Vested KSA](https://wa.me/966500067865?text=Hello%20Vested%20KSA%2C%20I%20am%20contacting%20you%20through%20the%20Vested%20KSA%20website%20regarding%20Saudi%20market-entry%20support.) Location: Tahliyah St, Olaya Riyadh, Saudi Arabia Website: [https://vestedksa.com](https://vestedksa.com/)
+**Vested KSA** Email: [hello@vestedksa.com](mailto:hello@vestedksa.com) Phone: [+966 50 006 7865](tel:+966500067865) WhatsApp: [Message Vested KSA](https://wa.me/966500067865?text=Hello%20Vested%20KSA%2C%20I%20would%20like%20to%20discuss%20business%20support%20in%20Saudi%20Arabia.) Location: Tahliyah St, Olaya Riyadh, Saudi Arabia Website: [https://vestedksa.com](https://vestedksa.com/)
 ### 19. Acknowledgment
 BY ACCESSING AND USING THIS SITE, YOU ACKNOWLEDGE THAT YOU HAVE READ THESE TERMS, UNDERSTAND THEM, AND AGREE TO BE BOUND BY THEM. IF YOU DO NOT AGREE WITH THESE TERMS, DO NOT USE THIS SITE.
 
@@ -109,7 +109,7 @@ BY ACCESSING AND USING THIS SITE, YOU ACKNOWLEDGE THAT YOU HAVE READ THESE TERMS
 
 - [hello@vestedksa.com](mailto:hello@vestedksa.com)
 - [+966 50 006 7865](tel:+966500067865)
-- [Message Vested KSA](https://wa.me/966500067865?text=Hello%20Vested%20KSA%2C%20I%20am%20contacting%20you%20through%20the%20Vested%20KSA%20website%20regarding%20Saudi%20market-entry%20support.)
+- [Message Vested KSA](https://wa.me/966500067865?text=Hello%20Vested%20KSA%2C%20I%20would%20like%20to%20discuss%20business%20support%20in%20Saudi%20Arabia.)
 - [https://vestedksa.com](https://vestedksa.com/)
 
 ## Public Structured Data
@@ -120,9 +120,10 @@ BY ACCESSING AND USING THIS SITE, YOU ACKNOWLEDGE THAT YOU HAVE READ THESE TERMS
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Terms of Service",
-  "description": "Terms of Service for Vested KSA - Review our terms and conditions for using our services and website.",
+  "name": "Terms of Service - Vested KSA",
   "url": "https://vestedksa.com/terms",
+  "description": "Terms of Service for Vested KSA - Review our terms and conditions for using our services and website.",
+  "inLanguage": "en",
   "publisher": {
     "@id": "https://vestedksa.com/#organization"
   }
@@ -140,7 +141,7 @@ BY ACCESSING AND USING THIS SITE, YOU ACKNOWLEDGE THAT YOU HAVE READ THESE TERMS
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://vestedksa.com"
+      "item": "https://vestedksa.com/"
     },
     {
       "@type": "ListItem",

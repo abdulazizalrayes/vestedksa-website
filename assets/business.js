@@ -9,7 +9,7 @@
   }
 
   const page = {
-    page_type: document.getElementById('contactForm') ? 'contact' : 'home',
+    page_type: document.body.dataset.pageType || (document.getElementById('contactForm') ? 'contact' : 'home'),
     page_path: location.pathname,
     page_locale: document.documentElement.lang,
   };

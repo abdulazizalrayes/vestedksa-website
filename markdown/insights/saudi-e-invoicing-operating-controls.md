@@ -7,7 +7,7 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 source_html: "/insights/saudi-e-invoicing-operating-controls.html"
 markdown_sidecar: "/markdown/insights/saudi-e-invoicing-operating-controls.md"
 direct_markdown: "/insights/saudi-e-invoicing-operating-controls.md"
-alternate_languages: []
+alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/saudi-e-invoicing-operating-controls"},{"hreflang":"ar","href":"https://vestedksa.com/ar/insights/saudi-e-invoicing-operating-controls"},{"hreflang":"zh-Hans","href":"https://vestedksa.com/zh/insights/saudi-e-invoicing-operating-controls"},{"hreflang":"x-default","href":"https://vestedksa.com/insights/saudi-e-invoicing-operating-controls"}]
 ---
 
 # Saudi E-Invoicing and Finance Controls | Vested KSA
@@ -18,6 +18,7 @@ alternate_languages: []
 - Source HTML: /insights/saudi-e-invoicing-operating-controls.html
 - Markdown sidecar: /markdown/insights/saudi-e-invoicing-operating-controls.md
 - Direct Markdown: /insights/saudi-e-invoicing-operating-controls.md
+- Alternate languages: en (https://vestedksa.com/insights/saudi-e-invoicing-operating-controls), ar (https://vestedksa.com/ar/insights/saudi-e-invoicing-operating-controls), zh-Hans (https://vestedksa.com/zh/insights/saudi-e-invoicing-operating-controls), x-default (https://vestedksa.com/insights/saudi-e-invoicing-operating-controls)
 ## Main Content
 ## Saudi E-Invoicing and Finance Controls
 Finance readiness is not only about tax registration. International companies need invoice workflows, approval records, document ownership, and system decisions before the first Saudi transaction.
@@ -28,7 +29,7 @@ For a new Saudi operation, the practical question is not only whether the compan
 **Operating reality:** customer portals, procurement teams, banks, auditors, and tax advisers often ask for the same evidence in different formats. A clean finance-control model saves time across all of them.
 ### Controls to define before launch
 - Invoice owner, reviewer, issuer, and approver.
-- Arabic and English invoice templates, where required by the customer or tax workflow.
+- Arabic templates for tax invoices and simplified tax invoices, with all visible data in Arabic. English may be added alongside Arabic.
 - VAT number, CR, national address, bank details, and customer-required fields.
 - Document archive for contracts, purchase orders, delivery evidence, invoices, and payment approvals.
 - Vendor onboarding checks, including bank letters, tax records, and service scope approvals.
@@ -69,30 +70,22 @@ Need a Saudi finance-control plan?
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Saudi E-Invoicing and Finance Controls",
+  "name": "Saudi E-Invoicing and Finance Controls | Vested KSA",
+  "url": "https://vestedksa.com/insights/saudi-e-invoicing-operating-controls",
   "description": "A practical guide to Saudi e-invoicing and finance operating controls for international companies entering Saudi Arabia.",
+  "inLanguage": "en",
+  "publisher": {
+    "@id": "https://vestedksa.com/#organization"
+  },
   "datePublished": "2026-06-18",
-  "dateModified": "2026-06-18",
   "author": {
     "@type": "Organization",
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "publisher": {
-    "@id": "https://vestedksa.com/#organization"
-  },
-  "mainEntityOfPage": "https://vestedksa.com/insights/saudi-e-invoicing-operating-controls",
-  "about": [
-    "Saudi e-invoicing",
-    "ZATCA",
-    "Finance controls",
-    "Saudi market entry"
-  ],
-  "citation": [
-    "https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx",
-    "https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/What-is-e-invoicing.aspx",
-    "https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/Roll-out-phases.aspx"
-  ]
+  "dateModified": "2026-06-18",
+  "headline": "Saudi E-Invoicing and Finance Controls",
+  "mainEntityOfPage": "https://vestedksa.com/insights/saudi-e-invoicing-operating-controls"
 }
 ```
 

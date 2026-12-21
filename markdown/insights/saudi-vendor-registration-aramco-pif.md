@@ -7,7 +7,7 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 source_html: "/insights/saudi-vendor-registration-aramco-pif.html"
 markdown_sidecar: "/markdown/insights/saudi-vendor-registration-aramco-pif.md"
 direct_markdown: "/insights/saudi-vendor-registration-aramco-pif.md"
-alternate_languages: []
+alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif"},{"hreflang":"ar","href":"https://vestedksa.com/ar/insights/saudi-vendor-registration-aramco-pif"},{"hreflang":"zh-Hans","href":"https://vestedksa.com/zh/insights/saudi-vendor-registration-aramco-pif"},{"hreflang":"x-default","href":"https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif"}]
 ---
 
 # Saudi Vendor Registration: Aramco, SABIC, NEOM and PIF Companies | Vested KSA
@@ -18,6 +18,7 @@ alternate_languages: []
 - Source HTML: /insights/saudi-vendor-registration-aramco-pif.html
 - Markdown sidecar: /markdown/insights/saudi-vendor-registration-aramco-pif.md
 - Direct Markdown: /insights/saudi-vendor-registration-aramco-pif.md
+- Alternate languages: en (https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif), ar (https://vestedksa.com/ar/insights/saudi-vendor-registration-aramco-pif), zh-Hans (https://vestedksa.com/zh/insights/saudi-vendor-registration-aramco-pif), x-default (https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif)
 ## Main Content
 ## Saudi Vendor Registration: Aramco, SABIC, NEOM and PIF Companies
 For many foreign companies, the sales bottleneck is not incorporation. It is becoming credible and complete enough to pass customer, supplier, and procurement registration requirements with major Saudi buyers.
@@ -69,33 +70,22 @@ Need a Saudi vendor-readiness pack?
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Saudi Vendor Registration: Aramco, SABIC, NEOM and PIF Companies",
+  "name": "Saudi Vendor Registration: Aramco, SABIC, NEOM and PIF Companies | Vested KSA",
+  "url": "https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif",
   "description": "A practical guide to Saudi vendor registration readiness for Aramco, SABIC, NEOM, Red Sea Global, and PIF portfolio opportunities.",
+  "inLanguage": "en",
+  "publisher": {
+    "@id": "https://vestedksa.com/#organization"
+  },
   "datePublished": "2026-06-06",
-  "dateModified": "2026-06-06",
   "author": {
     "@type": "Organization",
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "publisher": {
-    "@id": "https://vestedksa.com/#organization"
-  },
-  "mainEntityOfPage": "https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif",
-  "about": [
-    "Saudi vendor registration",
-    "Aramco suppliers",
-    "SABIC supplier registration",
-    "NEOM supplier portal",
-    "PIF portfolio companies"
-  ],
-  "citation": [
-    "https://www.aramco.com/en/what-we-do/suppliers",
-    "https://supplier.sabic.com/RegisterSABICSupplier.aspx",
-    "https://www.neom.com/en-us/our-business/suppliers",
-    "https://www.redseaglobal.com/en/vendor-registration/",
-    "https://www.pif.gov.sa/-/media/project/pif-corporate/pif-corporate-site/private-sector-hub/pdfs/supplier-development-program-initiatives-directory-english.pdf"
-  ]
+  "dateModified": "2026-06-06",
+  "headline": "Saudi Vendor Registration: Aramco, SABIC, NEOM and PIF Companies",
+  "mainEntityOfPage": "https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif"
 }
 ```
 
@@ -121,7 +111,7 @@ Need a Saudi vendor-readiness pack?
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Saudi Vendor Registration",
+      "name": "Saudi Vendor Registration: Aramco, SABIC, NEOM and PIF Companies",
       "item": "https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif"
     }
   ]

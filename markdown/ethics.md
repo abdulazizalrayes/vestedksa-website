@@ -7,7 +7,7 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 source_html: "/ethics.html"
 markdown_sidecar: "/markdown/ethics.md"
 direct_markdown: "/ethics.md"
-alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/ethics"},{"hreflang":"x-default","href":"https://vestedksa.com/ethics"}]
+alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/ethics"},{"hreflang":"ar","href":"https://vestedksa.com/ar/ethics"},{"hreflang":"zh-Hans","href":"https://vestedksa.com/zh/ethics"},{"hreflang":"x-default","href":"https://vestedksa.com/ethics"}]
 ---
 
 # Ethics & Governance | Vested KSA
@@ -18,7 +18,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/ethics"},{"
 - Source HTML: /ethics.html
 - Markdown sidecar: /markdown/ethics.md
 - Direct Markdown: /ethics.md
-- Alternate languages: en (https://vestedksa.com/ethics), x-default (https://vestedksa.com/ethics)
+- Alternate languages: en (https://vestedksa.com/ethics), ar (https://vestedksa.com/ar/ethics), zh-Hans (https://vestedksa.com/zh/ethics), x-default (https://vestedksa.com/ethics)
 ## Main Content
 ## Ethics & Governance.
 How we operate. What we stand for. The standards we hold ourselves to.
@@ -42,12 +42,12 @@ Employees and contractors can report misconduct confidentially, without fear of 
 #### Zero Tolerance for Fraud
 Any employee or partner engaged in fraud is immediately terminated and reported to relevant authorities. We don't hide problems.
 #### Professional Excellence
-Our team is trained, certified, and experienced. We don't cut corners. We maintain high standards because it's the right thing to do.
+Ask which qualifications are relevant to your work and what evidence can be shared.
 ### Financial Transparency
 Your money is yours. We are custodians, not owners. Here's how we protect it.
 **Every client gets a dedicated account ledger.** Monthly, we provide detailed reporting of all transactions, fees, and activities. No surprises. No hidden costs. Open-book operations.
-#### Segregated Client Funds
-Client funds are held in segregated bank accounts, separate from Vested's operational accounts. In the event of insolvency (which won't happen, but hypothetically), client funds are protected.
+#### Client funds
+Before transferring money, obtain written confirmation of how any client funds will be held, who can approve payments and how transactions will be reconciled.
 #### Monthly Reporting
 Every client receives a monthly statement showing all deposits, expenses, transactions, and balances. You always know where your money is.
 #### Financial review
@@ -61,7 +61,7 @@ We identify filing requirements for the agreed activities, coordinate applicatio
 #### International Standards
 Share your organisation’s policies before the engagement so we can identify applicable controls, evidence requirements and gaps.
 #### AML & KYC Procedures
-We conduct Anti-Money Laundering and Know-Your-Customer checks on all clients and partners. We maintain transaction records. We report suspicious activity when required by law.
+Anti-money laundering and know-your-customer requirements depend on the engagement and applicable law. Confirm the checks and documents required before work starts.
 #### Data Protection & Privacy
 Agree on authorised recipients and a suitable channel before sharing confidential files. Keep identity documents and banking records out of the general contact form.
 #### Review schedule
@@ -113,9 +113,10 @@ Need a special report for your board or auditors? We provide it. Transparency is
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Ethics & Governance",
-  "description": "How Vested KSA coordinates approvals, documents decisions and responds to business due diligence requests.",
+  "name": "Ethics & Governance | Vested KSA",
   "url": "https://vestedksa.com/ethics",
+  "description": "How Vested KSA coordinates approvals, documents decisions and responds to business due diligence requests.",
+  "inLanguage": "en",
   "publisher": {
     "@id": "https://vestedksa.com/#organization"
   }
@@ -133,29 +134,14 @@ Need a special report for your board or auditors? We provide it. Transparency is
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://vestedksa.com"
+      "item": "https://vestedksa.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Ethics & Governance",
+      "name": "Ethics & Governance.",
       "item": "https://vestedksa.com/ethics"
     }
   ]
-}
-```
-
-### JSON-LD 3
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "Ethics & Governance",
-  "description": "Vested KSA operates with international-standard governance. We are transparent, ethical, and auditable.",
-  "url": "https://vestedksa.com/ethics",
-  "publisher": {
-    "@id": "https://vestedksa.com/#organization"
-  }
 }
 ```

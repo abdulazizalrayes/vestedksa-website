@@ -7,7 +7,7 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 source_html: "/insights/foreign-ownership-saudi-arabia.html"
 markdown_sidecar: "/markdown/insights/foreign-ownership-saudi-arabia.md"
 direct_markdown: "/insights/foreign-ownership-saudi-arabia.md"
-alternate_languages: []
+alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/foreign-ownership-saudi-arabia"},{"hreflang":"ar","href":"https://vestedksa.com/ar/insights/foreign-ownership-saudi-arabia"},{"hreflang":"zh-Hans","href":"https://vestedksa.com/zh/insights/foreign-ownership-saudi-arabia"},{"hreflang":"x-default","href":"https://vestedksa.com/insights/foreign-ownership-saudi-arabia"}]
 ---
 
 # 100% Foreign Ownership in Saudi Arabia | Vested KSA
@@ -18,6 +18,7 @@ alternate_languages: []
 - Source HTML: /insights/foreign-ownership-saudi-arabia.html
 - Markdown sidecar: /markdown/insights/foreign-ownership-saudi-arabia.md
 - Direct Markdown: /insights/foreign-ownership-saudi-arabia.md
+- Alternate languages: en (https://vestedksa.com/insights/foreign-ownership-saudi-arabia), ar (https://vestedksa.com/ar/insights/foreign-ownership-saudi-arabia), zh-Hans (https://vestedksa.com/zh/insights/foreign-ownership-saudi-arabia), x-default (https://vestedksa.com/insights/foreign-ownership-saudi-arabia)
 ## Main Content
 ## 100% Foreign Ownership in Saudi Arabia
 Many international companies can operate in Saudi Arabia through a fully foreign-owned local presence, but ownership is only one part of the decision. The practical work is confirming the activity, registration path, license requirements, and operating model before setup begins.
@@ -28,7 +29,7 @@ A Saudi partner is not automatically required for every foreign company. The rea
 ### What to confirm before choosing the structure
 - **Business activity:** define the exact commercial activities, not just the industry label.
 - **Restricted or excluded activities:** confirm whether the activity requires special approval or is limited under the current rules.
-- **Legal form:** evaluate LLC, branch, RHQ, distributor, partner-led, or managed operating presence based on what the company will actually do in Saudi Arabia.
+- **Separate the legal structure from the operating model.** Compare a Saudi LLC with a foreign company branch. Assess separately whether to work through a distributor or partner, outsource local operations, or establish a regional headquarters (RHQ) for eligible management activities.
 - **Control and signature authority:** decide who can sign contracts, approve payments, hire employees, and represent the entity locally.
 - **Post-formation operations:** prepare tax, payroll, GOSI, workspace, banking, vendor portals, and document controls before launch.
 ### Where companies get delayed
@@ -68,30 +69,22 @@ Planning a Saudi entity or operating presence?
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "100% Foreign Ownership in Saudi Arabia",
-  "description": "A practical guide to foreign ownership in Saudi Arabia for international companies covering MISA registration, excluded activities, entity setup, and operating readiness.",
+  "name": "100% Foreign Ownership in Saudi Arabia | Vested KSA",
+  "url": "https://vestedksa.com/insights/foreign-ownership-saudi-arabia",
+  "description": "A practical guide to foreign ownership in Saudi Arabia for international companies: MISA registration, excluded activities, entity setup, and operating readiness.",
+  "inLanguage": "en",
+  "publisher": {
+    "@id": "https://vestedksa.com/#organization"
+  },
   "datePublished": "2026-06-06",
-  "dateModified": "2026-06-06",
   "author": {
     "@type": "Organization",
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "publisher": {
-    "@id": "https://vestedksa.com/#organization"
-  },
-  "mainEntityOfPage": "https://vestedksa.com/insights/foreign-ownership-saudi-arabia",
-  "about": [
-    "100% foreign ownership",
-    "Saudi market entry",
-    "MISA registration",
-    "Company formation in Saudi Arabia"
-  ],
-  "citation": [
-    "https://misa.gov.sa/activities/laws-regulations-copy/",
-    "https://eservices.misa.gov.sa/en/investorServicesOverview",
-    "https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=99"
-  ]
+  "dateModified": "2026-06-06",
+  "headline": "100% Foreign Ownership in Saudi Arabia",
+  "mainEntityOfPage": "https://vestedksa.com/insights/foreign-ownership-saudi-arabia"
 }
 ```
 

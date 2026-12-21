@@ -28,11 +28,39 @@ export const MARKDOWN_ROUTES = [
     "canonical": "https://vestedksa.com/about"
   },
   {
+    "path": "/ar/about",
+    "sidecar": "/markdown/ar/about.md",
+    "direct": "/ar/about.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/about"
+  },
+  {
+    "path": "/zh/about",
+    "sidecar": "/markdown/zh/about.md",
+    "direct": "/zh/about.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/about"
+  },
+  {
     "path": "/services",
     "sidecar": "/markdown/services.md",
     "direct": "/services.md",
     "language": "en",
     "canonical": "https://vestedksa.com/services"
+  },
+  {
+    "path": "/ar/services",
+    "sidecar": "/markdown/ar/services.md",
+    "direct": "/ar/services.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/services"
+  },
+  {
+    "path": "/zh/services",
+    "sidecar": "/markdown/zh/services.md",
+    "direct": "/zh/services.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/services"
   },
   {
     "path": "/why-saudi",
@@ -42,11 +70,39 @@ export const MARKDOWN_ROUTES = [
     "canonical": "https://vestedksa.com/why-saudi"
   },
   {
+    "path": "/ar/why-saudi",
+    "sidecar": "/markdown/ar/why-saudi.md",
+    "direct": "/ar/why-saudi.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/why-saudi"
+  },
+  {
+    "path": "/zh/why-saudi",
+    "sidecar": "/markdown/zh/why-saudi.md",
+    "direct": "/zh/why-saudi.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/why-saudi"
+  },
+  {
     "path": "/ethics",
     "sidecar": "/markdown/ethics.md",
     "direct": "/ethics.md",
     "language": "en",
     "canonical": "https://vestedksa.com/ethics"
+  },
+  {
+    "path": "/ar/ethics",
+    "sidecar": "/markdown/ar/ethics.md",
+    "direct": "/ar/ethics.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/ethics"
+  },
+  {
+    "path": "/zh/ethics",
+    "sidecar": "/markdown/zh/ethics.md",
+    "direct": "/zh/ethics.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/ethics"
   },
   {
     "path": "/insights",
@@ -56,11 +112,39 @@ export const MARKDOWN_ROUTES = [
     "canonical": "https://vestedksa.com/insights"
   },
   {
+    "path": "/ar/insights",
+    "sidecar": "/markdown/ar/insights.md",
+    "direct": "/ar/insights.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/insights"
+  },
+  {
+    "path": "/zh/insights",
+    "sidecar": "/markdown/zh/insights.md",
+    "direct": "/zh/insights.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/insights"
+  },
+  {
     "path": "/insights/ksa-market-entry-guide-2026",
     "sidecar": "/markdown/insights/ksa-market-entry-guide-2026.md",
     "direct": "/insights/ksa-market-entry-guide-2026.md",
     "language": "en",
     "canonical": "https://vestedksa.com/insights/ksa-market-entry-guide-2026"
+  },
+  {
+    "path": "/ar/insights/ksa-market-entry-guide-2026",
+    "sidecar": "/markdown/ar/insights/ksa-market-entry-guide-2026.md",
+    "direct": "/ar/insights/ksa-market-entry-guide-2026.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/insights/ksa-market-entry-guide-2026"
+  },
+  {
+    "path": "/zh/insights/ksa-market-entry-guide-2026",
+    "sidecar": "/markdown/zh/insights/ksa-market-entry-guide-2026.md",
+    "direct": "/zh/insights/ksa-market-entry-guide-2026.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/insights/ksa-market-entry-guide-2026"
   },
   {
     "path": "/insights/foreign-ownership-saudi-arabia",
@@ -70,11 +154,39 @@ export const MARKDOWN_ROUTES = [
     "canonical": "https://vestedksa.com/insights/foreign-ownership-saudi-arabia"
   },
   {
+    "path": "/ar/insights/foreign-ownership-saudi-arabia",
+    "sidecar": "/markdown/ar/insights/foreign-ownership-saudi-arabia.md",
+    "direct": "/ar/insights/foreign-ownership-saudi-arabia.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/insights/foreign-ownership-saudi-arabia"
+  },
+  {
+    "path": "/zh/insights/foreign-ownership-saudi-arabia",
+    "sidecar": "/markdown/zh/insights/foreign-ownership-saudi-arabia.md",
+    "direct": "/zh/insights/foreign-ownership-saudi-arabia.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/insights/foreign-ownership-saudi-arabia"
+  },
+  {
     "path": "/insights/misa-licensing-commercial-registration-saudi-arabia",
     "sidecar": "/markdown/insights/misa-licensing-commercial-registration-saudi-arabia.md",
     "direct": "/insights/misa-licensing-commercial-registration-saudi-arabia.md",
     "language": "en",
     "canonical": "https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia"
+  },
+  {
+    "path": "/ar/insights/misa-licensing-commercial-registration-saudi-arabia",
+    "sidecar": "/markdown/ar/insights/misa-licensing-commercial-registration-saudi-arabia.md",
+    "direct": "/ar/insights/misa-licensing-commercial-registration-saudi-arabia.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/insights/misa-licensing-commercial-registration-saudi-arabia"
+  },
+  {
+    "path": "/zh/insights/misa-licensing-commercial-registration-saudi-arabia",
+    "sidecar": "/markdown/zh/insights/misa-licensing-commercial-registration-saudi-arabia.md",
+    "direct": "/zh/insights/misa-licensing-commercial-registration-saudi-arabia.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/insights/misa-licensing-commercial-registration-saudi-arabia"
   },
   {
     "path": "/insights/vat-zakat-saudi-arabia",
@@ -84,11 +196,39 @@ export const MARKDOWN_ROUTES = [
     "canonical": "https://vestedksa.com/insights/vat-zakat-saudi-arabia"
   },
   {
+    "path": "/ar/insights/vat-zakat-saudi-arabia",
+    "sidecar": "/markdown/ar/insights/vat-zakat-saudi-arabia.md",
+    "direct": "/ar/insights/vat-zakat-saudi-arabia.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/insights/vat-zakat-saudi-arabia"
+  },
+  {
+    "path": "/zh/insights/vat-zakat-saudi-arabia",
+    "sidecar": "/markdown/zh/insights/vat-zakat-saudi-arabia.md",
+    "direct": "/zh/insights/vat-zakat-saudi-arabia.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/insights/vat-zakat-saudi-arabia"
+  },
+  {
     "path": "/insights/saudi-e-invoicing-operating-controls",
     "sidecar": "/markdown/insights/saudi-e-invoicing-operating-controls.md",
     "direct": "/insights/saudi-e-invoicing-operating-controls.md",
     "language": "en",
     "canonical": "https://vestedksa.com/insights/saudi-e-invoicing-operating-controls"
+  },
+  {
+    "path": "/ar/insights/saudi-e-invoicing-operating-controls",
+    "sidecar": "/markdown/ar/insights/saudi-e-invoicing-operating-controls.md",
+    "direct": "/ar/insights/saudi-e-invoicing-operating-controls.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/insights/saudi-e-invoicing-operating-controls"
+  },
+  {
+    "path": "/zh/insights/saudi-e-invoicing-operating-controls",
+    "sidecar": "/markdown/zh/insights/saudi-e-invoicing-operating-controls.md",
+    "direct": "/zh/insights/saudi-e-invoicing-operating-controls.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/insights/saudi-e-invoicing-operating-controls"
   },
   {
     "path": "/insights/regional-headquarters-rhq-saudi-arabia",
@@ -98,11 +238,39 @@ export const MARKDOWN_ROUTES = [
     "canonical": "https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia"
   },
   {
+    "path": "/ar/insights/regional-headquarters-rhq-saudi-arabia",
+    "sidecar": "/markdown/ar/insights/regional-headquarters-rhq-saudi-arabia.md",
+    "direct": "/ar/insights/regional-headquarters-rhq-saudi-arabia.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/insights/regional-headquarters-rhq-saudi-arabia"
+  },
+  {
+    "path": "/zh/insights/regional-headquarters-rhq-saudi-arabia",
+    "sidecar": "/markdown/zh/insights/regional-headquarters-rhq-saudi-arabia.md",
+    "direct": "/zh/insights/regional-headquarters-rhq-saudi-arabia.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/insights/regional-headquarters-rhq-saudi-arabia"
+  },
+  {
     "path": "/insights/saudi-vendor-registration-aramco-pif",
     "sidecar": "/markdown/insights/saudi-vendor-registration-aramco-pif.md",
     "direct": "/insights/saudi-vendor-registration-aramco-pif.md",
     "language": "en",
     "canonical": "https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif"
+  },
+  {
+    "path": "/ar/insights/saudi-vendor-registration-aramco-pif",
+    "sidecar": "/markdown/ar/insights/saudi-vendor-registration-aramco-pif.md",
+    "direct": "/ar/insights/saudi-vendor-registration-aramco-pif.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/insights/saudi-vendor-registration-aramco-pif"
+  },
+  {
+    "path": "/zh/insights/saudi-vendor-registration-aramco-pif",
+    "sidecar": "/markdown/zh/insights/saudi-vendor-registration-aramco-pif.md",
+    "direct": "/zh/insights/saudi-vendor-registration-aramco-pif.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/insights/saudi-vendor-registration-aramco-pif"
   },
   {
     "path": "/insights/saudization-nitaqat-hr-saudi-arabia",
@@ -112,11 +280,39 @@ export const MARKDOWN_ROUTES = [
     "canonical": "https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia"
   },
   {
+    "path": "/ar/insights/saudization-nitaqat-hr-saudi-arabia",
+    "sidecar": "/markdown/ar/insights/saudization-nitaqat-hr-saudi-arabia.md",
+    "direct": "/ar/insights/saudization-nitaqat-hr-saudi-arabia.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/insights/saudization-nitaqat-hr-saudi-arabia"
+  },
+  {
+    "path": "/zh/insights/saudization-nitaqat-hr-saudi-arabia",
+    "sidecar": "/markdown/zh/insights/saudization-nitaqat-hr-saudi-arabia.md",
+    "direct": "/zh/insights/saudization-nitaqat-hr-saudi-arabia.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/insights/saudization-nitaqat-hr-saudi-arabia"
+  },
+  {
     "path": "/faq",
     "sidecar": "/markdown/faq.md",
     "direct": "/faq.md",
     "language": "en",
     "canonical": "https://vestedksa.com/faq"
+  },
+  {
+    "path": "/ar/faq",
+    "sidecar": "/markdown/ar/faq.md",
+    "direct": "/ar/faq.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/faq"
+  },
+  {
+    "path": "/zh/faq",
+    "sidecar": "/markdown/zh/faq.md",
+    "direct": "/zh/faq.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/faq"
   },
   {
     "path": "/contact",
@@ -147,10 +343,38 @@ export const MARKDOWN_ROUTES = [
     "canonical": "https://vestedksa.com/privacy"
   },
   {
+    "path": "/ar/privacy",
+    "sidecar": "/markdown/ar/privacy.md",
+    "direct": "/ar/privacy.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/privacy"
+  },
+  {
+    "path": "/zh/privacy",
+    "sidecar": "/markdown/zh/privacy.md",
+    "direct": "/zh/privacy.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/privacy"
+  },
+  {
     "path": "/terms",
     "sidecar": "/markdown/terms.md",
     "direct": "/terms.md",
     "language": "en",
     "canonical": "https://vestedksa.com/terms"
+  },
+  {
+    "path": "/ar/terms",
+    "sidecar": "/markdown/ar/terms.md",
+    "direct": "/ar/terms.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/terms"
+  },
+  {
+    "path": "/zh/terms",
+    "sidecar": "/markdown/zh/terms.md",
+    "direct": "/zh/terms.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/terms"
   }
 ] as const;

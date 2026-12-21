@@ -7,7 +7,7 @@ content_signal: "search=yes, ai-input=yes, ai-train=no"
 source_html: "/insights/vat-zakat-saudi-arabia.html"
 markdown_sidecar: "/markdown/insights/vat-zakat-saudi-arabia.md"
 direct_markdown: "/insights/vat-zakat-saudi-arabia.md"
-alternate_languages: []
+alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/vat-zakat-saudi-arabia"},{"hreflang":"ar","href":"https://vestedksa.com/ar/insights/vat-zakat-saudi-arabia"},{"hreflang":"zh-Hans","href":"https://vestedksa.com/zh/insights/vat-zakat-saudi-arabia"},{"hreflang":"x-default","href":"https://vestedksa.com/insights/vat-zakat-saudi-arabia"}]
 ---
 
 # VAT and Zakat in Saudi Arabia | Vested KSA
@@ -18,12 +18,13 @@ alternate_languages: []
 - Source HTML: /insights/vat-zakat-saudi-arabia.html
 - Markdown sidecar: /markdown/insights/vat-zakat-saudi-arabia.md
 - Direct Markdown: /insights/vat-zakat-saudi-arabia.md
+- Alternate languages: en (https://vestedksa.com/insights/vat-zakat-saudi-arabia), ar (https://vestedksa.com/ar/insights/vat-zakat-saudi-arabia), zh-Hans (https://vestedksa.com/zh/insights/vat-zakat-saudi-arabia), x-default (https://vestedksa.com/insights/vat-zakat-saudi-arabia)
 ## Main Content
 ## VAT and Zakat in Saudi Arabia
 Tax readiness should be designed before the first invoice, employee, or supplier payment. Saudi VAT, Zakat, and income-tax workflows affect pricing, contracts, accounting systems, and management reporting from day one.
 Published June 6, 2026 by Vested KSA
 ### VAT registration
-ZATCA states that taxable persons whose annual taxable supplies exceed SAR 375,000 are legally required to register for VAT, while annual taxable supplies above SAR 187,500 can make voluntary registration available. Establishments that are subject to VAT register through ZATCA and receive a dedicated VAT account number once registration is complete.
+For Saudi residents, VAT registration is generally mandatory if taxable supplies exceeded SAR 375,000 in the past 12 months or are expected to exceed that amount in the next 12 months. Residents may qualify for voluntary registration if taxable supplies or taxable expenses exceed SAR 187,500 over a 12-month period. Nonresidents liable to pay Saudi VAT on supplies they make or receive in the Kingdom must register regardless of the amount. ZATCA issues a VAT account number after registration.
 ### Zakat registration
 ZATCA's Zakat journey explains that a Taxpayer Identification Number is generated after establishment registration with the Ministry of Commerce, after which the zakat-payer logs into ZATCA's portal to complete initial registration. Companies should not wait until year-end to understand who owns declarations, certificates, payment workflows, and records.
 **Operating reality:** VAT and Zakat are not just finance topics. They affect customer registration, invoice formatting, procurement portals, supplier onboarding, and bank controls.
@@ -46,6 +47,7 @@ The strongest finance setup is boring in the best way: one tax owner, one clean 
 - [ZATCA FAQ - VAT registration thresholds](https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?page=FAQ_024)
 - [ZATCA - VAT Journey](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/tax-journey.aspx)
 - [ZATCA - Zakat Journey](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/zakat-journey.aspx)
+- [ZATCA | VAT registration for resident and non-resident suppliers (PDF)](https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/VAT-Guideline-for-Electronic-Contracts.pdf#page=11)
 This guide is general information, not legal or tax advice. Confirm company-specific tax treatment with ZATCA, a licensed tax adviser, or another qualified professional.
 Need a Saudi finance and tax readiness plan?
 [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
@@ -58,6 +60,7 @@ Need a Saudi finance and tax readiness plan?
 - [ZATCA FAQ - VAT registration thresholds](https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?page=FAQ_024)
 - [ZATCA - VAT Journey](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/tax-journey.aspx)
 - [ZATCA - Zakat Journey](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/zakat-journey.aspx)
+- [ZATCA | VAT registration for resident and non-resident suppliers (PDF)](https://zatca.gov.sa/en/HelpCenter/guidelines/Documents/VAT-Guideline-for-Electronic-Contracts.pdf#page=11)
 - [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
 - [Discuss these requirements](https://vestedksa.com/contact?service=finance)
 
@@ -69,30 +72,22 @@ Need a Saudi finance and tax readiness plan?
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "VAT and Zakat in Saudi Arabia",
-  "description": "A practical VAT and Zakat guide for international companies entering Saudi Arabia covering registration thresholds, TIN, certificates, returns, and operating controls.",
+  "name": "VAT and Zakat in Saudi Arabia | Vested KSA",
+  "url": "https://vestedksa.com/insights/vat-zakat-saudi-arabia",
+  "description": "A practical VAT and Zakat guide for international companies entering Saudi Arabia: registration thresholds, TIN, certificates, returns, and operating controls.",
+  "inLanguage": "en",
+  "publisher": {
+    "@id": "https://vestedksa.com/#organization"
+  },
   "datePublished": "2026-06-06",
-  "dateModified": "2026-06-06",
   "author": {
     "@type": "Organization",
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "publisher": {
-    "@id": "https://vestedksa.com/#organization"
-  },
-  "mainEntityOfPage": "https://vestedksa.com/insights/vat-zakat-saudi-arabia",
-  "about": [
-    "Saudi VAT",
-    "Zakat",
-    "ZATCA",
-    "Saudi tax registration"
-  ],
-  "citation": [
-    "https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?page=FAQ_024",
-    "https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/tax-journey.aspx",
-    "https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/zakat-journey.aspx"
-  ]
+  "dateModified": "2026-06-06",
+  "headline": "VAT and Zakat in Saudi Arabia",
+  "mainEntityOfPage": "https://vestedksa.com/insights/vat-zakat-saudi-arabia"
 }
 ```
 
