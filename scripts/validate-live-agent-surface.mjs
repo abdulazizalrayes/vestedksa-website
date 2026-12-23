@@ -374,9 +374,17 @@ for (const pathname of [
   "/data/source-map%203.json",
   "/markdown/manifest%202.json",
   "/docs/advanced-analytics-playbook%203.md",
+  "/lib/markdown-assets.cjs",
+  "/lib/agent-concierge.cjs",
+  "/markdown-routes.ts",
+  "/.github/workflows/validate.yml",
+  "/.nvmrc",
+  "/ARCHITECTURE",
+  "/ARCHITECTURE.json",
+  "/docs/demand-learning.md",
 ]) {
   const response = await fetchChecked(pathname);
-  if (response && response.status !== 404) fail(`${pathname}: stale duplicate path is publicly reachable`);
+  if (response && response.status !== 404) fail(`${pathname}: expected HTTP 404 for a non-public path`);
   if (response) await response.arrayBuffer();
 }
 

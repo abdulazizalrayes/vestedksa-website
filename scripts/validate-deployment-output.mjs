@@ -37,6 +37,8 @@ const duplicateFiles = outputFiles.filter((file) => DUPLICATE_SUFFIX.test(file))
 assert.deepEqual(duplicateFiles, [], `deployment contains suffixed duplicate files:\n${duplicateFiles.join("\n")}`);
 
 const forbiddenStaticFiles = outputFiles.filter((file) => (
+  file.startsWith("static/.github/") ||
+  file === "static/.nvmrc" ||
   file.startsWith("static/scripts/") ||
   file.startsWith("static/test/") ||
   file.startsWith("static/previews/") ||
