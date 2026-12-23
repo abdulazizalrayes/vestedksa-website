@@ -806,6 +806,7 @@
       "file": "middleware.ts",
       "dependency": "lib/markdown-negotiation.cjs",
       "routeMap": "markdown-routes.ts",
+      "internalFiles": "Middleware returns 404 for /lib/* and /markdown-routes.ts. Deployment excludes GitHub workflows and the local Node version file.",
       "purpose": "Select HTML or Markdown using q-values, media-range specificity, q=0 exclusion, and an HTML tie/default rule",
       "fallback": "Continue to ordinary static HTML when Markdown is not preferred or no companion is available",
       "runtime": "nodejs",
@@ -1367,7 +1368,7 @@
       "layer": "edge",
       "name": "Accept negotiation",
       "kind": "middleware",
-      "description": "Node.js routing middleware. Selects HTML or Markdown by effective quality and specificity, defaults ties and ambiguity to HTML, and advertises the clean page-specific Markdown alternate."
+      "description": "Node.js routing middleware. Blocks direct downloads of server modules and the generated route map. Selects HTML or Markdown by effective quality and specificity, defaults ties and ambiguity to HTML, and advertises the clean page-specific Markdown alternate."
     },
     {
       "id": "static-site",

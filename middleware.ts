@@ -17,6 +17,8 @@ export const config = {
   runtime: 'nodejs',
   matcher: [
     '/',
+    '/lib/:path*',
+    '/markdown-routes.ts',
     '/ar/:path*',
     '/zh/:path*',
     '/about',
@@ -162,6 +164,13 @@ function recordTelemetry(request: Request, action: string) {
 
 export default function middleware(request: Request) {
   const url = new URL(request.url);
+  // Vercel needs these modules at build time, but they are not website downloads.
+  if (url.pathname.startsWith('/lib/') || url.pathname === '/markdown-routes.ts') {
+    return new Response(null, {
+      status: 404,
+      headers: { 'X-Robots-Tag': 'noindex', 'Cache-Control': 'no-store' },
+    });
+  }
   const method = request.method.toUpperCase();
   if (method !== 'GET' && method !== 'HEAD') return next();
 
