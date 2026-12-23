@@ -53,6 +53,24 @@ test('limits match all three forms and overlong submissions never reach mail', a
   }
 });
 
+test('all six field boundaries preserve accepted text or reject it before delivery', async () => {
+  const limits = { name: 120, email: 254, country: 120, company: 160, message: 4000, service: 80 };
+  for (const native of [false, true]) {
+    for (const [field, limit] of Object.entries(limits)) {
+      for (const length of [limit - 1, limit, limit + 1]) {
+        const suffix = field === 'email' ? '@example.org' : '';
+        const value = (field === 'message' ? '中' : 'x').repeat(length - suffix.length) + suffix;
+        const result = await submit({ ...data, [field]: value }, native);
+        const label = [native ? 'form' : 'JSON', field, length].join(' ');
+        assert.equal(result.statusCode, length > limit ? 413 : 200, label);
+        assert.equal(result.sent.length, length > limit ? 0 : 1, label);
+        if (length <= limit) assert.equal(result.sent[0][field], value, label);
+        else assert.equal(result.demand.length, 0, label);
+      }
+    }
+  }
+});
+
 test('Unicode, quotes, line breaks, literal backslashes and the final deadline survive', async () => {
   const message = data.message.padEnd(3990, '中') + '2027-01-31';
   const res = await submit({ ...data, message, campaign_name: 'team@example.org', campaign_source: 'partner' });

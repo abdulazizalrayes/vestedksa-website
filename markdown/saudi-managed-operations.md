@@ -27,12 +27,12 @@ Your Saudi team can focus on customers and projects while we coordinate payroll 
 Choose a recurring process that regularly interrupts your managers. For payroll, that may mean collecting approved staff changes and reconciling exceptions before the cutoff. For purchasing, it may mean checking invoices against orders and following up on missing delivery records.
 We agree on the source records, who can access them, what needs written approval and whom to call when a deadline is at risk. During the first cycle, your team reviews the outstanding items with us before we agree on a regular reporting schedule.
 ### Example weekly report to headquarters
-A decision list lets a regional director see what is waiting, who can resolve it and when. These illustrative entries show how responsibilities can be divided.
-| Open issue | Local follow-up | Client decision and deadline |
+In this sample week, the Saudi team follows up on three issues. Each entry shows which decision stays with headquarters and when it is needed.
+| Day and issue | Local follow-up | Client decision and deadline |
 | --- | --- | --- |
-| A pay change arrives after cutoff. | Check the authorisation and document the difference. | HR confirms treatment before finance releases payroll. |
-| An invoice exceeds the order value. | Ask the supplier to reconcile the difference and confirm the agreed price. | The budget holder approves any variation before payment. |
-| A site delivery moves forward. | Check access, receiving staff and the installation window. | The site manager confirms availability before dispatch. |
+| Sunday · A pay change arrives after cutoff. | Check the authorisation and document the difference. | HR confirms treatment before finance releases payroll. |
+| Tuesday · An invoice exceeds the order value. | Ask the supplier to reconcile the difference and confirm the agreed price. | The budget holder approves any variation before payment. |
+| Thursday · A site delivery moves forward. | Check access, receiving staff and the installation window. | The site manager confirms availability before dispatch. |
 ### Who answers the Saudi customer?
 If a customer asks about a delayed delivery, the local coordinator obtains an update from the supplier and agrees on the next contact time. If the answer would change a contractual commitment, the coordinator refers it to your designated approver before responding.
 ### How you retain control
