@@ -84,6 +84,7 @@ function validateCoverageAndSidecars() {
     const markdown = read(entry.sidecar.slice(1));
     assert.match(markdown, new RegExp(`canonical: ${JSON.stringify(entry.canonical).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`));
     assert.match(markdown, new RegExp(`language: ${JSON.stringify(entry.language).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`));
+    assert.doesNotMatch(markdown, /\]\(#[^)]+\)/, "Fragment links must resolve to their HTML page");
     assert.match(markdown, /^source_html: /m, `${entry.sidecar} missing source_html front matter`);
     assert.match(markdown, /^markdown_sidecar: /m, `${entry.sidecar} missing markdown_sidecar front matter`);
     assert.match(markdown, /^direct_markdown: /m, `${entry.sidecar} missing direct_markdown front matter`);

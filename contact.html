@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Contact Vested KSA</title>
-  <meta name="description" content="Tell us your target date and what’s still outstanding. We’ll reply within 24 hours to clarify the next step.">
+  <meta name="description" content="Tell us your target date and what’s still outstanding. We aim to send an initial reply within 24 hours.">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://vestedksa.com/contact">
   <link rel="alternate" hreflang="en" href="https://vestedksa.com/contact">
@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/contact">
   <link rel="alternate" hreflang="x-default" href="https://vestedksa.com/contact">
   <meta property="og:title" content="Contact Vested KSA">
-  <meta property="og:description" content="Tell us your target date and what’s still outstanding. We’ll reply within 24 hours to clarify the next step.">
+  <meta property="og:description" content="Tell us your target date and what’s still outstanding. We aim to send an initial reply within 24 hours.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://vestedksa.com/contact">
   <meta property="og:image" content="https://vestedksa.com/og-image.png">
@@ -21,7 +21,7 @@
   <meta property="og:locale:alternate" content="zh_CN">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Contact Vested KSA">
-  <meta name="twitter:description" content="Tell us your target date and what’s still outstanding. We’ll reply within 24 hours to clarify the next step.">
+  <meta name="twitter:description" content="Tell us your target date and what’s still outstanding. We aim to send an initial reply within 24 hours.">
   <meta name="twitter:image" content="https://vestedksa.com/og-image.png">
   <meta name="theme-color" content="#FFFFFF">
   <meta name="google-site-verification" content="i-LLBKDZ22hMvxi-mo7506okUq1IlniTM73DpDK439Y">
@@ -30,13 +30,11 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link href="/assets/business.css" rel="stylesheet">
-  <script src="/analytics-loader.js?v=20260822-3"></script>
-  <script src="/language-switcher.js?v=20261221-2" defer></script>
-  <script src="/assets/business.js?v=20261221-2" defer></script>
+  <link rel="preload" as="font" href="/assets/fonts/inter-latin.woff2" type="font/woff2" crossorigin>
+  <link href="/assets/business.css?v=20261223-1" rel="stylesheet">
+  <script src="/analytics-loader.js?v=20261223-1"></script>
+  <script src="/language-switcher.js?v=20261223-1" defer></script>
+  <script src="/assets/business.js?v=20261223-1" defer></script>
   <script type="application/ld+json">
   {
   "@context": "https://schema.org",
@@ -44,7 +42,7 @@
   "name": "Contact Vested KSA",
   "url": "https://vestedksa.com/contact",
   "inLanguage": "en",
-  "description": "Tell us your target date and what’s still outstanding. We’ll reply within 24 hours to clarify the next step.",
+  "description": "Tell us your target date and what’s still outstanding. We aim to send an initial reply within 24 hours.",
   "publisher": {
     "@id": "https://vestedksa.com/#organization"
   }
@@ -61,10 +59,16 @@
       <a href="/#faq">FAQ</a>
     </div>
     <a class="contact-link" href="#contactForm">Contact us</a>
+    <div class="vested-language-switcher vested-language-switcher--desktop" role="group" aria-label="Language" dir="ltr">
+      <a class="vested-language-link is-active" href="/contact" lang="en" hreflang="en" aria-label="EN English" aria-current="page">EN</a>
+      <a class="vested-language-link" href="/ar/contact" lang="ar" hreflang="ar" aria-label="العربية">ع</a>
+      <a class="vested-language-link" href="/zh/contact" lang="zh-Hans" hreflang="zh-Hans" aria-label="简体中文">中文</a>
+    </div>
   </div></nav>
   <main class="wrap contact" id="main-content">
     <h1>What do you need in Saudi Arabia?</h1>
-    <p>Tell us your target date and what’s still outstanding. We’ll reply within 24 hours to clarify the next step.</p>
+    <p>Tell us your target date and what’s still outstanding. We aim to send an initial reply within 24 hours.</p>
+    <p class="brief-email">Prefer email? Send your project brief to <a dir="ltr" href="mailto:hello@vestedksa.com">hello@vestedksa.com</a></p>
     <div class="contact-layout">
       <div class="contact-form">
         <h2>Send us a message</h2>
@@ -94,25 +98,26 @@
           <div class="wide">
             <label for="message">Your request</label>
             <p id="requestHint" aria-live="polite">What do you need help with, and by when?</p>
-            <textarea id="message" name="message" aria-describedby="requestHint" dir="auto" placeholder="Please omit confidential details." required></textarea>
+            <textarea id="message" name="message" maxlength="4000" aria-describedby="requestHint requestCount" dir="auto" placeholder="Please omit confidential details." required></textarea>
+            <p id="requestCount">Use up to 4,000 characters.</p>
           </div>
           <div>
             <label for="name">Name</label>
-            <input id="name" name="name" autocomplete="name" type="text" dir="auto" required>
+            <input id="name" name="name" maxlength="120" autocomplete="name" type="text" dir="auto" required>
           </div>
           <div>
             <label for="email">Work email</label>
-            <input id="email" name="email" autocomplete="email" type="email" dir="ltr" required>
+            <input id="email" name="email" maxlength="254" autocomplete="email" type="email" dir="ltr" required>
           </div>
           <div>
             <label for="company">Company</label>
-            <input id="company" name="company" autocomplete="organization" type="text" dir="auto" required>
+            <input id="company" name="company" maxlength="160" autocomplete="organization" type="text" dir="auto" required>
           </div>
           <div>
             <label for="country">Country</label>
-            <input id="country" name="country" autocomplete="country-name" type="text" dir="auto" required>
+            <input id="country" name="country" maxlength="120" autocomplete="country-name" type="text" dir="auto" required>
           </div>
-          <button type="submit" class="submit-button">Send message</button>
+          <button type="submit" class="submit-button" name="locale" value="en">Send message</button>
           <div class="success-message" id="successMessage" role="status" aria-live="polite"></div>
         </form>
       </div>
@@ -125,7 +130,7 @@
     </div>
       </aside>
     </div>
-    <script src="/assets/inquiry.js" defer></script>
+    <script src="/assets/inquiry.js?v=20261223-1" defer></script>
   </main>
   <footer><div class="wrap">
     <span dir="ltr">© 2026 Vest KSA Co.</span>
@@ -139,7 +144,7 @@
     <a href="/terms">Terms</a>
     <a href="https://www.linkedin.com/company/vested-ksa/" dir="ltr">LinkedIn</a>
   </div></footer>
-  <div class="cookie-banner" id="cookieBanner">
+  <div class="cookie-banner" id="cookieBanner" role="region" aria-label="Cookie preferences">
     <p>May we use analytics cookies to understand site usage?</p>
     <div class="cookie-banner-buttons">
       <button type="button" id="cookieAccept">Accept</button>

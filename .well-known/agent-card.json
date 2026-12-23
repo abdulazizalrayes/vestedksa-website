@@ -12,21 +12,22 @@
     "organization": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "version": "1.0.0",
-  "supportedLanguages": ["en", "ar"],
+  "version": "1.1.0",
+  "supportedLanguages": ["en", "ar", "zh-Hans"],
   "documentationUrl": "https://vestedksa.com/agent-readiness.md",
   "iconUrl": "https://vestedksa.com/favicon.svg",
   "capabilities": {
     "streaming": false,
     "pushNotifications": false,
     "extendedAgentCard": false,
-    "bilingualResponses": true
+    "multilingualResponses": true
   },
   "defaultInputModes": [
     "text/plain"
   ],
   "defaultOutputModes": [
     "text/plain",
+    "text/markdown",
     "application/json"
   ],
   "privacy": {
@@ -92,7 +93,7 @@
     {
       "id": "explain_non_fit_routing",
       "name": "Explain non-fit routing",
-      "description": "Route careers, internships, training, vendor pitches, retail shopping, consumer visa requests, spam, paid links, and unrelated traffic away from project inquiry flows.",
+      "description": "Route careers, internships, training, vendor pitches, restaurant or retail projects, consumer shopping, consumer visa requests, spam, paid links, and unrelated traffic away from project inquiry flows.",
       "tags": ["routing", "safety", "non-fit", "spam prevention"],
       "examples": ["Can I use the Vested KSA project inquiry form to pitch software?"]
     }

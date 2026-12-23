@@ -11,7 +11,7 @@ const sitemap = fs.readFileSync(new URL("../sitemap.xml", import.meta.url), "utf
 const canonicalUrls = new XMLParser().parse(sitemap).urlset.url.map(entry => entry.loc);
 
 test("documented retrieval bots and unknown user-directed clients can crawl every canonical page", () => {
-  assert.equal(canonicalUrls.length, 54);
+  assert.equal(canonicalUrls.length, 63);
   for (const bot of [...retrieval, "UnknownUserDirectedClient"]) {
     for (const url of [...canonicalUrls, origin + "/llms.txt", origin + "/openapi.json", origin + "/services.md", origin + "/mcp"]) {
       assert.equal(policy.isAllowed(url, bot), true, bot + " " + url);

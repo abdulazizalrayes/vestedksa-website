@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "2026-06-29",
+  "schemaVersion": "2026-12-23",
   "resourceType": "source-map",
   "company": "Vested KSA",
   "purpose": "Map high-intent buyer questions to Vested KSA public resources for cited answers and agent workflows.",
@@ -63,6 +63,45 @@
       "primarySources": [
         "/insights/saudization-nitaqat-hr-saudi-arabia",
         "/data/services.json"
+      ]
+    },
+    {
+      "id": "saudi-market-entry",
+      "queries": [
+        "first Saudi hire",
+        "دخول السوق السعودي",
+        "进入沙特市场"
+      ],
+      "primarySources": [
+        "/saudi-market-entry",
+        "/ar/saudi-market-entry",
+        "/zh/saudi-market-entry"
+      ]
+    },
+    {
+      "id": "saudi-supplier-qualification",
+      "queries": [
+        "supplier file correction",
+        "تأهيل الموردين",
+        "供应商资料更正"
+      ],
+      "primarySources": [
+        "/saudi-supplier-qualification",
+        "/ar/saudi-supplier-qualification",
+        "/zh/saudi-supplier-qualification"
+      ]
+    },
+    {
+      "id": "saudi-managed-operations",
+      "queries": [
+        "manage payroll supplier invoices and renewals",
+        "إدارة العمليات المحلية",
+        "沙特本地运营"
+      ],
+      "primarySources": [
+        "/saudi-managed-operations",
+        "/ar/saudi-managed-operations",
+        "/zh/saudi-managed-operations"
       ]
     }
   ]

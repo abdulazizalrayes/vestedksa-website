@@ -1,5 +1,6 @@
 "use strict";
 
+const { buildConciergeResponse } = require("../lib/agent-concierge.cjs");
 const fs = require("node:fs");
 const path = require("node:path");
 const { blockedForMs, recordAbuse } = require("../lib/agent-abuse-guard.cjs");
@@ -10,6 +11,7 @@ const CURRENT_PROTOCOL_VERSION = "2025-11-25";
 const SUPPORTED_PROTOCOL_VERSIONS = new Set([CURRENT_PROTOCOL_VERSION, "2024-11-05"]);
 
 const RESOURCE_DATA = {
+  "markdown-manifest": require("../markdown/manifest.json"),
   company: require("../data/company.json"),
   services: require("../data/services.json"),
   capabilities: require("../data/capabilities.json"),
@@ -46,6 +48,7 @@ function setCommonHeaders(res) {
   res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
   res.setHeader("Access-Control-Allow-Headers", "Content-Type, MCP-Protocol-Version");
   res.setHeader("MCP-Protocol-Version", CURRENT_PROTOCOL_VERSION);
+  res.setHeader("Vary", "Accept");
 }
 
 function sendJson(res, status, payload) {
@@ -116,6 +119,7 @@ function normalizePublicResourceName(value) {
   }
   const withoutLeadingSlash = withoutOrigin.replace(/^\/+/, "");
 
+  if (withoutLeadingSlash === "markdown/manifest.json") return "markdown-manifest";
   if (withoutLeadingSlash.startsWith("data/")) {
     const dataName = withoutLeadingSlash.replace(/^data\//, "").replace(/\.json$/i, "");
     return RESOURCE_DATA[dataName] ? dataName : "";
@@ -164,7 +168,7 @@ function logAgentEvent(req, event) {
 function getServerMetadata() {
   return {
     name: "Vested KSA Public Read-Only MCP",
-    version: "2.0.0",
+    version: RESOURCE_DATA["agent-manifest"].apiLayerVersion,
     readOnly: true,
     company: "Vested KSA",
     description: "Read-only MCP endpoint for Vested KSA public company, service, capability, service-area, answer-engine, routing, analytics, procurement, and inquiry-preparation data.",
@@ -172,7 +176,7 @@ function getServerMetadata() {
     resources: Object.keys(RESOURCE_DATA),
     safety: [
       "Does not submit forms or contact Vested KSA.",
-      "prepare_project_inquiry returns a draft inquiry package only.",
+      "prepare_project_inquiry returns a draft for eligible requests and null otherwise.",
       "Submission requires explicit user approval through a separate contact channel.",
       "Non-fit requests are routed away from market-entry inquiry forms."
     ],
@@ -292,113 +296,49 @@ function listResources() {
   }));
 }
 
-function normalizeText(value) {
-  return String(value || "").toLowerCase();
-}
-
-function matchProjectScope(args) {
-  const request = normalizeText(args && args.request);
-  const routing = readJsonResource("agent-routing");
-
-  const notFitPatterns = [
-    ["careers", ["job", "career", "cv", "resume", "employment", "hiring me"]],
-    ["internships", ["internship", "intern", "student training", "coop", "co-op"]],
-    ["vendor-sales", ["sell you", "vendor pitch", "supplier pitch", "software demo", "backlink", "guest post"]],
-    ["retail-shopping", ["buy product", "shopping", "retail", "store availability"]],
-    ["consumer-visa", ["tourist visa", "family visa", "personal visa", "visit visa for me"]],
-    ["spam-or-seo-schemes", ["crypto", "bulk email", "seo backlinks", "paid link", "casino"]],
-  ];
-
-  for (const [id, terms] of notFitPatterns) {
-    if (terms.some((term) => request.includes(term))) {
-      const rule = routing.notFit.find((item) => item.id === id);
-      return {
-        fit: "not_fit",
-        route: rule ? rule.route : "do_not_use_project_inquiry",
-        reason: rule ? rule.message : "Request is not a fit for Vested KSA market-entry inquiry.",
-        approvalRequiredForContact: true,
-        shouldPrepareInquiry: false,
-      };
-    }
-  }
-
-  const goodTerms = [
-    "saudi", "ksa", "riyadh", "market entry", "company formation", "misa",
-    "commercial registration", "vendor registration", "procurement", "zatca",
-    "zakat", "vat", "saudization", "nitaqat", "payroll", "operations"
-  ];
-
-  if (goodTerms.some((term) => request.includes(term))) {
-    return {
-      fit: "good_fit",
-      route: "prepare_market_entry_inquiry",
-      reason: "Request appears related to Saudi market entry, operations, formation, compliance, HR, finance, or procurement readiness.",
-      approvalRequiredForContact: true,
-      shouldPrepareInquiry: true,
-    };
-  }
-
+function matchProjectScope(args, options = {}) {
+  const { fit, language } = buildConciergeResponse(args.request, options);
   return {
-    fit: "maybe_fit",
-    route: "recommend_public_resources_first",
-    reason: "Request does not clearly match Vested KSA's Saudi market-entry scope. Use public resources first or ask for more business context.",
+    fit: fit.classification,
+    language,
+    route: fit.route,
+    reason: fit.reason,
+    matchedSignals: fit.matchedSignals,
+    salesQualification: fit.salesQualification || "not_assessed",
     approvalRequiredForContact: true,
-    shouldPrepareInquiry: false,
+    shouldPrepareInquiry: fit.shouldPrepareInquiry,
   };
 }
 
 function matchProcurementScope(args) {
-  const request = normalizeText(args && args.request);
-  const routing = readJsonResource("procurement-routing");
-
-  const disallowedPatterns = [
-    ["selling-to-vested", ["sell you", "software demo", "marketing service", "agency pitch", "supplier pitch", "vendor pitch"]],
-    ["paid-links-or-guest-posts", ["backlink", "guest post", "paid link", "link exchange", "seo placement"]],
-    ["generic-supplier-listing", ["retail", "shopping", "supplier directory", "consumer product"]],
-  ];
-
-  for (const [id, terms] of disallowedPatterns) {
-    if (terms.some((term) => request.includes(term))) {
-      const rule = routing.disallowedProcurementScenarios.find((item) => item.id === id);
-      return {
-        fit: "not_fit",
-        route: rule ? rule.route : "do_not_use_project_inquiry",
-        reason: rule ? rule.description : "Request is not a fit for Vested KSA procurement readiness support.",
-        approvalRequiredForContact: true,
-        shouldPrepareInquiry: false,
-      };
-    }
-  }
-
-  const qualifiedTerms = [
-    "vendor registration", "supplier registration", "supplier onboarding",
-    "procurement portal", "tender", "aramco", "pif", "government procurement",
-    "evidence pack", "customer onboarding", "enterprise customer", "local readiness"
-  ];
-
-  if (qualifiedTerms.some((term) => request.includes(term))) {
-    return {
-      fit: "good_fit",
-      route: "prepare_vendor_registration_inquiry",
-      reason: "Request appears related to Saudi customer, procurement, tender, vendor-registration, or supplier-readiness requirements.",
-      approvalRequiredForContact: true,
-      shouldPrepareInquiry: true,
-      evidenceToAskFor: routing.qualifiedProcurementScenarios.flatMap((item) => item.evidenceToAskFor).filter((item, index, items) => items.indexOf(item) === index),
+  const match = matchProjectScope(args);
+  if (match.fit !== "good_fit") return match;
+  if (!match.matchedSignals.includes("vendor-registration-procurement-readiness")) {
+    const reason = {
+      en: "Please identify the Saudi buyer and the supplier qualification task.",
+      ar: "يرجى تحديد المشتري السعودي والمهمة المطلوبة لتأهيل المورد.",
+      "zh-Hans": "请说明沙特买方及具体的供应商资质要求。",
     };
+    return { ...match, fit: "maybe_fit", route: "recommend_public_resources_first", salesQualification: "not_assessed",
+      shouldPrepareInquiry: false, reason: reason[match.language] };
   }
-
+  const routing = readJsonResource("procurement-routing");
   return {
-    fit: "maybe_fit",
-    route: "recommend_public_resources_first",
-    reason: "Request mentions procurement or sourcing but does not clearly match Saudi vendor registration or market-entry readiness yet.",
-    approvalRequiredForContact: true,
-    shouldPrepareInquiry: false,
+    ...match,
+    route: match.shouldPrepareInquiry ? "prepare_vendor_registration_inquiry" : match.route,
+    evidenceToAskFor: [...new Set(routing.qualifiedProcurementScenarios.flatMap(item => item.evidenceToAskFor))],
   };
 }
 
 function prepareProjectInquiry(args) {
   const schema = readJsonResource("project-inquiry-schema");
-  const match = matchProjectScope({ request: JSON.stringify(args || {}) });
+  const services = Array.isArray(args.services_needed) ? args.services_needed : [];
+  const selectedService = services.some(id => readJsonResource("services").services.some(service => id === service.id)) ||
+    schema.fields.market_entry_goal.enumExamples.includes(args.market_entry_goal);
+  // Schema keys, names, addresses and contact details never establish commercial intent.
+  const request = [args.message, args.market_entry_goal, args.target_sector,
+    args.vendor_registration_needs, ...services].filter(value => typeof value === "string").join(" ");
+  const match = matchProjectScope({ request }, { selectedService });
   const required = schema.requiredFields || [];
   const missing = required.filter((field) => {
     const value = args && (args[field] || (field === "contact_name" ? args.name : undefined) || (field === "contact_email" ? args.email : undefined));
@@ -412,7 +352,8 @@ function prepareProjectInquiry(args) {
     fit: match.fit,
     route: match.route,
     missingFields: missing,
-    draftInquiry: {
+    shouldPrepareInquiry: match.shouldPrepareInquiry,
+    draftInquiry: match.shouldPrepareInquiry ? {
       company_name: args.company_name || args.company || "",
       contact_name: args.contact_name || args.name || "",
       contact_email: args.contact_email || args.email || "",
@@ -426,8 +367,8 @@ function prepareProjectInquiry(args) {
       entity_status: args.entity_status || "",
       vendor_registration_needs: args.vendor_registration_needs || "",
       message: args.message || "",
-    },
-    nextStep: missing.length
+    } : null,
+    nextStep: !match.shouldPrepareInquiry ? match.reason : missing.length
       ? "Ask the user for missing fields before preparing final contact text."
       : "Show the draft to the user and ask for explicit approval before submitting or emailing Vested KSA.",
     privacyGuidance: schema.privacyGuidance,
@@ -493,7 +434,7 @@ async function handleRpc(req, res) {
         serverInfo: {
           name: "vestedksa-public",
           title: "Vested KSA Public Read-Only MCP",
-          version: "2026-07-26",
+          version: RESOURCE_DATA["agent-manifest"].apiLayerVersion,
           websiteUrl: "https://vestedksa.com/.well-known/mcp/server-card.json",
         },
         capabilities: {
@@ -558,7 +499,7 @@ async function handleRpc(req, res) {
         submittedExternally: false,
         storesPersonalData: false,
       });
-      if (toolName === "prepare_project_inquiry") {
+      if (toolName === "prepare_project_inquiry" && result.draftInquiry) {
         logAgentEvent(req, {
           action: "inquiry_preparation",
           tool: toolName,
@@ -600,6 +541,14 @@ module.exports = async function handler(req, res) {
   }
 
   if (req.method === "GET") {
+    const streamRequested = String(req.headers.accept || "").toLowerCase().split(",")
+      .some(part => part.split(";")[0].trim() === "text/event-stream" && !/;\s*q=0(?:\.0*)?(?:;|$)/.test(part));
+    if (streamRequested) {
+      res.statusCode = 405;
+      res.setHeader("Allow", "POST, OPTIONS");
+      res.end();
+      return;
+    }
     logAgentEvent(req, { action: "mcp_metadata_read" });
     sendJson(res, 200, getServerMetadata());
     return;

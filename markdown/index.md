@@ -21,10 +21,10 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/"},{"hrefla
 - Alternate languages: en (https://vestedksa.com/), ar (https://vestedksa.com/ar), zh-Hans (https://vestedksa.com/zh), x-default (https://vestedksa.com/)
 ## Main Content
 ## Your local team in Saudi Arabia.
-We handle setup, licensing follow-up and daily administration for international companies, and give Saudi customers a local point of contact.
-[Enter the market Plan your setup, licensing and first hire.](#market-entry)
-[Supply Saudi buyers Prepare for a tender, buyer registration or first order.](#suppliers)
-[Run local operations Delegate payroll, finance, supplier follow-up and administration.](#operations)
+Launch your Saudi operation, respond to a buyer’s request or delegate recurring work. Our Riyadh team coordinates across the Kingdom. You decide what to sign, spend and approve.
+[Enter the market Plan your setup, licensing and first hire.](https://vestedksa.com/#market-entry)
+[Supply Saudi buyers Prepare for a tender, buyer registration or first order.](https://vestedksa.com/#suppliers)
+[Run local operations Delegate payroll, finance, supplier follow-up and administration.](https://vestedksa.com/#operations)
 Need help across several areas? [Discuss them together](https://vestedksa.com/contact?service=combined)
 Enter the market
 ### What has to happen before you open?
@@ -35,6 +35,7 @@ We start with your planned activity and target date. We identify the registratio
 - Confirm which setup steps affect the start date.
 - Assign responsibility for the contract, payroll and workplace.
 - Flag the decisions that need approval from headquarters.
+[See an engineering team’s launch plan](https://vestedksa.com/saudi-market-entry)
 Supply Saudi buyers
 ### What does your buyer need from you?
 We check your file against the buyer’s requirements, coordinate registration and follow up on questions. The buyer makes the final decision on qualification and awards.
@@ -44,15 +45,17 @@ We check your file against the buyer’s requirements, coordinate registration a
 - Confirm the product category and submission deadline.
 - Check that company names match across the bank letter and invoice.
 - Resolve missing items with the buyer and your team.
+[See how we review an equipment quotation](https://vestedksa.com/saudi-supplier-qualification)
 Run local operations
 ### Which tasks take time away from your business?
 Hand over a recurring task or the day-to-day running of your Saudi office. We manage the work and report outstanding decisions. You decide which approvals stay with headquarters.
 [Discuss my operations](https://vestedksa.com/contact?service=operations)
-[See all services](#services)
+[See all services](https://vestedksa.com/#services)
 #### Example: a weekly operations report
 - Payroll changes awaiting approval before the cutoff.
 - Supplier invoices that differ from purchase orders.
 - Open decisions, the person responsible and the next deadline.
+[See a sample weekly report](https://vestedksa.com/saudi-managed-operations)
 ### Local support for your team and your customers
 #### Who answers your Saudi customer?
 When a buyer needs a revised document or a delivery update, our team can follow up locally, coordinate with headquarters and confirm the next step. Customers know who to call and who will see the request through.
@@ -110,12 +113,19 @@ Tell us what you need in Saudi Arabia and when. We’ll agree on the scope and w
 
 ### Links
 
+- [Enter the market Plan your setup, licensing and first hire.](https://vestedksa.com/#market-entry)
+- [Supply Saudi buyers Prepare for a tender, buyer registration or first order.](https://vestedksa.com/#suppliers)
+- [Run local operations Delegate payroll, finance, supplier follow-up and administration.](https://vestedksa.com/#operations)
 - [Discuss them together](https://vestedksa.com/contact?service=combined)
 - [Plan my Saudi launch](https://vestedksa.com/contact?service=launch)
 - [Download the 90-day launch plan](https://vestedksa.com/ksa-90-day-launch-plan.txt)
+- [See an engineering team’s launch plan](https://vestedksa.com/saudi-market-entry)
 - [Review my buyer requirements](https://vestedksa.com/contact?service=vendor)
 - [Download the supplier checklist](https://vestedksa.com/ksa-vendor-registration-pack.txt)
+- [See how we review an equipment quotation](https://vestedksa.com/saudi-supplier-qualification)
 - [Discuss my operations](https://vestedksa.com/contact?service=operations)
+- [See all services](https://vestedksa.com/#services)
+- [See a sample weekly report](https://vestedksa.com/saudi-managed-operations)
 - [Discuss this service](https://vestedksa.com/contact?service=formation)
 - [Full details](https://vestedksa.com/services#formation)
 - [Discuss this service](https://vestedksa.com/contact?service=operations)
@@ -157,7 +167,7 @@ Tell us what you need in Saudi Arabia and when. We’ll agree on the scope and w
     "Vest KSA Co."
   ],
   "slogan": "Market-entry and operations partner in Saudi Arabia",
-  "description": "Vested KSA is a Saudi market-entry and operations partner for international companies entering, establishing, hiring, registering vendors, and operating locally in Saudi Arabia.",
+  "description": "Vested KSA is a Saudi market-entry and operations partner for international companies entering, establishing, hiring, qualifying as suppliers to Saudi buyers, and operating locally in Saudi Arabia.",
   "url": "https://vestedksa.com",
   "image": "https://vestedksa.com/og-image.png",
   "logo": "https://vestedksa.com/favicon.svg",
@@ -180,7 +190,7 @@ Tell us what you need in Saudi Arabia and when. We’ll agree on the scope and w
   "knowsAbout": [
     "Saudi market entry",
     "Company formation in Saudi Arabia",
-    "MISA licensing",
+    "MISA investment registration",
     "Operational outsourcing",
     "Saudi HR and payroll",
     "VAT and Zakat compliance",

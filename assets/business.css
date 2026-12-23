@@ -1,6 +1,10 @@
+/* Local variable fonts. OFL and copyright notices are in /assets/fonts/. */
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-latin.woff2) format("woff2")}
+@font-face{font-family:"Noto Sans Arabic";font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/noto-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Noto Sans Arabic";font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/noto-sans-arabic.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F}
 :root{--ink:#1d1d1f;--muted:#515154;--grey:#f5f5f7;--line:#e5e5e7;--blue:#0071e3;--link:#005bb5;--measure:1140px}
 *{box-sizing:border-box}
-html{scroll-padding-top:82px}
+html{scroll-padding-top:82px;scroll-padding-block-end:var(--consent-reserve,0px)}
 body,h1,h2,h3,p,ul,dl,dd{margin:0}
 body{background:#fff;color:var(--ink);font:16px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
 html:lang(ar) body{font-family:"Noto Sans Arabic",Tahoma,Arial,sans-serif;line-height:1.85}
@@ -22,8 +26,9 @@ nav{background:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid var(
 .nav-links{margin-inline-start:auto;gap:32px;font-size:15px}
 .nav-links a,.logo{color:var(--ink)}
 .logo{font:700 25px/1 Inter,Arial,sans-serif;letter-spacing:-1.2px}
-.nav-container .vested-language-switcher{margin-inline:0;gap:1px;direction:ltr}
-.nav-container .vested-language-link{font-size:12px;font-weight:500;padding:0 5px;border:none;background:none;color:var(--muted);border-radius:0}
+.menu-toggle{display:none}
+.nav-container .vested-language-switcher{display:inline-flex;align-items:center;margin-inline:0;gap:1px;direction:ltr}
+.nav-container .vested-language-link{display:inline-flex;align-items:center;justify-content:center;min-width:32px;min-height:36px;font-size:12px;font-weight:500;padding:0 5px;border:none;background:none;color:var(--muted);border-radius:0}
 .nav-container .vested-language-link.is-active{color:var(--link);background:none;box-shadow:inset 0 -2px var(--blue)}
 .nav-container .contact-link{font-size:15px;font-weight:500;color:var(--link)}
 .hero{background:#fafafa}
@@ -34,7 +39,7 @@ nav{background:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid var(
 .hero h1:lang(ar){font-size:clamp(38px,3.55vw,58px);line-height:1.48}
 .hero h1:lang(zh){font-size:clamp(36px,3.6vw,56px);line-height:1.35}
 .hero p{margin-top:22px;max-width:510px;font-size:clamp(17px,1.35vw,21px);color:var(--muted)}
-.scene{background:url('/assets/hero-market-entry-2026.jpg') right center/cover no-repeat;align-self:stretch;min-height:340px}
+.scene{background:url('/assets/hero-1440.webp') right center/cover no-repeat;align-self:stretch;min-height:340px}
 .choices{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;padding-block:48px 38px}
 .path{display:block;color:inherit}
 .path h2{font-size:clamp(20px,1.72vw,27px);display:flex;justify-content:space-between;align-items:center;gap:10px}
@@ -66,12 +71,19 @@ summary{cursor:pointer;font-size:17px;font-weight:500}
 details p{margin:13px 0;color:var(--muted)}
 .closing{padding-block:58px}
 .contact-links{flex-wrap:wrap;gap:12px 28px;margin-top:26px}
-footer{padding-block:30px 95px;font-size:14px;color:var(--muted)}
+footer{padding-block:30px max(48px,var(--consent-reserve,0px));font-size:14px;color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px}
 footer a{color:inherit}
+footer .wrap{align-items:center}
+.cookie-preferences{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0;min-height:28px;text-underline-offset:.25em}
+.cookie-preferences:is(:hover,:focus-visible),.brief-email a,.combined a,.description a,.local p a{ text-decoration:underline }
+.contact .brief-email{margin-block:8px 12px}
+#requestCount{font-size:14px;margin:0;text-align:end}
+#requestCount.error,.contact .error{color:#ad1616}
+[aria-invalid="true"]{border-color:#ad1616}
 footer span{margin-inline-end:auto}
 .cookie-banner{display:none;justify-content:center;position:fixed;inset-inline:0;bottom:0;padding:12px 16px;background:white;box-shadow:0 -2px 14px #0001;border-top:1px solid var(--line);font-size:14px;z-index:8}
-.cookie-banner.show{display:flex}
+.cookie-banner.show{display:flex;max-height:50dvh;overflow:auto}
 .cookie-banner-buttons{gap:12px}
 .cookie-banner button{border:1px solid #d2d2d7;border-radius:5px;background:#fff;padding:8px 15px;font:inherit;color:var(--link);cursor:pointer}
 .contact{padding-top:50px}
@@ -103,13 +115,18 @@ textarea{resize:vertical;min-height:125px}
 @media (max-width: 767px){
  html{scroll-padding-top:63px}
  .wrap,.nav-container{width:90%}
- .nav-links,.scene{display:none}
- .nav-container{min-height:56px;gap:8px}
- .nav-container>.vested-language-switcher{margin-inline-start:6px;margin-inline-end:0}
+ .scene{display:none}
+ .nav-container{min-height:56px;gap:4px;flex-wrap:wrap;padding-block:7px}
+ .nav-container .nav-links{display:flex;order:1;flex:1 0 100%;justify-content:space-between;flex-wrap:wrap;gap:0 12px}
+ .nav-links a{display:flex;align-items:center;min-height:40px}
+ .menu-toggle{display:grid;place-items:center;cursor:pointer;border:none;background:none;padding:0;color:var(--ink);width:32px;height:40px}
+ .menu-toggle::before{content:"";width:18px;height:2px;background:currentColor;box-shadow:0 -6px currentColor,0 6px currentColor}
+ .menu-toggle[aria-expanded="true"]{color:var(--link)}
+ .menu-toggle[aria-expanded="false"]+.nav-links{display:none}
  .nav-container .contact-link{margin-inline-start:auto}
  .logo{font-size:22px}
  .nav-container .contact-link{font-size:14px}
- .hero{background:linear-gradient(90deg,rgba(0, 0, 0, 0.88) 0%,rgba(0, 0, 0, 0.82) 100%),url('/assets/hero-market-entry-2026.jpg') 85% center/cover no-repeat;color:white}
+ .hero{background:linear-gradient(90deg,rgba(0, 0, 0, 0.88) 0%,rgba(0, 0, 0, 0.82) 100%),url('/assets/hero-800.webp') 85% center/cover no-repeat;color:white}
  .hero-inner,.choices,.split,.contact-layout,.services-list{display:block}
  .intro{padding:34px 5%}
  .hero h1{font-size:clamp(32px,8vw,44px);line-height:1.13}
@@ -127,7 +144,6 @@ textarea{resize:vertical;min-height:125px}
  .contact{padding-top:30px}
  .contact-layout{padding-top:8px}
  .cookie-banner{flex-wrap:wrap;text-align:center;gap:6px 12px;font-size:13px;line-height:1.45;padding:9px 14px}
- footer{padding-bottom:125px}
 }
 @media(max-width:540px){form{display:block}form>div{margin-bottom:15px}}
 @media (max-width: 767px) and (max-height:750px){

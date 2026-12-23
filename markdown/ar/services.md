@@ -1,5 +1,5 @@
 ---
-title: "الخدمات | فستد السعودية"
+title: "تأسيس الشركات وتأهيل الموردين وإدارة العمليات | فستد السعودية"
 description: "تعرّف على خدمات فستد السعودية، من تأسيس الشركات وتسجيل الاستثمار لدى وزارة الاستثمار إلى الموارد البشرية والشؤون المالية والتنسيق القانوني وتسجيل الموردين."
 canonical: "https://vestedksa.com/ar/services"
 language: "ar"
@@ -10,7 +10,7 @@ direct_markdown: "/ar/services.md"
 alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},{"hreflang":"ar","href":"https://vestedksa.com/ar/services"},{"hreflang":"zh-Hans","href":"https://vestedksa.com/zh/services"},{"hreflang":"x-default","href":"https://vestedksa.com/services"}]
 ---
 
-# الخدمات | فستد السعودية
+# تأسيس الشركات وتأهيل الموردين وإدارة العمليات | فستد السعودية
 > تعرّف على خدمات فستد السعودية، من تأسيس الشركات وتسجيل الاستثمار لدى وزارة الاستثمار إلى الموارد البشرية والشؤون المالية والتنسيق القانوني وتسجيل الموردين.
 ## Page Metadata
 - Canonical: https://vestedksa.com/ar/services
@@ -21,20 +21,20 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 - Alternate languages: en (https://vestedksa.com/services), ar (https://vestedksa.com/ar/services), zh-Hans (https://vestedksa.com/zh/services), x-default (https://vestedksa.com/services)
 ## Main Content
 ## خدماتنا
-دعم محلي للشركات الدولية عند التأسيس والتوظيف وتشغيل أعمالها في المملكة العربية السعودية.
-- [تأسيس الشركات وتجهيزها](#formation)
-- [إسناد الأعمال التشغيلية بالكامل](#operations)
-- [الموظفون والموارد البشرية](#hr)
-- [المحاسبة والشؤون المالية](#finance)
-- [تنسيق الشؤون القانونية والامتثال](#legal)
-- [المكاتب والمرافق](#workspace)
-- [الخدمات المساندة واللوجستية](#logistics)
-- [تسجيل الموردين ودخول السوق](#vendor)
-نتولى الأعمال الإدارية لشركتك في السعودية، من التأسيس والتوظيف إلى مراجعة الفواتير والمتابعة المحلية. يمكنك البدء بمهمة واحدة أو الاتفاق معنا على دعم مستمر.
-نصمم نطاق العمل بحسب احتياجاتك. يمكنك تكوين فريق داخلي متفرغ لشركتك من خلال فستد، أو الاستعانة بخدماتنا عند الحاجة. تختار أسلوب العمل ونتولى التنفيذ.
-#### كيف نقارن بين الموردين؟
+نساند الشركات الدولية في تأسيس أعمالها في المملكة، وتلبية متطلبات المشترين وإدارة العمليات المحلية.
+- [تأسيس الشركات وتجهيزها](https://vestedksa.com/ar/services#formation)
+- [إسناد الأعمال التشغيلية بالكامل](https://vestedksa.com/ar/services#operations)
+- [الموظفون والموارد البشرية](https://vestedksa.com/ar/services#hr)
+- [المحاسبة والشؤون المالية](https://vestedksa.com/ar/services#finance)
+- [تنسيق الشؤون القانونية والامتثال](https://vestedksa.com/ar/services#legal)
+- [المكاتب والمرافق](https://vestedksa.com/ar/services#workspace)
+- [الخدمات المساندة واللوجستية](https://vestedksa.com/ar/services#logistics)
+- [تسجيل الموردين ودخول السوق](https://vestedksa.com/ar/services#vendor)
+ما أقرب التزام على فريقكم؟ تختلف المستندات والموافقات المطلوبة لبدء العمل في الموقع عن تلك اللازمة لتقديم عرض أو صرف أول راتب.
+[دخول السوق السعودية](https://vestedksa.com/ar/saudi-market-entry) · [تأهيل الموردين](https://vestedksa.com/ar/saudi-supplier-qualification) · [إدارة العمليات المحلية](https://vestedksa.com/ar/saudi-managed-operations)
+### كيف نقارن بين الموردين؟
 نقارن بين الموردين المحليين وفق نطاق عمل وموعد تسليم ومعايير اعتماد موحّدة.
-ننسق اختيار الموردين لعقود إيجار المكاتب وسكن الموظفين والخدمات القانونية والتأمين والمعاملات الحكومية. نحدّد نطاق كل طلب، ونجمع عروض أسعار قابلة للمقارنة، ونوثّق الموافقات لتتمكن من اتخاذ قرار مدروس.
+عند مقارنة عروض المكاتب مثلًا، نفصل الإيجار عن تكاليف التجهيز والصيانة ومبلغ التأمين. وبذلك يتضح لفريقكم ما يتكرر من التكاليف وما يستثنيه كل عرض ومن يملك صلاحية الموافقة.
 ### تأسيس الشركات وتجهيزها
 #### ما الذي نتولاه؟
 نساعدك في المقارنة بين تأسيس شركة سعودية وفتح فرع أو مكتب تمثيلي إن كان مسموحًا به. وننسق التسجيل لدى وزارة الاستثمار (MISA) والقيد في السجل التجاري (CR) وتجهيز وثائق التأسيس والاشتراك في الغرفة التجارية واستخراج التراخيص البلدية أو القطاعية عند الحاجة.
@@ -43,6 +43,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 تختلف المدة بحسب النشاط والمستندات والموافقات والإجراءات المصرفية
 #### ما الذي تشمله الخدمة؟
 نراجع النشاط المقترح ونحدد مسار التسجيل ونجهز ملفي وزارة الاستثمار والسجل التجاري. وننسق إعداد عقود التأسيس أو الأنظمة الأساسية مع مستشار قانوني مؤهل، ونتابع متطلبات الغرفة التجارية والبلدية والطلبات المقدمة، ونحفظ نسخًا من المستندات ونُعدّ قائمة بمتطلبات ما بعد التأسيس.
+[تسجيل الاستثمار والسجل التجاري](https://vestedksa.com/ar/insights/misa-licensing-commercial-registration-saudi-arabia) · [ضوابط الملكية الأجنبية](https://vestedksa.com/ar/insights/foreign-ownership-saudi-arabia)
 [ناقش معنا هذه الخدمة ←](https://vestedksa.com/ar/contact?service=formation)
 ### إسناد الأعمال التشغيلية بالكامل
 #### ما الذي نتولاه؟
@@ -51,6 +52,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 يتفرغ فريقك لخدمة العملاء، ونتولى المهام المتفق عليها مثل مقارنة عروض الموردين ومتابعة المستندات وإعداد التقارير المحلية.
 #### آلية العمل
 نتفق على جهة تواصل محلية ومواعيد المراجعة وحدود صلاحيات الاعتماد. ونطلعكم على المهام العالقة ونرفع إلى فريقكم ما يحتاج إلى قرار.
+[من التأسيس إلى التشغيل](https://vestedksa.com/ar/insights/ksa-market-entry-guide-2026)
 [ناقش معنا هذه الخدمة ←](https://vestedksa.com/ar/contact?service=operations)
 ### الموظفون والموارد البشرية
 #### ما الذي نتولاه؟
@@ -58,6 +60,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 #### ما أهمية ذلك؟
 ننبّه فريق الموارد البشرية لديكم إلى أي نقص في سجلات الموظفين وننسق معه المتابعة. ونحيل ما يتطلب تفسيرًا قانونيًا إلى مستشار مؤهل.
 **مراجعة الامتثال** نتابع مستهدفات التوطين المنطبقة على منشأتك وحالتها في برنامج نطاقات وسجلات نظام حماية الأجور (WPS) والتغييرات في متطلبات العمل.
+[التوطين ونطاقات](https://vestedksa.com/ar/insights/saudization-nitaqat-hr-saudi-arabia)
 [ناقش معنا هذه الخدمة ←](https://vestedksa.com/ar/contact?service=hr)
 ### المحاسبة والشؤون المالية
 #### ما الذي نتولاه؟
@@ -66,6 +69,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 ننظّم السجلات وفق إطار التقرير المالي المنطبق على منشأتك، بما في ذلك المعايير الدولية للتقرير المالي (IFRS) المعتمدة في المملكة من الهيئة السعودية للمراجعين والمحاسبين (SOCPA) عند انطباقها. ويحدد مراجع الحسابات المستندات والأدلة المطلوبة.
 #### التقارير
 نتفق على مواعيد القوائم المالية الشهرية والمراجعات ربع السنوية وملفات مراجعة نهاية السنة. وننسق توثيق الإقرارات المقدّمة والمتابعة مع هيئة الزكاة والضريبة والجمارك (ZATCA) عند الحاجة.
+[ضريبة القيمة المضافة والزكاة](https://vestedksa.com/ar/insights/vat-zakat-saudi-arabia) · [ضوابط الفوترة الإلكترونية](https://vestedksa.com/ar/insights/saudi-e-invoicing-operating-controls)
 [ناقش معنا هذه الخدمة ←](https://vestedksa.com/ar/contact?service=finance)
 ### تنسيق الشؤون القانونية والامتثال
 #### ما الذي نتولاه؟
@@ -74,12 +78,14 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 نتفق على صاحب صلاحية الاعتماد في كل خطوة، ونوثّق ما تم تقديمه من مستندات ونوضح القرارات التي تتطلب موافقتك.
 #### الشركاء
 يقدّم المختصون المؤهلون المشورة القانونية والآراء الرسمية. ويعود قرار منح الترخيص أو الموافقة إلى الجهة المختصة.
+[متطلبات المقرات الإقليمية](https://vestedksa.com/ar/insights/regional-headquarters-rhq-saudi-arabia)
 [ناقش معنا هذه الخدمة ←](https://vestedksa.com/ar/contact?service=legal)
 ### المكاتب والمرافق
 #### ما الذي نتولاه؟
 نبحث عن المكاتب ونساعد في اختيارها وتجهيزها وتأثيثها وإعداد البنية التحتية التقنية. وننسق توفير موظفي الاستقبال والإدارة وصيانة المرافق وإدارتها وسكن التنفيذيين والتنقلات من المطار وإليه وخدمات النقل.
 #### المرونة
 نختار مقرًا يناسب مرحلة عملك وميزانيتك، من المكاتب المخدومة إلى التجهيز الكامل حسب الطلب. وسواء كنت تتوسع أو تفتتح أول مقر لك في السعودية، نساعدك في العثور على المساحة المناسبة وإدارتها.
+[دخول السوق السعودية](https://vestedksa.com/ar/saudi-market-entry)
 [ناقش معنا هذه الخدمة ←](https://vestedksa.com/ar/contact?service=workspace)
 ### الخدمات المساندة واللوجستية
 #### إدارة المكاتب والمرافق
@@ -92,6 +98,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 نتحقق من متطلبات التسجيل الخاصة بقطاعك، وننسق تجهيز المستندات المؤيدة ونتابع الطلب حتى تصدر الجهة المختصة قرارها.
 #### خدمات إضافية
 ننسق الترجمة وتوثيق المستندات ومراجعة التوطين ونطاقات والتأمين الطبي وتأمين المركبات والممتلكات وفتح الحسابات المصرفية. ولأي احتياجات تشغيلية أخرى، نتفق معك على نطاق العمل أولًا.
+[إدارة العمليات المحلية](https://vestedksa.com/ar/saudi-managed-operations)
 [ناقش معنا هذه الخدمة ←](https://vestedksa.com/ar/contact?service=logistics)
 ### تسجيل الموردين ودخول السوق
 #### ما الذي نتولاه؟
@@ -102,14 +109,15 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 قد يؤدي اختلاف اسم الشركة في الخطاب البنكي عن اسمها المسجل إلى تأخير تقديم الطلب. نرصد أوجه الاختلاف ونحدد المسؤول عن تصحيح كل منها بالاسم.
 #### المشتريات الحكومية
 نساعد في تجهيز طلب التسجيل في منصة اعتماد للمشتريات الحكومية، ونراجع متطلبات وزارة المالية أو الجهات الحكومية المشترية الأخرى. ونحدد المسائل المتعلقة بالأهلية لعرضها على فريق المشتريات المختص.
+[التسجيل بحسب جهة الشراء](https://vestedksa.com/ar/insights/saudi-vendor-registration-aramco-pif)
 [ناقش معنا هذه الخدمة ←](https://vestedksa.com/ar/contact?service=vendor)
 ### كيف نبدأ العمل معًا؟
-##### الاستشارة
-نناقش معك طبيعة أعمالك وأهدافك والجدول الزمني لفهم احتياجاتك الفعلية.
-##### عرض مخصص
-نقدم عرضًا يناسب احتياجاتك ويحدّد نطاق العمل والمخرجات والأسعار ومواعيد التسليم.
-##### بدء التنفيذ
-نتولى التنفيذ لتتفرغ لنشاطك الأساسي. نخصص لك جهة تواصل واحدة ونطلعك بانتظام على سير العمل بكل وضوح.
+#### الاستشارة
+أخبرونا بنشاطكم ووضعكم الحالي في المملكة وأقرب موعد ملزم لكم.
+#### عرض مخصص
+نحدد المهام والمخرجات والأتعاب والموافقات لمراجعتها، ونوضح التكاليف التي تعتمد على جهات أخرى.
+#### بدء التنفيذ
+نتفق معكم على المسؤول عن المتابعة المحلية وآلية عرض القرارات التي تتطلب موافقتكم.
 ### لنحدّد معًا نطاق أعمالك في السعودية.
 [اطلب عرضًا مخصصًا ←](https://vestedksa.com/ar/contact)
 لديك أسئلة؟ راسلنا على [hello@vestedksa.com](mailto:hello@vestedksa.com)
@@ -118,13 +126,32 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 
 ### Links
 
+- [تأسيس الشركات وتجهيزها](https://vestedksa.com/ar/services#formation)
+- [إسناد الأعمال التشغيلية بالكامل](https://vestedksa.com/ar/services#operations)
+- [الموظفون والموارد البشرية](https://vestedksa.com/ar/services#hr)
+- [المحاسبة والشؤون المالية](https://vestedksa.com/ar/services#finance)
+- [تنسيق الشؤون القانونية والامتثال](https://vestedksa.com/ar/services#legal)
+- [المكاتب والمرافق](https://vestedksa.com/ar/services#workspace)
+- [الخدمات المساندة واللوجستية](https://vestedksa.com/ar/services#logistics)
+- [تسجيل الموردين ودخول السوق](https://vestedksa.com/ar/services#vendor)
+- [دخول السوق السعودية](https://vestedksa.com/ar/saudi-market-entry)
+- [تأهيل الموردين](https://vestedksa.com/ar/saudi-supplier-qualification)
+- [إدارة العمليات المحلية](https://vestedksa.com/ar/saudi-managed-operations)
+- [تسجيل الاستثمار والسجل التجاري](https://vestedksa.com/ar/insights/misa-licensing-commercial-registration-saudi-arabia)
+- [ضوابط الملكية الأجنبية](https://vestedksa.com/ar/insights/foreign-ownership-saudi-arabia)
 - [ناقش معنا هذه الخدمة ←](https://vestedksa.com/ar/contact?service=formation)
+- [من التأسيس إلى التشغيل](https://vestedksa.com/ar/insights/ksa-market-entry-guide-2026)
 - [ناقش معنا هذه الخدمة ←](https://vestedksa.com/ar/contact?service=operations)
+- [التوطين ونطاقات](https://vestedksa.com/ar/insights/saudization-nitaqat-hr-saudi-arabia)
 - [ناقش معنا هذه الخدمة ←](https://vestedksa.com/ar/contact?service=hr)
+- [ضريبة القيمة المضافة والزكاة](https://vestedksa.com/ar/insights/vat-zakat-saudi-arabia)
+- [ضوابط الفوترة الإلكترونية](https://vestedksa.com/ar/insights/saudi-e-invoicing-operating-controls)
 - [ناقش معنا هذه الخدمة ←](https://vestedksa.com/ar/contact?service=finance)
+- [متطلبات المقرات الإقليمية](https://vestedksa.com/ar/insights/regional-headquarters-rhq-saudi-arabia)
 - [ناقش معنا هذه الخدمة ←](https://vestedksa.com/ar/contact?service=legal)
 - [ناقش معنا هذه الخدمة ←](https://vestedksa.com/ar/contact?service=workspace)
 - [ناقش معنا هذه الخدمة ←](https://vestedksa.com/ar/contact?service=logistics)
+- [التسجيل بحسب جهة الشراء](https://vestedksa.com/ar/insights/saudi-vendor-registration-aramco-pif)
 - [ناقش معنا هذه الخدمة ←](https://vestedksa.com/ar/contact?service=vendor)
 - [اطلب عرضًا مخصصًا ←](https://vestedksa.com/ar/contact)
 - [hello@vestedksa.com](mailto:hello@vestedksa.com)
@@ -137,7 +164,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "الخدمات | فستد السعودية",
+  "name": "تأسيس الشركات وتأهيل الموردين وإدارة العمليات | فستد السعودية",
   "url": "https://vestedksa.com/ar/services",
   "description": "تعرّف على خدمات فستد السعودية، من تأسيس الشركات وتسجيل الاستثمار لدى وزارة الاستثمار إلى الموارد البشرية والشؤون المالية والتنسيق القانوني وتسجيل الموردين.",
   "inLanguage": "ar",

@@ -1,5 +1,5 @@
 ---
-title: "FAQ | Vested KSA"
+title: "Saudi company setup and operations Saudi company setup and operations FAQ | Vested KSA"
 description: "Frequently asked questions about establishing and operating your business in Saudi Arabia. Clear answers from Vested KSA."
 canonical: "https://vestedksa.com/faq"
 language: "en"
@@ -10,7 +10,7 @@ direct_markdown: "/faq.md"
 alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/faq"},{"hreflang":"ar","href":"https://vestedksa.com/ar/faq"},{"hreflang":"zh-Hans","href":"https://vestedksa.com/zh/faq"},{"hreflang":"x-default","href":"https://vestedksa.com/faq"}]
 ---
 
-# FAQ | Vested KSA
+# Saudi company setup and operations Saudi company setup and operations FAQ | Vested KSA
 > Frequently asked questions about establishing and operating your business in Saudi Arabia. Clear answers from Vested KSA.
 ## Page Metadata
 - Canonical: https://vestedksa.com/faq
@@ -21,7 +21,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/faq"},{"hre
 - Alternate languages: en (https://vestedksa.com/faq), ar (https://vestedksa.com/ar/faq), zh-Hans (https://vestedksa.com/zh/faq), x-default (https://vestedksa.com/faq)
 ## Main Content
 ## Frequently asked questions.
-Clear answers to the most common questions about establishing your business in Saudi Arabia.
+Use these answers to plan your project. Check the requirements for your activity with the relevant authority and seek qualified legal or tax advice before committing.
 ### Getting Started
 ### Can a foreign company be 100% owned in Saudi Arabia?
 **Often, yes, depending on the activity.** Check the proposed activity, Ministry of Investment (MISA) registration requirements, Commercial Registration and any sector approvals or ownership restrictions before filing.
@@ -39,7 +39,7 @@ Start by identifying who will sign contracts, issue invoices and employ staff. T
 ### Do we need to hire our own staff?
 **Not necessarily.** You can recruit your own staff with our help or ask us to manage specific support functions. For example, you might hire the technical team and leave payroll coordination and office administration to us. We agree who employs each person and who approves changes before work starts.
 ### Can we start with one service and add more later?
-**Absolutely.** You can start with formation and compliance support, then add accounting or HR as you grow. We agree the scope, fees and term for each service with you.
+Yes. You can start with a defined project, such as preparing a supplier file for a specific buyer. If the buyer places an order, we can agree a separate scope, fee and review schedule for ongoing local support.
 ### Finance & Compliance
 ### How does VAT work in Saudi Arabia?
 **The standard VAT rate is 15%.** Some supplies are zero-rated or exempt. For resident businesses, registration is generally mandatory if taxable supplies exceed SAR 375,000 over the previous 12 months or are expected to exceed that amount in the next 12 months. Different rules apply to non-residents. We can coordinate registration and filing with your tax adviser. Review input VAT recovery, Zakat and income tax separately for your business.
@@ -49,14 +49,22 @@ Start by identifying who will sign contracts, issue invoices and employ staff. T
 ### How can we verify Vested's credentials?
 Send your due diligence checklist to hello@vestedksa.com. We will confirm which records are available and any confidentiality conditions before sharing.
 ### Who will manage our account?
-**A founder.** A founding partner leads each client relationship at Vested and remains your primary contact, supported by a dedicated operations team.
+Before work starts, we agree who will handle your day-to-day requests, who can approve changes and how to escalate an issue. If you need a founder at a particular review, specify that when we agree the scope.
+[Foreign ownership rules](https://vestedksa.com/insights/foreign-ownership-saudi-arabia) · [VAT and zakat](https://vestedksa.com/insights/vat-zakat-saudi-arabia) · [Saudisation and Nitaqat](https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia)
 ### Still have questions?
+[Saudi market entry](https://vestedksa.com/saudi-market-entry) · [Supplier qualification](https://vestedksa.com/saudi-supplier-qualification) · [Managed operations](https://vestedksa.com/saudi-managed-operations)
 [Get in touch →](https://vestedksa.com/contact)
 
 ## Public Page Resources
 
 ### Links
 
+- [Foreign ownership rules](https://vestedksa.com/insights/foreign-ownership-saudi-arabia)
+- [VAT and zakat](https://vestedksa.com/insights/vat-zakat-saudi-arabia)
+- [Saudisation and Nitaqat](https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia)
+- [Saudi market entry](https://vestedksa.com/saudi-market-entry)
+- [Supplier qualification](https://vestedksa.com/saudi-supplier-qualification)
+- [Managed operations](https://vestedksa.com/saudi-managed-operations)
 - [Get in touch →](https://vestedksa.com/contact)
 
 ## Public Structured Data
@@ -67,7 +75,7 @@ Send your due diligence checklist to hello@vestedksa.com. We will confirm which 
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "name": "FAQ | Vested KSA",
+  "name": "Saudi company setup and operations Saudi company setup and operations FAQ | Vested KSA",
   "url": "https://vestedksa.com/faq",
   "description": "Frequently asked questions about establishing and operating your business in Saudi Arabia. Clear answers from Vested KSA.",
   "inLanguage": "en",
@@ -120,7 +128,7 @@ Send your due diligence checklist to hello@vestedksa.com. We will confirm which 
       "name": "Can we start with one service and add more later?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Absolutely. You can start with formation and compliance support, then add accounting or HR as you grow. We agree the scope, fees and term for each service with you."
+        "text": "Yes. You can start with a defined project, such as preparing a supplier file for a specific buyer. If the buyer places an order, we can agree a separate scope, fee and review schedule for ongoing local support."
       }
     },
     {
@@ -152,7 +160,7 @@ Send your due diligence checklist to hello@vestedksa.com. We will confirm which 
       "name": "Who will manage our account?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A founder. A founding partner leads each client relationship at Vested and remains your primary contact, supported by a dedicated operations team."
+        "text": "Before work starts, we agree who will handle your day-to-day requests, who can approve changes and how to escalate an issue. If you need a founder at a particular review, specify that when we agree the scope."
       }
     }
   ]

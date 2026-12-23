@@ -21,20 +21,21 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/"},{"hrefla
 - Alternate languages: en (https://vestedksa.com/), ar (https://vestedksa.com/ar), zh-Hans (https://vestedksa.com/zh), x-default (https://vestedksa.com/)
 ## Main Content
 ## فريقكم المحلي في السعودية
-نتولى للشركات الدولية إجراءات التأسيس ومتابعة التراخيص والأعمال الإدارية اليومية، ونوفّر لعملائها في المملكة جهة تواصل محلية.
-[دخول السوق خططوا للتأسيس والتراخيص وتعيين أول موظف.](#market-entry)
-[التوريد للعملاء استعدوا للمنافسات والتسجيل كمورّد وتنفيذ أول طلب شراء.](#suppliers)
-[إدارة العمليات فوّضوا إلينا متابعة الرواتب والحسابات والموردين والشؤون الإدارية.](#operations)
+نساعدكم من الرياض على بدء أعمالكم في أنحاء المملكة، ومتابعة طلبات المشترين وإدارة المهام اليومية. وتبقى قرارات التعاقد والإنفاق والتوظيف بيدكم.
+[دخول السوق خططوا للتأسيس والتراخيص وتعيين أول موظف.](https://vestedksa.com/ar#market-entry)
+[التوريد للعملاء استعدوا للمنافسات والتسجيل كمورّد وتنفيذ أول طلب شراء.](https://vestedksa.com/ar#suppliers)
+[إدارة العمليات فوّضوا إلينا متابعة الرواتب والحسابات والموردين والشؤون الإدارية.](https://vestedksa.com/ar#operations)
 تحتاجون إلى أكثر من خدمة؟ [ناقشوها معنا في طلب واحد](https://vestedksa.com/ar/contact?service=combined)
 دخول السوق
 ### ما الذي يلزم قبل بدء النشاط؟
 نبدأ بتحديد طبيعة نشاطكم والموعد المستهدف. نراجع معكم متطلبات التسجيل والتراخيص، وننسّق تجهيز المستندات ونتابع الإجراءات مع الجهات المعنية حتى إتمامها.
 [ناقشوا خطة التأسيس معنا](https://vestedksa.com/ar/contact?service=launch)
-[تحميل قائمة متطلبات دخول السوق](https://vestedksa.com/ksa-entry-checklist-ar.txt)
+[تحميل خطة أول 90 يومًا](https://vestedksa.com/ksa-90-day-launch-plan-ar.txt)
 #### مثال على تعيين أول موظف
 - تحديد إجراءات التأسيس التي قد تؤثر في تاريخ المباشرة.
 - تحديد المسؤول عن العقد والراتب وتجهيز مكان العمل.
 - حصر القرارات التي تتطلب موافقة الإدارة الرئيسية.
+[اطّلعوا على نموذج لخطة بدء مشروع هندسي](https://vestedksa.com/ar/saudi-market-entry)
 التوريد للعملاء
 ### ما الذي يطلبه العميل منكم؟
 نراجع ملفكم وفق متطلبات العميل، وننسّق التسجيل ونتابع الاستفسارات. ويبقى قرار التأهيل والترسية بيد الجهة المشترية.
@@ -44,15 +45,17 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/"},{"hrefla
 - تأكيد فئة المنتج والموعد النهائي لتقديم المستندات.
 - مطابقة اسم الشركة في الخطاب البنكي والفاتورة.
 - متابعة النواقص مع العميل وفريقكم حتى استكمالها.
+[اطّلعوا على مثال لمراجعة عرض سعر معدات](https://vestedksa.com/ar/saudi-supplier-qualification)
 إدارة العمليات
 ### ما المهام التي تشغل فريقكم عن نشاطه الأساسي؟
 يمكنكم إسناد مهمة متكررة أو إدارة أعمال مكتبكم اليومية إلينا. نتولى التنفيذ ونرفع لكم تقريرًا بالقرارات المعلّقة، وتحددون ما يتطلب موافقة الإدارة الرئيسية.
 [ناقشوا احتياجات التشغيل معنا](https://vestedksa.com/ar/contact?service=operations)
-[اطّلعوا على جميع الخدمات](#services)
+[اطّلعوا على جميع الخدمات](https://vestedksa.com/ar#services)
 #### مثال على تقرير أسبوعي
 - تعديلات الرواتب التي تنتظر الاعتماد قبل موعد الصرف.
 - فواتير الموردين التي تختلف عن أوامر الشراء.
 - القرارات المعلّقة والمسؤول عن كل قرار والموعد القادم.
+[اطّلعوا على نموذج للتقرير الأسبوعي](https://vestedksa.com/ar/saudi-managed-operations)
 ### دعم محلي لفريقكم وعملائكم
 #### من يرد على عملائكم في المملكة؟
 عندما يطلب العميل تعديل مستند أو تحديثًا عن موعد التسليم، يتابع فريقنا الطلب محليًا وينسّق مع إدارتكم ويؤكد الخطوة التالية. بذلك يعرف العميل من يتواصل معه ومن سيتابع طلبه حتى إتمامه.
@@ -62,27 +65,43 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/"},{"hrefla
 ### تأسيس الشركات
 نرتّب خطوات التأسيس وننسّق الطلبات والترجمات والتوقيعات.
 [استفسروا عن هذه الخدمة](https://vestedksa.com/ar/contact?service=formation)
+·
+[تفاصيل الخدمة](https://vestedksa.com/ar/services#formation)
 ### إدارة العمليات
 نوزّع المهام ونتابع المواعيد ونرفع التقارير للإدارة الرئيسية.
 [استفسروا عن هذه الخدمة](https://vestedksa.com/ar/contact?service=operations)
+·
+[تفاصيل الخدمة](https://vestedksa.com/ar/services#operations)
 ### التوظيف والرواتب
 ننسّق مستندات التوظيف وسجلات الموظفين وبيانات الرواتب.
 [استفسروا عن هذه الخدمة](https://vestedksa.com/ar/contact?service=hr)
+·
+[تفاصيل الخدمة](https://vestedksa.com/ar/services#hr)
 ### المحاسبة والشؤون المالية
 نتابع الفواتير واعتمادات الدفع ومواعيد التقارير مع فريقكم المالي.
 [استفسروا عن هذه الخدمة](https://vestedksa.com/ar/contact?service=finance)
+·
+[تفاصيل الخدمة](https://vestedksa.com/ar/services#finance)
 ### تنسيق الشؤون القانونية والامتثال
 نجمع المستندات ونتابع التجديدات وننسّق مع المختصين عند الحاجة.
 [استفسروا عن هذه الخدمة](https://vestedksa.com/ar/contact?service=legal)
+·
+[تفاصيل الخدمة](https://vestedksa.com/ar/services#legal)
 ### المكاتب والمرافق
 نقارن خيارات المكاتب وننسّق التجهيز والصيانة.
 [استفسروا عن هذه الخدمة](https://vestedksa.com/ar/contact?service=workspace)
+·
+[تفاصيل الخدمة](https://vestedksa.com/ar/services#workspace)
 ### الدعم والخدمات اللوجستية
 ننظّم التنقلات والزيارات ونتابع الإجراءات الإدارية.
 [استفسروا عن هذه الخدمة](https://vestedksa.com/ar/contact?service=logistics)
+·
+[تفاصيل الخدمة](https://vestedksa.com/ar/services#logistics)
 ### تسجيل الموردين
 نجهز مستندات التسجيل ونتابع إجراءات التأهيل لدى العملاء.
 [استفسروا عن هذه الخدمة](https://vestedksa.com/ar/contact?service=vendor)
+·
+[تفاصيل الخدمة](https://vestedksa.com/ar/services#vendor)
 ### ما خطوتكم القادمة في المملكة؟
 أخبرونا بما تحتاجونه والموعد المستهدف، لنتفق على نطاق العمل والمسؤول عن كل خطوة.
 [تواصلوا معنا](https://vestedksa.com/ar/contact)
@@ -94,20 +113,35 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/"},{"hrefla
 
 ### Links
 
+- [دخول السوق خططوا للتأسيس والتراخيص وتعيين أول موظف.](https://vestedksa.com/ar#market-entry)
+- [التوريد للعملاء استعدوا للمنافسات والتسجيل كمورّد وتنفيذ أول طلب شراء.](https://vestedksa.com/ar#suppliers)
+- [إدارة العمليات فوّضوا إلينا متابعة الرواتب والحسابات والموردين والشؤون الإدارية.](https://vestedksa.com/ar#operations)
 - [ناقشوها معنا في طلب واحد](https://vestedksa.com/ar/contact?service=combined)
 - [ناقشوا خطة التأسيس معنا](https://vestedksa.com/ar/contact?service=launch)
-- [تحميل قائمة متطلبات دخول السوق](https://vestedksa.com/ksa-entry-checklist-ar.txt)
+- [تحميل خطة أول 90 يومًا](https://vestedksa.com/ksa-90-day-launch-plan-ar.txt)
+- [اطّلعوا على نموذج لخطة بدء مشروع هندسي](https://vestedksa.com/ar/saudi-market-entry)
 - [اطلبوا مراجعة متطلبات العميل](https://vestedksa.com/ar/contact?service=vendor)
 - [تحميل قائمة مستندات المورد](https://vestedksa.com/ksa-vendor-registration-pack-ar.txt)
+- [اطّلعوا على مثال لمراجعة عرض سعر معدات](https://vestedksa.com/ar/saudi-supplier-qualification)
 - [ناقشوا احتياجات التشغيل معنا](https://vestedksa.com/ar/contact?service=operations)
+- [اطّلعوا على جميع الخدمات](https://vestedksa.com/ar#services)
+- [اطّلعوا على نموذج للتقرير الأسبوعي](https://vestedksa.com/ar/saudi-managed-operations)
 - [استفسروا عن هذه الخدمة](https://vestedksa.com/ar/contact?service=formation)
+- [تفاصيل الخدمة](https://vestedksa.com/ar/services#formation)
 - [استفسروا عن هذه الخدمة](https://vestedksa.com/ar/contact?service=operations)
+- [تفاصيل الخدمة](https://vestedksa.com/ar/services#operations)
 - [استفسروا عن هذه الخدمة](https://vestedksa.com/ar/contact?service=hr)
+- [تفاصيل الخدمة](https://vestedksa.com/ar/services#hr)
 - [استفسروا عن هذه الخدمة](https://vestedksa.com/ar/contact?service=finance)
+- [تفاصيل الخدمة](https://vestedksa.com/ar/services#finance)
 - [استفسروا عن هذه الخدمة](https://vestedksa.com/ar/contact?service=legal)
+- [تفاصيل الخدمة](https://vestedksa.com/ar/services#legal)
 - [استفسروا عن هذه الخدمة](https://vestedksa.com/ar/contact?service=workspace)
+- [تفاصيل الخدمة](https://vestedksa.com/ar/services#workspace)
 - [استفسروا عن هذه الخدمة](https://vestedksa.com/ar/contact?service=logistics)
+- [تفاصيل الخدمة](https://vestedksa.com/ar/services#logistics)
 - [استفسروا عن هذه الخدمة](https://vestedksa.com/ar/contact?service=vendor)
+- [تفاصيل الخدمة](https://vestedksa.com/ar/services#vendor)
 - [تواصلوا معنا](https://vestedksa.com/ar/contact)
 - [hello@vestedksa.com](mailto:hello@vestedksa.com)
 - [+966 50 006 7865](tel:+966500067865)
@@ -145,7 +179,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/"},{"hrefla
     "ar",
     "zh-Hans"
   ],
-  "description": "Vested KSA is a Saudi market-entry and operations partner for international companies entering, establishing, hiring, registering vendors, and operating locally in Saudi Arabia.",
+  "description": "Vested KSA is a Saudi market-entry and operations partner for international companies entering, establishing, hiring, qualifying as suppliers to Saudi buyers, and operating locally in Saudi Arabia.",
   "email": "hello@vestedksa.com",
   "telephone": "+966500067865",
   "address": {

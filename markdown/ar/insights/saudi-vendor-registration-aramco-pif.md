@@ -22,7 +22,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/sa
 ## Main Content
 ## التسجيل كمورّد في السعودية لدى أرامكو وسابك ونيوم وشركات صندوق الاستثمارات العامة
 بعد التأسيس، تواجه شركات أجنبية كثيرة عقبة في طريق المبيعات، وهي إثبات جدارتها واستكمال ما تطلبه الجهات المشترية الكبرى في السعودية للتسجيل لديها وفي أنظمة المورّدين والمشتريات.
-نشرته Vested KSA في 6 يونيو 2026
+نشرته Vested KSA في 6 يونيو 2026 وحدّثته في 23 ديسمبر 2026
 ### ماذا تتوقع الجهات المشترية الكبرى؟
 تجمع أرامكو في مركز المورّدين الموارد وإجراءات التسجيل والتأهيل وبيانات التواصل ومدخل بوابة المورّدين. وتشمل إجراءات سابك إنشاء الملف التعريفي والعناية الواجبة والتأهيل الفني واستكمال إجراءات اعتماد المورّد. وتطلب نيوم التسجيل عبر بوابتها للمورّدين واستكمال بيانات الشركة وإرفاق المستندات المؤيدة. وتوضح شركة البحر الأحمر الدولية أن توافر فرص مناسبة قد يقود إلى بدء إجراءات التسجيل الرسمي للمورّد، وتؤكد أهمية الالتزام بمدونة قواعد سلوك المورّدين.
 ### المستندات الأساسية للتسجيل
@@ -39,8 +39,11 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/sa
 تختلف بوابات التوريد وإجراءات التسجيل بين شركات محفظة صندوق الاستثمارات العامة والمشروعات الكبرى. وتدير شركات كثيرة مشترياتها عبر بوابات المورّدين الخاصة بها أو الاستبيانات أو إجراءات منصة SAP Ariba أو من خلال الدعوات. ومن العملي إعداد ملف موحّد للمستندات الثبوتية للمورّد في السعودية، ثم تكييفه مع متطلبات كل جهة مشترية.
 ### رأي Vested KSA
 ابدأ إجراءات التسجيل قبل أن يحتاج إليها فريق المبيعات. فتجهيز ملف المورّد مبكرًا، وتحديد المسؤول عن إدارة البوابات، وتنظيم سجلات العمل في السعودية، يتيح للشركة الاستجابة بسرعة أكبر عند ورود طلب معلومات (RFI) أو طلب عرض سعر (RFQ) أو ظهور فرصة للمشاركة في منافسة.
+### الخطوة التالية
+إذا أعاد العميل الملف، اجمعوا نص ملاحظته واسم الجهة المتقدمة وفئة المنتج والموعد النهائي. قد يتطلب اختلاف اسم المصنع عن اسم البائع تأكيداً من العميل.
+[تعرّفوا على خطوات مراجعة ملف المورد](https://vestedksa.com/ar/saudi-supplier-qualification)
 ### مصادر رسمية ومراجع الجهات المشترية
-- [أرامكو | بوابة الموردين](https://www.aramco.com/en/what-we-do/suppliers)
+- [أرامكو | التسجيل كمورّد](https://www.aramco.com/ar/what-we-do/suppliers/become-a-supplier)
 - [سابك (SABIC) | التسجيل كمورّد](https://supplier.sabic.com/RegisterSABICSupplier.aspx)
 - [نيوم (NEOM) | بوابة المورّدين](https://www.neom.com/en-us/our-business/suppliers)
 - [البحر الأحمر الدولية (Red Sea Global) | تسجيل المورّدين](https://www.redseaglobal.com/en/vendor-registration/)
@@ -54,7 +57,8 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/sa
 
 ### Links
 
-- [أرامكو | بوابة الموردين](https://www.aramco.com/en/what-we-do/suppliers)
+- [تعرّفوا على خطوات مراجعة ملف المورد](https://vestedksa.com/ar/saudi-supplier-qualification)
+- [أرامكو | التسجيل كمورّد](https://www.aramco.com/ar/what-we-do/suppliers/become-a-supplier)
 - [سابك (SABIC) | التسجيل كمورّد](https://supplier.sabic.com/RegisterSABICSupplier.aspx)
 - [نيوم (NEOM) | بوابة المورّدين](https://www.neom.com/en-us/our-business/suppliers)
 - [البحر الأحمر الدولية (Red Sea Global) | تسجيل المورّدين](https://www.redseaglobal.com/en/vendor-registration/)
@@ -83,7 +87,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/sa
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "dateModified": "2026-06-06",
+  "dateModified": "2026-12-23",
   "headline": "التسجيل كمورّد في السعودية لدى أرامكو وسابك ونيوم وشركات صندوق الاستثمارات العامة",
   "mainEntityOfPage": "https://vestedksa.com/ar/insights/saudi-vendor-registration-aramco-pif"
 }

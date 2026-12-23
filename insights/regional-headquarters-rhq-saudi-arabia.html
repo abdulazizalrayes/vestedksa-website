@@ -30,14 +30,12 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link href="/assets/business.css" rel="stylesheet">
-  <script src="/analytics-loader.js?v=20260822-3"></script>
-  <script src="/language-switcher.js?v=20261221-2" defer></script>
-  <script src="/assets/business.js?v=20261221-2" defer></script>
-  <link href="/assets/reading.css" rel="stylesheet">
+  <link rel="preload" as="font" href="/assets/fonts/inter-latin.woff2" type="font/woff2" crossorigin>
+  <link href="/assets/business.css?v=20261223-1" rel="stylesheet">
+  <script src="/analytics-loader.js?v=20261223-1"></script>
+  <script src="/language-switcher.js?v=20261223-1" defer></script>
+  <script src="/assets/business.js?v=20261223-1" defer></script>
+  <link href="/assets/reading.css?v=20261223-1" rel="stylesheet">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -55,7 +53,7 @@
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "dateModified": "2026-06-06",
+  "dateModified": "2026-12-23",
   "headline": "Regional Headquarters (RHQ) Program in Saudi Arabia",
   "mainEntityOfPage": "https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia"
 }
@@ -97,12 +95,17 @@
       <a href="/#faq">FAQ</a>
     </div>
     <a class="contact-link" href="/contact">Contact us</a>
+    <div class="vested-language-switcher vested-language-switcher--desktop" role="group" aria-label="Language" dir="ltr">
+      <a class="vested-language-link is-active" href="/insights/regional-headquarters-rhq-saudi-arabia" lang="en" hreflang="en" aria-label="EN English" aria-current="page">EN</a>
+      <a class="vested-language-link" href="/ar/insights/regional-headquarters-rhq-saudi-arabia" lang="ar" hreflang="ar" aria-label="العربية">ع</a>
+      <a class="vested-language-link" href="/zh/insights/regional-headquarters-rhq-saudi-arabia" lang="zh-Hans" hreflang="zh-Hans" aria-label="简体中文">中文</a>
+    </div>
   </div></nav>
   <main class="wrap reading" id="main-content">
 <p class="eyebrow">Regional headquarters</p>
 <h1>Regional Headquarters (RHQ) Program in Saudi Arabia</h1>
 <p class="lead">A Saudi regional headquarters (RHQ) manages activities across the region. MISA limits its direct revenue-generating operations to activities covered by the RHQ licence. Decide which management functions, decision rights and resources will actually move to the Kingdom, and assess any separate sales operations on their own terms.</p>
-<p class="meta">Published June 6, 2026 by Vested KSA</p>
+<p class="meta">Published June 6, 2026 by Vested KSA · Updated December 23, 2026</p>
 <h2>What the RHQ program is</h2>
 <p>MISA describes RHQ as a program inviting global companies to relocate regional headquarters to Saudi Arabia, established as a joint initiative between the Ministry of Investment and the Royal Commission for Riyadh City. MISA's FAQ describes the program as a joint initiative to position the Kingdom as a leading regional hub for multinational companies.</p>
 <h2>Who should evaluate RHQ</h2>
@@ -127,12 +130,15 @@
 <p>Common issues include treating RHQ as a branding exercise, underestimating local staffing and payroll setup, failing to define intercompany service flows, not preparing finance controls, or creating an entity that is not ready to support procurement and customer expectations.</p>
 <h2>Vested KSA view</h2>
 <p>RHQ can be powerful when it matches a genuine regional operating mandate. Before applying, leadership should decide which activities will move to Saudi Arabia, who owns decisions locally, what evidence supports the RHQ substance, and how the entity will run day to day.</p>
+<section class="project-step">
+<h2>What to prepare next</h2>
+<p>Separate the regional management functions from the work invoiced to Saudi customers. Show which entity employs each team, signs the contract and issues the invoice.</p>
+<p><a href="/saudi-market-entry">Review the Saudi launch plan</a></p>
+</section>
 <div class="sources">
 <h2>Official sources</h2>
 <ul>
-<li><a href="https://eservices.misa.gov.sa/en/rhq">Invest Saudi - Regional Headquarters (RHQ)</a></li>
-<li><a href="https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf">MISA Investor Guide 2026 - RHQ registration requirements</a></li>
-<li><a href="https://eservices.misa.gov.sa/en/investorServicesOverview">Invest Saudi - Investor Services Overview</a></li>
+<li><a href="https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf#page=58">MISA regional headquarters requirements, page 58</a></li>
 </ul>
 </div>
 <p class="note">This guide is general information, not legal or tax advice. Confirm RHQ eligibility and obligations with MISA, ZATCA, and qualified advisers before filing.</p>
@@ -142,7 +148,7 @@
 <a class="action" href="/contact?service=launch">Discuss these requirements</a>
 </div>
   </main>
-  <div class="wrap reading-contacts"><div class="contact-links">
+  <div class="wrap reading-contacts" role="region" aria-label="Contact details"><div class="contact-links">
       <a dir="ltr" href="mailto:hello@vestedksa.com">hello@vestedksa.com</a>
       <a dir="ltr" href="tel:+966500067865">+966 50 006 7865</a>
       <a dir="ltr" href="https://wa.me/966500067865?text=Hello%20Vested%20KSA%2C%20I%20would%20like%20to%20discuss%20business%20support%20in%20Saudi%20Arabia." target="_blank" rel="noopener noreferrer">WhatsApp</a>
@@ -159,7 +165,7 @@
     <a href="/terms">Terms</a>
     <a href="https://www.linkedin.com/company/vested-ksa/" dir="ltr">LinkedIn</a>
   </div></footer>
-  <div class="cookie-banner" id="cookieBanner">
+  <div class="cookie-banner" id="cookieBanner" role="region" aria-label="Cookie preferences">
     <p>May we use analytics cookies to understand site usage?</p>
     <div class="cookie-banner-buttons">
       <button type="button" id="cookieAccept">Accept</button>

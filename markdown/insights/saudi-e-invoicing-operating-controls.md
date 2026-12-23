@@ -22,7 +22,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/sa
 ## Main Content
 ## Saudi E-Invoicing and Finance Controls
 Finance readiness is not only about tax registration. International companies need invoice workflows, approval records, document ownership, and system decisions before the first Saudi transaction.
-Published June 18, 2026 by Vested KSA
+Published June 18, 2026 by Vested KSA · Updated December 23, 2026
 ### Why e-invoicing belongs in the launch plan
 ZATCA's Fatoorah program introduced e-invoicing requirements in two phases. Phase 1 covered e-invoice generation and record keeping, while Phase 2, rolled out in waves, adds integration with ZATCA systems and technical/business requirements for targeted taxpayer groups.
 For a new Saudi operation, the practical question is not only whether the company is in a current wave. The question is whether the finance setup can support compliant invoices, clean records, tax review, customer onboarding, and audit requests as the business scales.
@@ -43,6 +43,9 @@ For a new Saudi operation, the practical question is not only whether the compan
 5. Letting headquarters and the Saudi operation use different versions of financial truth.
 ### Vested KSA view
 The best finance setup is designed before revenue. Keep the system simple, assign one accountable owner, store evidence as work happens, and make every invoice, vendor, payment, and tax workflow explainable to both local stakeholders and headquarters.
+### What to prepare next
+For a rejected invoice, record the reference, the exception and who can approve a correction. Agree who will check the result before the next billing run.
+[See how local operations are managed](https://vestedksa.com/saudi-managed-operations)
 ### Official sources
 - [ZATCA - E-Invoicing](https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx)
 - [ZATCA - What is e-invoicing?](https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/What-is-e-invoicing.aspx)
@@ -56,6 +59,7 @@ Need a Saudi finance-control plan?
 
 ### Links
 
+- [See how local operations are managed](https://vestedksa.com/saudi-managed-operations)
 - [ZATCA - E-Invoicing](https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx)
 - [ZATCA - What is e-invoicing?](https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/What-is-e-invoicing.aspx)
 - [ZATCA - Roll-out phases](https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/Roll-out-phases.aspx)
@@ -83,7 +87,7 @@ Need a Saudi finance-control plan?
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "dateModified": "2026-06-18",
+  "dateModified": "2026-12-23",
   "headline": "Saudi E-Invoicing and Finance Controls",
   "mainEntityOfPage": "https://vestedksa.com/insights/saudi-e-invoicing-operating-controls"
 }

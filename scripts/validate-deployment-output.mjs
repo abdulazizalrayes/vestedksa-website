@@ -30,6 +30,9 @@ const handler = path.join(OUTPUT_ROOT, "functions/middleware.func", middleware.h
 execFileSync(process.execPath, ["--no-experimental-require-module", "-e", "require(process.argv[1])", handler]);
 
 const outputFiles = walk(OUTPUT_ROOT).map(relativeToOutput);
+for (const file of ["404.html", "favicon.ico", "assets/fonts/noto-sans-arabic.woff2", "assets/hero-800.webp", "assets/hero-1440.webp"]) {
+  assert.ok(outputFiles.includes("static/" + file), file);
+}
 const duplicateFiles = outputFiles.filter((file) => DUPLICATE_SUFFIX.test(file));
 assert.deepEqual(duplicateFiles, [], `deployment contains suffixed duplicate files:\n${duplicateFiles.join("\n")}`);
 
@@ -54,6 +57,7 @@ for (const file of canonicalDataFiles) {
 
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "markdown", "manifest.json"), "utf8"));
 for (const entry of manifest.entries) {
+  assert.ok(outputFiles.includes("static/" + entry.source.replace(/^\/+/, "")), entry.source);
   const sidecar = `static/${entry.sidecar.replace(/^\/+/, "")}`;
   assert.ok(outputFiles.includes(sidecar), `deployment is missing ${sidecar}`);
 }

@@ -1,5 +1,5 @@
 ---
-title: "常见问题 | Vested KSA"
+title: "沙特公司设立及运营沙特公司设立及运营常见问题 | Vested KSA"
 description: "Vested KSA 解答有关在沙特阿拉伯设立企业和开展业务的常见问题。"
 canonical: "https://vestedksa.com/zh/faq"
 language: "zh-Hans"
@@ -10,7 +10,7 @@ direct_markdown: "/zh/faq.md"
 alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/faq"},{"hreflang":"ar","href":"https://vestedksa.com/ar/faq"},{"hreflang":"zh-Hans","href":"https://vestedksa.com/zh/faq"},{"hreflang":"x-default","href":"https://vestedksa.com/faq"}]
 ---
 
-# 常见问题 | Vested KSA
+# 沙特公司设立及运营沙特公司设立及运营常见问题 | Vested KSA
 > Vested KSA 解答有关在沙特阿拉伯设立企业和开展业务的常见问题。
 ## Page Metadata
 - Canonical: https://vestedksa.com/zh/faq
@@ -21,7 +21,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/faq"},{"hre
 - Alternate languages: en (https://vestedksa.com/faq), ar (https://vestedksa.com/ar/faq), zh-Hans (https://vestedksa.com/zh/faq), x-default (https://vestedksa.com/faq)
 ## Main Content
 ## 常见问题
-了解在沙特设立企业时最常遇到的问题。
+以下答复供项目规划参考。作出承诺前，请向主管机关核实业务要求，并就法律或税务问题咨询具备资质的顾问。
 ### 筹备阶段
 ### 外国投资者可以在沙特持有公司100%的股权吗？
 **许多情况下可以，具体取决于经营活动。** 提交申请前，请核实拟开展的业务、沙特投资部（MISA）的投资登记要求、商业登记要求，以及相关行业审批和股权限制。
@@ -39,7 +39,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/faq"},{"hre
 ### 我们需要自行招聘员工吗？
 **不一定。** 您可以在我们的协助下自行招聘，也可以将部分支持工作交给我们。例如，您负责招聘技术人员，我们负责薪资协调和办公室行政事务。开始前，双方会明确每位员工的雇主以及变更事项的审批人。
 ### 可以先选一项服务，以后再增加其他服务吗？
-**当然可以。** 您可以先选择企业设立与合规支持，随后根据业务发展增加会计或人力资源服务。每项服务的范围、费用和期限均由双方商定。
+可以。您可以先委托一个明确的项目，例如为指定采购方准备供应商资质文件。收到订单后，双方可另行约定持续本地支持的范围、费用及复核周期。
 ### 财务与合规
 ### 沙特如何征收增值税？
 **增值税标准税率为15%。** 部分交易适用零税率或免税。居民企业过去12个月的应税供应额超过375,000沙特里亚尔，或预计未来12个月将超过该金额时，通常必须登记增值税。非居民适用不同的规则。我们可与您的税务顾问协调登记和申报工作。请根据企业情况另行核实进项税抵扣、天课和所得税的适用规则。
@@ -49,14 +49,22 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/faq"},{"hre
 ### 如何核实 Vested 的资质？
 请将尽职调查清单发送至 hello@vestedksa.com。我们会在分享资料前确认可提供的文件及相关保密条件。
 ### 谁负责对接我们的业务？
-**由一位创始人负责。** Vested 的每位客户都由一位创始合伙人负责。该合伙人始终是您的主要联系人，并由专门的运营团队提供支持。
+项目启动前，双方确定日常联系人、变更审批人及问题上报流程。如需创始人参加某次评审，请在商定服务范围时提出。
+[外资持股规定](https://vestedksa.com/zh/insights/foreign-ownership-saudi-arabia) · [增值税与天课](https://vestedksa.com/zh/insights/vat-zakat-saudi-arabia) · [沙特化与 Nitaqat](https://vestedksa.com/zh/insights/saudization-nitaqat-hr-saudi-arabia)
 ### 还有其他问题？
+[沙特市场进入](https://vestedksa.com/zh/saudi-market-entry) · [供应商资质预审](https://vestedksa.com/zh/saudi-supplier-qualification) · [本地运营托管](https://vestedksa.com/zh/saudi-managed-operations)
 [联系我们 →](https://vestedksa.com/zh/contact)
 
 ## Public Page Resources
 
 ### Links
 
+- [外资持股规定](https://vestedksa.com/zh/insights/foreign-ownership-saudi-arabia)
+- [增值税与天课](https://vestedksa.com/zh/insights/vat-zakat-saudi-arabia)
+- [沙特化与 Nitaqat](https://vestedksa.com/zh/insights/saudization-nitaqat-hr-saudi-arabia)
+- [沙特市场进入](https://vestedksa.com/zh/saudi-market-entry)
+- [供应商资质预审](https://vestedksa.com/zh/saudi-supplier-qualification)
+- [本地运营托管](https://vestedksa.com/zh/saudi-managed-operations)
 - [联系我们 →](https://vestedksa.com/zh/contact)
 
 ## Public Structured Data
@@ -67,7 +75,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/faq"},{"hre
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "name": "常见问题 | Vested KSA",
+  "name": "沙特公司设立及运营沙特公司设立及运营常见问题 | Vested KSA",
   "url": "https://vestedksa.com/zh/faq",
   "description": "Vested KSA 解答有关在沙特阿拉伯设立企业和开展业务的常见问题。",
   "inLanguage": "zh-Hans",
@@ -120,7 +128,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/faq"},{"hre
       "name": "可以先选一项服务，以后再增加其他服务吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "当然可以。 您可以先选择企业设立与合规支持，随后根据业务发展增加会计或人力资源服务。每项服务的范围、费用和期限均由双方商定。"
+        "text": "可以。您可以先委托一个明确的项目，例如为指定采购方准备供应商资质文件。收到订单后，双方可另行约定持续本地支持的范围、费用及复核周期。"
       }
     },
     {
@@ -152,7 +160,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/faq"},{"hre
       "name": "谁负责对接我们的业务？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "由一位创始人负责。 Vested 的每位客户都由一位创始合伙人负责。该合伙人始终是您的主要联系人，并由专门的运营团队提供支持。"
+        "text": "项目启动前，双方确定日常联系人、变更审批人及问题上报流程。如需创始人参加某次评审，请在商定服务范围时提出。"
       }
     }
   ]

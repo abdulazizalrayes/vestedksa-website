@@ -22,7 +22,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/sa
 ## Main Content
 ## Saudi Vendor Registration: Aramco, SABIC, NEOM and PIF Companies
 For many foreign companies, the sales bottleneck is not incorporation. It is becoming credible and complete enough to pass customer, supplier, and procurement registration requirements with major Saudi buyers.
-Published June 6, 2026 by Vested KSA
+Published June 6, 2026 by Vested KSA · Updated December 23, 2026
 ### What major buyers expect
 Aramco describes its supplier hub as a place for supplier resources, registration, qualification, contact information, and supplier portal access. SABIC's registration process covers profile creation, due diligence, technical qualification, and supplier onboarding. NEOM asks suppliers to register through its supplier portal and complete company details and supporting documents. Red Sea Global notes that suitable opportunities can lead to a formal vendor registration process and emphasizes supplier code-of-conduct requirements.
 ### Core registration pack
@@ -39,8 +39,11 @@ Common issues include incomplete ownership documents, inconsistent legal names, 
 PIF portfolio and giga-project opportunities are not one single portal or one uniform process. Many portfolio companies and project companies manage procurement through their own supplier portals, questionnaires, SAP Ariba workflows, or invitation-based processes. The practical move is to build a reusable Saudi supplier evidence pack, then adapt it to each buyer.
 ### Vested KSA view
 Vendor registration should begin before the sales team needs it. Companies that prepare a clean supplier pack, portal ownership process, and Saudi operating records early move faster when an RFI, RFQ, or tender opportunity appears.
+### What to prepare next
+If the buyer has returned a file, keep the exact request, responding entity, product category and due date together. A difference between the factory name and the seller’s name may need buyer confirmation.
+[See how we review a supplier file](https://vestedksa.com/saudi-supplier-qualification)
 ### Official and buyer sources
-- [Aramco - Supplier hub](https://www.aramco.com/en/what-we-do/suppliers)
+- [Aramco international suppliers](https://www.aramco.com/en/what-we-do/suppliers/become-a-supplier/international-suppliers)
 - [SABIC - Register as a supplier](https://supplier.sabic.com/RegisterSABICSupplier.aspx)
 - [NEOM - Suppliers portal](https://www.neom.com/en-us/our-business/suppliers)
 - [Red Sea Global - Vendor registration](https://www.redseaglobal.com/en/vendor-registration/)
@@ -54,7 +57,8 @@ Need a Saudi vendor-readiness pack?
 
 ### Links
 
-- [Aramco - Supplier hub](https://www.aramco.com/en/what-we-do/suppliers)
+- [See how we review a supplier file](https://vestedksa.com/saudi-supplier-qualification)
+- [Aramco international suppliers](https://www.aramco.com/en/what-we-do/suppliers/become-a-supplier/international-suppliers)
 - [SABIC - Register as a supplier](https://supplier.sabic.com/RegisterSABICSupplier.aspx)
 - [NEOM - Suppliers portal](https://www.neom.com/en-us/our-business/suppliers)
 - [Red Sea Global - Vendor registration](https://www.redseaglobal.com/en/vendor-registration/)
@@ -83,7 +87,7 @@ Need a Saudi vendor-readiness pack?
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "dateModified": "2026-06-06",
+  "dateModified": "2026-12-23",
   "headline": "Saudi Vendor Registration: Aramco, SABIC, NEOM and PIF Companies",
   "mainEntityOfPage": "https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif"
 }

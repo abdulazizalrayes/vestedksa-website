@@ -1,11 +1,15 @@
 {
-  "schemaVersion": "2026-09-08",
+  "schemaVersion": "2026-12-23",
   "resourceType": "analytics-event-taxonomy",
   "company": "Vested KSA",
   "qaExclusion": {
-    "clientEvents": "Labelled QA events use qa_ prefixed diagnostic event names, never the six business key-event names. Do not mark qa_ events as key events.",
-    "labels": ["utm_source=owner_qa", "Vested delivery/attribution or VES-E2E dated campaigns", "explicit VES-QA or synthetic owner-approved test messages"],
-    "genuineConversionReport": "npm run report:genuine-conversions consumes Vested-only aggregate GA4 export rows; excludes QA and separates unattributed legacy records as unverified.",
+    "clientEvents": "Labelled QA events use separate qa_ diagnostic names and are excluded from sales and contact counts.",
+    "labels": [
+      "utm_source=owner_qa",
+      "Vested delivery/attribution or VES-E2E dated campaigns",
+      "explicit VES-QA or synthetic owner-approved test messages"
+    ],
+    "genuineConversionReport": "Aggregate attributable diagnostics and accepted forms separately. Verified commercial outcomes require a separate count from reviewed sales records.",
     "historicalLimit": "Existing GA4 raw totals are not retroactively rewritten. Unlabelled historical tests cannot be reliably identified."
   },
   "privacyRules": [
@@ -13,70 +17,10 @@
     "Use page path, service interest, country, language, source, and coarse route classification only.",
     "Server logs for agent surfaces should record route paths, tool or resource names, and broad user-agent class, not IP addresses, full user agents, query strings, prompts, or private inquiry details.",
     "Use only allowlisted fit outcomes and routing names, and exclude validation-probe traffic from commercial funnel reporting.",
-    "Contact form submission analytics should record success/failure and service interest, not message body."
-    ,"Demand-learning telemetry must contain only coarse capture outcomes; sanitized question and answer records belong only in the private Vested Blob store."
+    "Contact form submission analytics should record success/failure and service interest, not message body.",
+    "Demand-learning telemetry must contain only coarse capture outcomes; sanitized question and answer records belong only in the private Vested Blob store."
   ],
-  "keyEvents": [
-    {
-      "name": "lead_form_submit",
-      "status": "mark_as_key_event_in_ga4",
-      "purpose": "Qualified inquiry conversion",
-      "recommendedParameters": [
-        "service_interest",
-        "country",
-        "page_path",
-        "language",
-        "lead_route"
-      ]
-    },
-    {
-      "name": "email_click",
-      "status": "mark_as_key_event_in_ga4",
-      "purpose": "Direct contact intent",
-      "recommendedParameters": [
-        "page_path",
-        "language"
-      ]
-    },
-    {
-      "name": "phone_click",
-      "status": "mark_as_key_event_in_ga4",
-      "purpose": "Tap-to-call contact intent",
-      "recommendedParameters": [
-        "page_path",
-        "language"
-      ]
-    },
-    {
-      "name": "whatsapp_click",
-      "status": "mark_as_key_event_in_ga4",
-      "purpose": "WhatsApp contact intent",
-      "recommendedParameters": [
-        "page_path",
-        "language"
-      ]
-    },
-    {
-      "name": "checklist_download_click",
-      "status": "mark_as_key_event_in_ga4",
-      "purpose": "Research-to-intent asset engagement",
-      "recommendedParameters": [
-        "asset_id",
-        "page_path",
-        "language"
-      ]
-    },
-    {
-      "name": "language_switch_click",
-      "status": "mark_as_key_event_in_ga4",
-      "purpose": "Language demand signal",
-      "recommendedParameters": [
-        "from_locale",
-        "to_locale",
-        "page_path"
-      ]
-    }
-  ],
+  "keyEvents": [],
   "supportingEvents": [
     "lead_form_start",
     "lead_cta_click",
@@ -97,12 +41,27 @@
     "a2a_error",
     "demand_learning_recorded",
     "demand_learning_duplicate",
-    "demand_learning_excluded"
+    "demand_learning_excluded",
+    "lead_form_error",
+    "service_path_select"
   ],
   "privateDemandLearning": {
     "analyticsPurpose": "Measure sanitized demand-capture operation without sending question or answer text to GA4.",
-    "allowedDimensions": ["fit_outcome", "route_name", "tool_name", "agent_class"],
-    "forbiddenDimensions": ["question", "agent_reply", "owner_reply", "record_id", "IP address", "email", "phone"],
+    "allowedDimensions": [
+      "fit_outcome",
+      "route_name",
+      "tool_name",
+      "agent_class"
+    ],
+    "forbiddenDimensions": [
+      "question",
+      "agent_reply",
+      "owner_reply",
+      "record_id",
+      "IP address",
+      "email",
+      "phone"
+    ],
     "recordStore": "Private Vested-only Vercel Blob; never a public analytics event."
   },
   "agentFunnelReport": {
@@ -167,7 +126,7 @@
       ]
     },
     {
-      "stage": "convert",
+      "stage": "contact_intent_or_mail_acceptance",
       "signals": [
         "lead_form_submit",
         "email_click",
@@ -179,7 +138,7 @@
   "monthlyQueries": [
     {
       "id": "countries-to-leads",
-      "question": "Which countries generate qualified Saudi market-entry leads?",
+      "question": "Which markets show contact intent and how many inquiries did sales independently verify?",
       "dimensions": [
         "country",
         "source",
@@ -213,13 +172,76 @@
     },
     {
       "id": "conversion-friction",
-      "question": "Where do qualified users start but not complete contact?",
+      "question": "Where do form starters encounter errors or abandon the form?",
       "dimensions": [
         "landing_page",
         "page_path",
         "service_interest",
         "country",
-        "language"
+        "page_locale"
+      ]
+    }
+  ],
+  "contactAndEngagementEvents": [
+    {
+      "name": "lead_form_submit",
+      "status": "diagnostic",
+      "purpose": "SMTP accepted a form. Inbox delivery and qualification require independent evidence.",
+      "recommendedParameters": [
+        "service_interest",
+        "page_path",
+        "page_locale",
+        "campaign_source",
+        "campaign_medium",
+        "campaign_name",
+        "first_landing_path"
+      ]
+    },
+    {
+      "name": "email_click",
+      "status": "diagnostic",
+      "purpose": "Direct contact intent",
+      "recommendedParameters": [
+        "page_path",
+        "page_locale"
+      ]
+    },
+    {
+      "name": "phone_click",
+      "status": "diagnostic",
+      "purpose": "Tap-to-call contact intent",
+      "recommendedParameters": [
+        "page_path",
+        "page_locale"
+      ]
+    },
+    {
+      "name": "whatsapp_click",
+      "status": "diagnostic",
+      "purpose": "WhatsApp contact intent",
+      "recommendedParameters": [
+        "page_path",
+        "page_locale"
+      ]
+    },
+    {
+      "name": "checklist_download_click",
+      "status": "diagnostic",
+      "purpose": "Research-to-intent asset engagement",
+      "recommendedParameters": [
+        "asset_id",
+        "page_path",
+        "page_locale"
+      ]
+    },
+    {
+      "name": "language_switch_click",
+      "status": "diagnostic",
+      "purpose": "Language demand signal",
+      "recommendedParameters": [
+        "from_locale",
+        "to_locale",
+        "page_path"
       ]
     }
   ]

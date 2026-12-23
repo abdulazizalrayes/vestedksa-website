@@ -134,3 +134,16 @@ test("Markdown handler rejects unsupported methods", async () => {
   assert.equal(response.status, 405);
   assert.equal(response.headers.get("allow"), "GET, HEAD");
 });
+
+test("only served GETs count, and validation reads are isolated", async t => {
+  const log = t.mock.method(console, "log", () => {});
+  const reads = () => log.mock.calls.map(c => JSON.parse(c.arguments[0])).filter(r => r.event?.action === "markdown_representation_read");
+  await invokeHandler({ method: "HEAD" });
+  assert.equal((await invokeHandler({ path: "/unavailable" })).status, 404);
+  assert.equal(reads().length, 0);
+  await invokeHandler();
+  assert.equal(reads().length, 1);
+  const headers = { "user-agent": "Vested-Validation/1.0" };
+  markdownHandler({ headers, query: { path: "/" }, method: "GET" }, { setHeader() {}, end() {} });
+  assert.equal(reads()[1].event.trafficType, "synthetic");
+});

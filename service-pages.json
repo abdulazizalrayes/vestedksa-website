@@ -1,7 +1,11 @@
 {
   "name": "Vested KSA",
   "legalName": "Vest KSA Co.",
-  "alternateNames": ["Vested", "Vested Saudi Arabia", "Vest KSA Co."],
+  "alternateNames": [
+    "Vested",
+    "Vested Saudi Arabia",
+    "Vest KSA Co."
+  ],
   "url": "https://vestedksa.com",
   "sameAs": [
     "https://www.linkedin.com/company/vested-ksa/"
@@ -27,38 +31,38 @@
   ],
   "audience": [
     "International companies entering Saudi Arabia",
-    "Foreign founders and regional leaders evaluating Saudi market entry",
-    "Companies needing managed local operations before building a full in-house team"
+    "Established suppliers qualifying with Saudi buyers or correcting procurement records",
+    "Companies delegating Saudi operations while retaining head office approvals"
   ],
   "services": [
     {
       "name": "Saudi market entry planning",
-      "url": "https://vestedksa.com/",
+      "url": "https://vestedksa.com/saudi-market-entry",
       "description": "Entry structure, launch model, first-90-day operating plan, and readiness checklist."
     },
     {
       "name": "Company formation and setup",
-      "url": "https://vestedksa.com/services",
-      "description": "MISA licensing, Commercial Registration, Chamber of Commerce, entity setup, and post-formation compliance readiness."
+      "url": "https://vestedksa.com/saudi-market-entry",
+      "description": "MISA investment registration, Commercial Registration, Chamber of Commerce, entity setup, and post-formation compliance readiness."
     },
     {
       "name": "Operational outsourcing",
-      "url": "https://vestedksa.com/services",
+      "url": "https://vestedksa.com/saudi-managed-operations",
       "description": "Administrative operations, procurement, vendor coordination, facilities, registrations, logistics, and local execution management."
     },
     {
       "name": "People and HR",
-      "url": "https://vestedksa.com/services",
+      "url": "https://vestedksa.com/saudi-managed-operations",
       "description": "Recruitment coordination, payroll, employment contracts, Saudization readiness, visas, GOSI, and employee onboarding support."
     },
     {
       "name": "Finance and compliance",
-      "url": "https://vestedksa.com/services",
+      "url": "https://vestedksa.com/saudi-managed-operations",
       "description": "VAT, Zakat, bookkeeping, financial reporting, audit preparation, payment controls, and SOCPA-aligned workflows."
     },
     {
       "name": "Workspace and supplier readiness",
-      "url": "https://vestedksa.com/services",
+      "url": "https://vestedksa.com/saudi-supplier-qualification",
       "description": "Office search, fit-out coordination, IT setup, transportation, accommodation, vendor onboarding, and procurement controls."
     }
   ],
@@ -108,7 +112,7 @@
       "description": "Ownership, activity restrictions, MISA registration, and practical operating readiness for foreign companies."
     },
     {
-      "name": "MISA Licensing and Commercial Registration in Saudi Arabia",
+      "name": "MISA Investment Registration and Commercial Registration in Saudi Arabia",
       "language": "en",
       "url": "https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia",
       "description": "Setup sequence, Commercial Registration, Chamber, tax, HR, and post-formation operating readiness."
@@ -150,5 +154,43 @@
     "whatsApp": "https://wa.me/966500067865",
     "url": "https://vestedksa.com/contact",
     "location": "Riyadh, Saudi Arabia"
-  }
+  },
+  "buyerGuides": [
+    {
+      "language": "en",
+      "url": "https://vestedksa.com/saudi-market-entry"
+    },
+    {
+      "language": "en",
+      "url": "https://vestedksa.com/saudi-supplier-qualification"
+    },
+    {
+      "language": "en",
+      "url": "https://vestedksa.com/saudi-managed-operations"
+    },
+    {
+      "language": "ar",
+      "url": "https://vestedksa.com/ar/saudi-market-entry"
+    },
+    {
+      "language": "ar",
+      "url": "https://vestedksa.com/ar/saudi-supplier-qualification"
+    },
+    {
+      "language": "ar",
+      "url": "https://vestedksa.com/ar/saudi-managed-operations"
+    },
+    {
+      "language": "zh-Hans",
+      "url": "https://vestedksa.com/zh/saudi-market-entry"
+    },
+    {
+      "language": "zh-Hans",
+      "url": "https://vestedksa.com/zh/saudi-supplier-qualification"
+    },
+    {
+      "language": "zh-Hans",
+      "url": "https://vestedksa.com/zh/saudi-managed-operations"
+    }
+  ]
 }

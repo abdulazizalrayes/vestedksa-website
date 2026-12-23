@@ -3,11 +3,11 @@
 Scope: Vested KSA only, GA4 property 529693438, measurement ID G-7STG2HDV42.
 
 Contact `lead_form_start` and `lead_form_submit` now carry explicit event-level
-`campaign_source`, `campaign_medium` and `campaign_name` from the current page's
+`campaign_source`, `campaign_medium` and `campaign_name` from consented first-touch
 UTM labels, and an explicit Vested `send_to`. Labels must be unique per key,
 1-100 ASCII letters/digits/underscore/hyphen, start with a letter, and contain
 no run of nine digits. Invalid or missing labels are omitted, not invented.
-Do not put personal information in campaign labels. No arbitrary query string,
+Do not put personal information in campaign labels. Consented first-touch labels and a restricted landing path can persist across local navigation and language changes in session storage for 30 minutes. Withdrawal clears them. No arbitrary query string,
 form text or new cookies are added by the attribution change. The subsequent
 QA isolation layer adds a consented tab-local expiry timestamp, described in
 `docs/qa-exclusion.md`, and routes QA events to separate diagnostic names.

@@ -22,7 +22,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/va
 ## Main Content
 ## 沙特增值税与天课（Zakat）
 企业应在开出第一张发票、雇用第一名员工或首次向供应商付款前做好税务准备。沙特增值税、天课及所得税的处理流程从一开始就会影响定价、合同、会计系统及管理层报告。
-Vested KSA 发布于 2026 年 6 月 6 日
+Vested KSA 发布于 2026 年 6 月 6 日，更新于 2026 年 12 月 23 日
 ### 增值税登记
 沙特居民企业过去 12 个月的应税供应额超过 375,000 沙特里亚尔，或预计未来 12 个月将超过该金额时，通常必须办理增值税登记。居民企业在 12 个月内的应税供应额或应税支出超过 187,500 沙特里亚尔时，可能符合自愿登记条件。非居民企业如须就其在沙特提供或接受的供应缴纳沙特增值税，则无论金额多少都必须登记。登记完成后，沙特天课、税务和海关总局（ZATCA）会签发增值税账号。
 ### 天课登记
@@ -43,6 +43,9 @@ Vested KSA 发布于 2026 年 6 月 6 日
 5. 如何保存审批及付款记录，以备审计？
 ### Vested KSA 观点
 可靠的财务管理依靠简单、稳定的日常流程。指定一名税务负责人，制定清晰的申报日程，集中存放发票及证明材料，并设置便于总部直接复核的付款控制措施，减少反复向当地团队询问背景情况的需要。
+### 下一步准备什么
+按申报期明确补齐发票、核对账目和复核资料的负责人。申报决定由公司与受委托的顾问作出。
+[查看本地运营分工示例](https://vestedksa.com/zh/saudi-managed-operations)
 ### 官方资料
 - [沙特天课、税务和海关总局（ZATCA）常见问题｜增值税登记门槛](https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?page=FAQ_024)
 - [沙特天课、税务和海关总局（ZATCA）｜增值税办理流程](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/tax-journey.aspx)
@@ -57,6 +60,7 @@ Vested KSA 发布于 2026 年 6 月 6 日
 
 ### Links
 
+- [查看本地运营分工示例](https://vestedksa.com/zh/saudi-managed-operations)
 - [沙特天课、税务和海关总局（ZATCA）常见问题｜增值税登记门槛](https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?page=FAQ_024)
 - [沙特天课、税务和海关总局（ZATCA）｜增值税办理流程](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/tax-journey.aspx)
 - [沙特天课、税务和海关总局（ZATCA）｜天课办理流程](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/zakat-journey.aspx)
@@ -85,7 +89,7 @@ Vested KSA 发布于 2026 年 6 月 6 日
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "dateModified": "2026-06-06",
+  "dateModified": "2026-12-23",
   "headline": "沙特增值税与天课（Zakat）",
   "mainEntityOfPage": "https://vestedksa.com/zh/insights/vat-zakat-saudi-arabia"
 }

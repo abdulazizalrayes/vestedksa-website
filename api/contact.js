@@ -16,7 +16,9 @@ const ALLOWED_ORIGINS = new Set([
 ]);
 
 const DEFAULT_BUSINESS_MAILBOX = "hello@vestedksa.com";
-const MAX_BODY_BYTES = 32 * 1024;
+// Native URL-encoded Chinese text needs up to nine bytes per character.
+const MAX_BODY_BYTES = 48 * 1024;
+const FIELD_LIMITS = { name: 120, email: 254, company: 160, country: 120, service: 80, message: 4000 };
 const RATE_LIMIT_WINDOW_MS = 60 * 1000;
 const RATE_LIMIT_MAX_REQUESTS = 8;
 const RATE_LIMIT_MAX_KEYS = 1000;
@@ -42,11 +44,23 @@ function setCorsHeaders(req, res) {
   res.setHeader("Access-Control-Allow-Headers", "Content-Type, Idempotency-Key");
 }
 
-function json(res, status, payload) {
-  res.statusCode = status;
-  res.setHeader("Content-Type", "application/json; charset=utf-8");
-  res.setHeader("Cache-Control", "no-store");
-  res.end(JSON.stringify(payload));
+// Native form navigation should not strand a buyer on an API response.
+function formResult(locale, accepted) {
+  const lang = ["ar", "zh-Hans"].includes(locale) ? locale : "en";
+  const [path, label, success, failure] = {
+    en: ["/contact", "Back to contact", "Thank you. We aim to send an initial reply within 24 hours.", "We couldn’t confirm delivery. Please go back to review your request or email us."],
+    ar: ["/ar/contact", "العودة إلى صفحة التواصل", "شكرًا لكم. نسعى إلى إرسال ردّ أولي خلال ٢٤ ساعة.", "تعذّر تأكيد استلام الطلب. يرجى الرجوع ومراجعة الطلب أو مراسلتنا بالبريد الإلكتروني."],
+    "zh-Hans": ["/zh/contact", "返回联系页面", "谢谢。我们争取在24小时内给予初步回复。", "未能确认收到您的需求。请返回检查填写的内容，或直接发邮件给我们。"],
+  }[lang];
+  const title = accepted ? success : failure;
+  return [
+    '<!doctype html><html lang="' + lang + '" dir="' + (lang === "ar" ? "rtl" : "ltr") + '">',
+    '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
+    '<title>Vested KSA</title><link rel="stylesheet" href="/assets/business.css">',
+    '<main class="wrap contact"><h1>Vested KSA</h1><p>' + title + '</p>',
+    '<p><a dir="ltr" href="mailto:hello@vestedksa.com">hello@vestedksa.com</a></p>',
+    '<a href="' + path + '">' + label + '</a></main></html>',
+  ].join("");
 }
 
 function sanitizeText(value, maxLength) {
@@ -105,15 +119,18 @@ function normalizePhone(value) {
 
 function readBody(req) {
   return new Promise((resolve, reject) => {
-    let body = "";
+    const chunks = [];
+    let size = 0;
     req.on("data", (chunk) => {
-      body += chunk;
-      if (Buffer.byteLength(body, "utf8") > MAX_BODY_BYTES) {
+      size += Buffer.byteLength(chunk);
+      if (size > MAX_BODY_BYTES) {
         reject(new Error("Request body too large"));
-        req.destroy();
+        return;
       }
+      chunks.push(Buffer.from(chunk));
     });
-    req.on("end", () => resolve(body));
+    // Multibyte characters may straddle network chunks.
+    req.on("end", () => resolve(Buffer.concat(chunks).toString("utf8")));
     req.on("error", reject);
   });
 }
@@ -129,15 +146,24 @@ function parseBody(raw, contentType) {
   return {};
 }
 
+function campaignLabel(value) {
+  return typeof value === "string" && /^[a-zA-Z][a-zA-Z0-9_-]{0,99}$/.test(value) && !/\d{9,}/.test(value) ? value : "";
+}
+
 function cleanLead(fields) {
+  // Preserve quotes, line endings and literal backslashes in the buyer's brief.
+  const required = {};
+  for (const key of Object.keys(FIELD_LIMITS)) {
+    required[key] = typeof fields[key] === "string" ? fields[key].replace(/\r\n?/g, "\n") : "";
+  }
   return {
+    ...required,
+    email: required.email.toLowerCase(),
     qaTest: isQaRequest(fields),
-    name: sanitizeText(fields.name, 120),
-    email: sanitizeEmail(fields.email),
-    company: sanitizeText(fields.company, 160),
-    country: sanitizeText(fields.country, 120),
-    service: sanitizeText(fields.service, 80),
-    message: sanitizeText(fields.message, 4000),
+    campaignSource: campaignLabel(fields.campaign_source),
+    campaignMedium: campaignLabel(fields.campaign_medium),
+    campaignName: campaignLabel(fields.campaign_name),
+    landingPath: typeof fields.first_landing_path === "string" && /^\/[a-z0-9/-]{0,99}$/.test(fields.first_landing_path) && !/\d{9,}/.test(fields.first_landing_path) ? fields.first_landing_path : "",
     phone: normalizePhone(fields.phone || ""),
     website: sanitizeText(fields.website || fields.url || fields.companyWebsite || fields.company_website, 500),
     pageUrl: sanitizeText(fields.pageUrl || fields.page_url, 500),
@@ -277,6 +303,10 @@ async function sendLeadAlertEmail(record) {
     record.message || "-",
     "",
     "Attribution",
+    `- First landing: ${formatValue(record.landingPath)}`,
+    `- Campaign source: ${formatValue(record.campaignSource)}`,
+    `- Campaign medium: ${formatValue(record.campaignMedium)}`,
+    `- Campaign name: ${formatValue(record.campaignName)}`,
     `- Page URL: ${formatValue(record.pageUrl)}`,
     `- Referrer: ${formatValue(record.referrer)}`,
     `- User Agent: ${formatValue(record.userAgent)}`,
@@ -317,6 +347,15 @@ async function sendLeadAlertEmail(record) {
 module.exports = async function handler(req, res) {
   res.setHeader("X-Robots-Tag", "noindex, nofollow, noarchive");
   setCorsHeaders(req, res);
+  const native = req.method === "POST" && (req.headers["content-type"] || "").includes("application/x-www-form-urlencoded")
+    && (req.headers.accept || "").includes("text/html");
+  let locale;
+  function reply(status, payload) {
+    res.statusCode = status;
+    res.setHeader("Cache-Control", "no-store");
+    res.setHeader("Content-Type", native ? "text/html; charset=utf-8" : "application/json; charset=utf-8");
+    res.end(native ? formResult(locale, payload.mailAccepted === true) : JSON.stringify(payload));
+  }
 
   if (req.method === "OPTIONS") {
     res.statusCode = 204;
@@ -325,7 +364,7 @@ module.exports = async function handler(req, res) {
   }
 
   if (req.method !== "POST") {
-    json(res, 405, {
+    reply(405, {
       ok: false,
       error: "Method not allowed.",
     });
@@ -334,7 +373,7 @@ module.exports = async function handler(req, res) {
 
   try {
     if (!isAllowedOrigin(req)) {
-      json(res, 403, {
+      reply(403, {
         ok: false,
         error: "Origin not allowed.",
       });
@@ -343,7 +382,7 @@ module.exports = async function handler(req, res) {
 
     const contentLength = Number(req.headers["content-length"] || 0);
     if (contentLength > MAX_BODY_BYTES) {
-      json(res, 413, {
+      reply(413, {
         ok: false,
         error: "Request body too large.",
       });
@@ -351,7 +390,7 @@ module.exports = async function handler(req, res) {
     }
 
     if (!applyRateLimit(req)) {
-      json(res, 429, {
+      reply(429, {
         ok: false,
         error: "Too many requests. Please try again later.",
       });
@@ -363,24 +402,29 @@ module.exports = async function handler(req, res) {
     try {
       fields = parseBody(raw, req.headers["content-type"] || "");
     } catch (_err) {
-      json(res, 400, {
+      reply(400, {
         ok: false,
         error: "Invalid request body.",
       });
       return;
     }
-    const lead = cleanLead(fields);
+    locale = fields?.locale;
+    const lead = cleanLead(fields || {});
 
     if (lead.website) {
-      json(res, 200, {
+      reply(200, {
         ok: true,
-        message: "Thank you for reaching out. We'll be in touch within 24 hours.",
+        message: "Thank you for reaching out. We aim to send an initial reply within 24 hours.",
       });
       return;
     }
 
-    if (!lead.name || !lead.email || !lead.company || !lead.country || !lead.service || !lead.message) {
-      json(res, 400, {
+    if (Object.entries(FIELD_LIMITS).some(([field, max]) => lead[field].length > max)) {
+      reply(413, { ok: false, code: "field_too_long", error: "A field exceeds the character limit." });
+      return;
+    }
+    if (Object.keys(FIELD_LIMITS).some((key) => !lead[key].trim())) {
+      reply(400, {
         ok: false,
         error: "Please complete all required fields.",
       });
@@ -388,7 +432,7 @@ module.exports = async function handler(req, res) {
     }
 
     if (!isValidEmail(lead.email)) {
-      json(res, 400, {
+      reply(400, {
         ok: false,
         error: "Please provide a valid email address.",
       });
@@ -400,7 +444,7 @@ module.exports = async function handler(req, res) {
     const demandText = `${lead.service} ${lead.message}`.toLowerCase();
     const demandContext = `${lead.service} ${lead.country} ${lead.message}`.toLowerCase();
     const language = detectLanguage(lead.message);
-    const fit = assessFit(demandText, language);
+    const fit = assessFit(demandText, language, { selectedService: Boolean(CONTACT_SERVICE_IDS[lead.service]) });
     scheduleDemandCapture(req, {
       synthetic: lead.qaTest,
       source: "contact_inquiry",
@@ -416,13 +460,17 @@ module.exports = async function handler(req, res) {
       promptInjectionDetected: false,
     });
 
-    json(res, 200, {
+    reply(200, {
       ok: true,
       mailAccepted: true,
-      message: "Thank you for reaching out. We'll be in touch within 24 hours.",
+      message: "Thank you for reaching out. We aim to send an initial reply within 24 hours.",
     });
   } catch (error) {
-    json(res, 500, {
+    if (error.message === "Request body too large") {
+      reply(413, { ok: false, error: error.message });
+      return;
+    }
+    reply(500, {
       ok: false,
       error: "Vested contact delivery is temporarily unavailable.",
       reason: process.env.NODE_ENV === "development" ? String(error && error.message ? error.message : error) : undefined,

@@ -13,13 +13,14 @@
       ],
       "output_modes": [
         "text/plain",
+        "text/markdown",
         "application/json"
       ]
     },
     {
       "id": "saudi-market-entry-guidance",
       "name": "Saudi Market Entry Guidance",
-      "description": "Use when a user asks how Vested KSA helps international companies enter, establish, or operate in Saudi Arabia, including guide topics such as MISA licensing, VAT/Zakat, RHQ, vendor registration, and Saudization.",
+      "description": "Use when a user asks how Vested KSA helps international companies enter, establish, or operate in Saudi Arabia, including guide topics such as MISA investment registration, VAT/Zakat, RHQ, vendor registration, and Saudization.",
       "url": "https://vestedksa.com/.well-known/agent-skills/saudi-market-entry-guidance.md",
       "input_modes": [
         "text/plain"

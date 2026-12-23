@@ -29,14 +29,13 @@
   <link rel="manifest" href="/manifest.json">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-  <link rel="preload" as="image" href="/assets/hero-market-entry-2026.jpg" fetchpriority="high">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link href="/assets/business.css" rel="stylesheet">
-  <script src="/analytics-loader.js?v=20260822-3"></script>
-  <script src="/language-switcher.js?v=20261221-2" defer></script>
-  <script src="/assets/business.js?v=20261221-2" defer></script>
+  <link rel="preload" as="image" type="image/webp" media="(max-width: 767px)" href="/assets/hero-800.webp" fetchpriority="high">
+  <link rel="preload" as="image" type="image/webp" media="(min-width: 768px)" href="/assets/hero-1440.webp" fetchpriority="high">
+  <link rel="preload" as="font" href="/assets/fonts/inter-latin.woff2" type="font/woff2" crossorigin>
+  <link href="/assets/business.css?v=20261223-1" rel="stylesheet">
+  <script src="/analytics-loader.js?v=20261223-1"></script>
+  <script src="/language-switcher.js?v=20261223-1" defer></script>
+  <script src="/assets/business.js?v=20261223-1" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -54,7 +53,7 @@
       "name": "Saudi Arabia"
     },
     "knowsLanguage": ["en", "ar", "zh-Hans"],
-    "description": "Vested KSA is a Saudi market-entry and operations partner for international companies entering, establishing, hiring, registering vendors, and operating locally in Saudi Arabia.",
+    "description": "Vested KSA is a Saudi market-entry and operations partner for international companies entering, establishing, hiring, qualifying as suppliers to Saudi buyers, and operating locally in Saudi Arabia.",
     "email": "hello@vestedksa.com",
     "telephone": "+966500067865",
     "address": {
@@ -85,12 +84,17 @@
       <a href="/zh#faq">常见问题</a>
     </div>
     <a class="contact-link" href="/zh/contact">联系我们</a>
+    <div class="vested-language-switcher vested-language-switcher--desktop" role="group" aria-label="语言" dir="ltr">
+      <a class="vested-language-link" href="/" lang="en" hreflang="en" aria-label="EN English">EN</a>
+      <a class="vested-language-link" href="/ar" lang="ar" hreflang="ar" aria-label="العربية">ع</a>
+      <a class="vested-language-link is-active" href="/zh" lang="zh-Hans" hreflang="zh-Hans" aria-label="简体中文" aria-current="page">中文</a>
+    </div>
   </div></nav>
   <main id="main-content">
     <section class="hero"><div class="hero-inner">
       <div class="intro">
         <h1>您在沙特的本地团队</h1>
-        <p>我们为国际企业办理公司设立手续，跟进许可申请，处理日常行政事务，让沙特客户有本地人员可以直接联系。</p>
+        <p>我们的利雅得团队在沙特各地协助您启动业务、跟进采购方的要求并处理日常事务。签约、支出和招聘由您决定。</p>
       </div>
       <div class="scene" aria-hidden="true"></div>
     </div></section>
@@ -116,7 +120,7 @@
           <h2>开业前需要办妥哪些手续？</h2>
           <p class="description">我们先了解业务范围和计划开业日期，再梳理需要核实的登记和许可事项，协调文件准备，并与相关各方跟进至办理完毕。</p>
           <a class="action" href="/zh/contact?service=launch">商讨落地计划</a>
-          <a class="resource" href="/ksa-entry-checklist-zh.txt" download>下载市场准入清单</a>
+          <a href="/ksa-90-day-launch-plan-zh.txt" class="resource" download>下载 90 天启动计划</a>
         </div>
         <aside class="sample">
           <h3>示例：首位员工入职</h3>
@@ -125,6 +129,7 @@
             <li>明确合同、薪资和办公场所的负责人。</li>
             <li>列出需要总部批准的事项。</li>
           </ul>
+          <a href="/zh/saudi-market-entry" class="resource">查看工程团队的项目启动计划</a>
         </aside>
       </div>
     </section>
@@ -144,6 +149,7 @@
             <li>核对银行证明与发票上的公司名称。</li>
             <li>与采购方和您的团队一起补齐缺失资料。</li>
           </ul>
+          <a href="/zh/saudi-supplier-qualification" class="resource">查看设备报价审核示例</a>
         </aside>
       </div>
     </section>
@@ -163,6 +169,7 @@
             <li>与采购订单不符的供应商发票。</li>
             <li>待决事项、负责人和下一次截止日期。</li>
           </ul>
+          <a href="/zh/saudi-managed-operations" class="resource">查看总部周报示例</a>
         </aside>
       </div>
     </section>
@@ -181,42 +188,42 @@
         <details>
           <summary>公司设立</summary>
           <p>梳理设立流程，协调申请、翻译和签署。</p>
-          <a href="/zh/contact?service=formation">咨询这项服务</a>
+          <a href="/zh/contact?service=formation">咨询这项服务</a> · <a href="/zh/services#formation">服务详情</a>
         </details>
         <details>
           <summary>运营托管</summary>
           <p>分配本地任务，跟进期限并向总部汇报。</p>
-          <a href="/zh/contact?service=operations">咨询这项服务</a>
+          <a href="/zh/contact?service=operations">咨询这项服务</a> · <a href="/zh/services#operations">服务详情</a>
         </details>
         <details>
           <summary>招聘与薪资</summary>
           <p>协调招聘文件、员工档案和薪资数据。</p>
-          <a href="/zh/contact?service=hr">咨询这项服务</a>
+          <a href="/zh/contact?service=hr">咨询这项服务</a> · <a href="/zh/services#hr">服务详情</a>
         </details>
         <details>
           <summary>会计与财务</summary>
           <p>配合财务团队跟进发票、付款审批和报告期限。</p>
-          <a href="/zh/contact?service=finance">咨询这项服务</a>
+          <a href="/zh/contact?service=finance">咨询这项服务</a> · <a href="/zh/services#finance">服务详情</a>
         </details>
         <details>
           <summary>法律与合规协调</summary>
           <p>整理材料，跟进续期，并按需协调专业顾问。</p>
-          <a href="/zh/contact?service=legal">咨询这项服务</a>
+          <a href="/zh/contact?service=legal">咨询这项服务</a> · <a href="/zh/services#legal">服务详情</a>
         </details>
         <details>
           <summary>办公场所与设施</summary>
           <p>比较办公场所方案，协调装修和日常维护。</p>
-          <a href="/zh/contact?service=workspace">咨询这项服务</a>
+          <a href="/zh/contact?service=workspace">咨询这项服务</a> · <a href="/zh/services#workspace">服务详情</a>
         </details>
         <details>
           <summary>行政与后勤支持</summary>
           <p>安排本地交通、商务访问和行政支持。</p>
-          <a href="/zh/contact?service=logistics">咨询这项服务</a>
+          <a href="/zh/contact?service=logistics">咨询这项服务</a> · <a href="/zh/services#logistics">服务详情</a>
         </details>
         <details>
           <summary>供应商注册</summary>
           <p>准备采购方要求的材料并跟进资格审核。</p>
-          <a href="/zh/contact?service=vendor">咨询这项服务</a>
+          <a href="/zh/contact?service=vendor">咨询这项服务</a> · <a href="/zh/services#vendor">服务详情</a>
         </details>
       </div>
     </div></section>
@@ -243,7 +250,7 @@
     <a href="/zh/terms">使用条款</a>
     <a href="https://www.linkedin.com/company/vested-ksa/" dir="ltr">LinkedIn</a>
   </div></footer>
-  <div class="cookie-banner" id="cookieBanner">
+  <div class="cookie-banner" id="cookieBanner" role="region" aria-label="Cookie 偏好设置">
     <p>是否允许使用分析类 Cookie 了解网站使用情况？</p>
     <div class="cookie-banner-buttons">
       <button type="button" id="cookieAccept">接受</button>

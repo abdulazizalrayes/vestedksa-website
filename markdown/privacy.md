@@ -21,7 +21,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/privacy"},{
 - Alternate languages: en (https://vestedksa.com/privacy), ar (https://vestedksa.com/ar/privacy), zh-Hans (https://vestedksa.com/zh/privacy), x-default (https://vestedksa.com/privacy)
 ## Main Content
 ## Privacy Policy
-Last updated: March 23, 2026
+Last updated 23 December 2026
 ### Introduction
 Vested KSA ("we," "us," "our," or "Company") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website **https://vestedksa.com** (the "Site").
 Please read this Privacy Policy carefully. If you do not agree with our policies and practices, please do not use our Site.
@@ -30,19 +30,13 @@ Please read this Privacy Policy carefully. If you do not agree with our policies
 When you fill out our contact form, we collect:
 - Your name
 - Email address
-- Phone number
+- Country
+- Service requested
 - Company name
 - Message content
 - Any additional information you choose to provide
 #### Automatically Collected Information
-When you visit our Site, we automatically collect certain information about your device and interaction:
-- IP address
-- Browser type and version
-- Operating system
-- Pages visited and time spent
-- Referral source
-- Device identifiers
-- Cookies and similar tracking technologies
+For delivery and security, our systems process technical data such as your IP address and browser type. Inquiry emails include the contact page, referral source when available and browser details. With your permission, analytics also records page visits, time spent and interactions using cookies and device identifiers.
 ### 2. How We Use Your Information
 We use the information we collect for the following purposes:
 - **To respond to inquiries:** We use contact form data to reply to your messages and provide information about our services
@@ -66,11 +60,8 @@ We implement appropriate technical and organizational security measures to prote
 - Confidentiality agreements with staff and contractors
 However, no method of transmission over the internet is 100% secure. While we strive to protect your data, we cannot guarantee absolute security.
 ### 5. Cookies and Tracking Technologies
-Our Site uses cookies and similar tracking technologies to enhance your experience. These include:
-- **Essential cookies:** Required for Site functionality
-- **Analytics cookies:** Help us understand how you use the Site (Google Analytics)
-- **Preference cookies:** Remember your settings and preferences
-You can control cookie settings through your browser preferences. Disabling certain cookies may affect Site functionality.
+We save your cookie choice in this browser. Google Analytics and Tag Manager load only when you accept analytics. With permission, we keep the initial page path and validated campaign labels in this tab for up to 30 minutes. If you submit an inquiry during that time, we include these details in our internal inquiry email. We do not save form text in browser storage for analytics.
+Use Cookie preferences in the footer to change your choice. Declining stops analytics and clears the campaign details saved in this tab. You can still send an inquiry.
 ### 6. Third-Party Services
 We use third-party services that may collect information about you:
 #### Google Analytics
@@ -79,6 +70,7 @@ With your consent, we use Google Analytics to understand how visitors use this s
 We may use third-party email services to send communications. Your email address may be processed by these providers in accordance with their privacy policies.
 We encourage you to review the privacy policies of these third parties before providing information or interacting with their services.
 ### 7. Data Retention
+We also use sanitized information about eligible business requests to understand demand. Those records exclude contact details and are retained for 90 days. Aggregate reports are retained for 180 days.
 We retain your personal information for as long as necessary to fulfill the purposes for which it was collected, unless a longer retention period is required by law. Typically:
 - Contact form data: Up to 2 years
 - Analytics data: up to 26 months, depending on data type and Google Analytics settings.

@@ -20,7 +20,7 @@
         "Build a cited 90-day Saudi launch brief without contacting anyone.",
         "Prepare a project inquiry outline but do not submit it."
       ],
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "identifier": "urn:air:vestedksa.com:server:public-market-entry-mcp",
@@ -29,13 +29,13 @@
       "url": "https://vestedksa.com/.well-known/mcp/server-card.json",
       "description": "Read-only tools and resources for verified Vested KSA company, service, Saudi market-entry, procurement, routing, and inquiry-preparation information.",
       "tags": ["Saudi Arabia", "market entry", "operations", "procurement", "MCP"],
-      "capabilities": ["get_company_overview", "list_services", "match_project_scope", "prepare_project_inquiry", "list_service_areas", "read_public_resource"],
+      "capabilities": ["get_company_overview", "list_services", "match_project_scope", "prepare_project_inquiry", "list_service_areas", "read_public_resource", "get_answer_engine_assets", "get_market_entry_decision_trees", "get_entity_glossary", "get_agent_manifest", "match_procurement_scope"],
       "representativeQueries": [
         "What services does Vested KSA provide to international companies entering Saudi Arabia?",
         "Which Saudi market-entry workstream matches my company scope?",
         "Prepare a project inquiry draft without submitting or contacting Vested KSA."
       ],
-      "version": "2.1.0"
+      "version": "2.3.0"
     },
     {
       "identifier": "urn:air:vestedksa.com:api:public-agent-openapi",
@@ -50,7 +50,7 @@
         "Which Vested KSA endpoints are read-only?",
         "How can an agent retrieve Vested KSA structured service data?"
       ],
-      "version": "2.1.0"
+      "version": "2.3.0"
     },
     {
       "identifier": "urn:air:vestedksa.com:skills:public-agent-skills",
@@ -65,7 +65,7 @@
         "Should this request be routed to a Vested KSA project inquiry?",
         "Which Vested KSA guide should be cited for MISA, VAT, Zakat, Nitaqat, or vendor registration?"
       ],
-      "version": "2.1.0"
+      "version": "2.3.0"
     },
     {
       "identifier": "urn:air:vestedksa.com:catalog:public-api-resources",
@@ -80,7 +80,7 @@
         "Where can an agent discover Vested KSA Markdown companions?",
         "What are the canonical Vested KSA agent discovery endpoints?"
       ],
-      "version": "2.1.0"
+      "version": "2.3.0"
     }
   ]
 }

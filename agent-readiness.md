@@ -90,6 +90,14 @@ Validation:
 
 The Concierge is deterministic and does not call a paid model. It is stateless, stores no conversation, and does not log prompts or personal information. It cannot submit forms, send email or WhatsApp, book meetings, write to CRM, or perform any contact action. Inquiry preparation produces an outline only; a later contact action remains separate and requires explicit approval of final content and destination.
 
+## Language, sources and eligibility
+
+A2A supports English, Arabic and Simplified Chinese. Use `params.metadata.language` with `en`, `ar` or `zh-Hans`. If omitted, the agent detects the script. It returns text, Markdown or structured JSON. The answer library has nine reviewed questions per language, including first hire, supplier corrections and operating approvals. Each answer cites its local guide and applicable official sources.
+
+MCP and A2A share scope checks. A public question may be relevant without being a sales opportunity. Require `shouldPrepareInquiry` before preparing a draft. A human reviewer must confirm project size and decision authority before qualifying an opportunity. A withheld MCP draft is `null`. Ask for more context when the buyer or timing is unclear. Exclude restaurants, retail, employment applications and vendor pitches. No agent sends a message. Chinese demand tracking uses fixed topic labels and retains no question or answer text.
+
+Ordinary GET requests return MCP metadata. Requests for `text/event-stream` receive HTTP 405. Send JSON-RPC over POST. The `vestedksa://public/markdown-manifest` resource matches `/markdown/manifest.json`.
+
 ## Agent Endpoint Security
 
 Vested remains on Vercel DNS and edge hosting. Do not move the domain behind Cloudflare solely for agent rate limiting.
@@ -132,7 +140,7 @@ The routing layer must route these away from inquiry forms:
 - training requests
 - vendor pitches
 - paid backlink offers
-- retail shopping
+- restaurants and retail projects
 - consumer visa requests
 - spam
 - unrelated requests

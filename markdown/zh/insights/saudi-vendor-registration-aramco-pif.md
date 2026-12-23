@@ -22,7 +22,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/sa
 ## Main Content
 ## 沙特供应商注册指南（沙特阿美、沙特基础工业公司、NEOM 及公共投资基金旗下企业）
 许多外国企业完成公司设立后，销售工作仍面临一道难关。企业需要证明自身能力和可靠性，并备齐沙特大型采购方在客户系统、供应商系统及采购平台中办理注册所要求的资料。
-Vested KSA 发布于 2026 年 6 月 6 日
+Vested KSA 发布于 2026 年 6 月 6 日，更新于 2026 年 12 月 23 日
 ### 大型采购方有哪些要求？
 沙特阿美的供应商中心汇集了供应商资源、注册和资质审核信息、联系方式及门户入口。沙特基础工业公司（SABIC）的流程包括创建企业档案、尽职调查、技术资质审核和办理供应商准入手续。NEOM 要求供应商通过其门户注册，填写公司资料并提交证明文件。红海国际（Red Sea Global）说明，在出现合适机会时，企业可能会进入正式的供应商注册流程，并强调供应商须遵守行为准则。
 ### 注册所需的核心材料
@@ -39,8 +39,11 @@ Vested KSA 发布于 2026 年 6 月 6 日
 沙特公共投资基金（PIF）所投企业和超大型项目使用的门户及采购流程各不相同。许多投资组合企业和项目公司通过自有供应商门户、问卷、SAP Ariba 流程或定向邀请来管理采购。可先整理一套能重复使用的沙特供应商证明材料，再根据各采购方的要求进行调整。
 ### Vested KSA 观点
 应在销售团队实际需要之前开始办理供应商注册。提前备好供应商资料、明确门户管理职责并整理沙特运营记录，就能在收到信息征询（RFI）、询价（RFQ）或出现投标机会时更快响应。
+### 下一步准备什么
+如买方退回资料，请整理原始反馈、申报主体、产品类别和截止日期。工厂与销售主体名称不一致时，应先向买方确认可接受的证明。
+[查看供应商资料核对示例](https://vestedksa.com/zh/saudi-supplier-qualification)
 ### 官方及采购方资料
-- [沙特阿美｜供应商中心](https://www.aramco.com/en/what-we-do/suppliers)
+- [沙特阿美中国 | 物资供应商](https://china.aramco.com/zh-cn/what-we-do/suppliers/material-supplier)
 - [沙特基础工业公司（SABIC）｜注册成为供应商](https://supplier.sabic.com/RegisterSABICSupplier.aspx)
 - [NEOM｜供应商门户](https://www.neom.com/en-us/our-business/suppliers)
 - [红海国际（Red Sea Global）｜供应商注册](https://www.redseaglobal.com/en/vendor-registration/)
@@ -54,7 +57,8 @@ Vested KSA 发布于 2026 年 6 月 6 日
 
 ### Links
 
-- [沙特阿美｜供应商中心](https://www.aramco.com/en/what-we-do/suppliers)
+- [查看供应商资料核对示例](https://vestedksa.com/zh/saudi-supplier-qualification)
+- [沙特阿美中国 | 物资供应商](https://china.aramco.com/zh-cn/what-we-do/suppliers/material-supplier)
 - [沙特基础工业公司（SABIC）｜注册成为供应商](https://supplier.sabic.com/RegisterSABICSupplier.aspx)
 - [NEOM｜供应商门户](https://www.neom.com/en-us/our-business/suppliers)
 - [红海国际（Red Sea Global）｜供应商注册](https://www.redseaglobal.com/en/vendor-registration/)
@@ -83,7 +87,7 @@ Vested KSA 发布于 2026 年 6 月 6 日
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "dateModified": "2026-06-06",
+  "dateModified": "2026-12-23",
   "headline": "沙特供应商注册指南（沙特阿美、沙特基础工业公司、NEOM 及公共投资基金旗下企业）",
   "mainEntityOfPage": "https://vestedksa.com/zh/insights/saudi-vendor-registration-aramco-pif"
 }

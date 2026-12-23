@@ -1,6 +1,6 @@
 ---
 title: "Contact Vested KSA"
-description: "Tell us your target date and what’s still outstanding. We’ll reply within 24 hours to clarify the next step."
+description: "Tell us your target date and what’s still outstanding. We aim to send an initial reply within 24 hours."
 canonical: "https://vestedksa.com/contact"
 language: "en"
 content_signal: "search=yes, ai-input=yes, ai-train=no"
@@ -11,7 +11,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/contact"},{
 ---
 
 # Contact Vested KSA
-> Tell us your target date and what’s still outstanding. We’ll reply within 24 hours to clarify the next step.
+> Tell us your target date and what’s still outstanding. We aim to send an initial reply within 24 hours.
 ## Page Metadata
 - Canonical: https://vestedksa.com/contact
 - Language: en
@@ -21,7 +21,8 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/contact"},{
 - Alternate languages: en (https://vestedksa.com/contact), ar (https://vestedksa.com/ar/contact), zh-Hans (https://vestedksa.com/zh/contact), x-default (https://vestedksa.com/contact)
 ## Main Content
 ## What do you need in Saudi Arabia?
-Tell us your target date and what’s still outstanding. We’ll reply within 24 hours to clarify the next step.
+Tell us your target date and what’s still outstanding. We aim to send an initial reply within 24 hours.
+Prefer email? Send your project brief to [hello@vestedksa.com](mailto:hello@vestedksa.com)
 ### Send us a message
 ### Contact details
 [hello@vestedksa.com](mailto:hello@vestedksa.com)
@@ -47,7 +48,7 @@ Tell us your target date and what’s still outstanding. We’ll reply within 24
   "name": "Contact Vested KSA",
   "url": "https://vestedksa.com/contact",
   "inLanguage": "en",
-  "description": "Tell us your target date and what’s still outstanding. We’ll reply within 24 hours to clarify the next step.",
+  "description": "Tell us your target date and what’s still outstanding. We aim to send an initial reply within 24 hours.",
   "publisher": {
     "@id": "https://vestedksa.com/#organization"
   }

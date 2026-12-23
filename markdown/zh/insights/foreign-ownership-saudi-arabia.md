@@ -22,7 +22,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/fo
 ## Main Content
 ## 沙特阿拉伯的 100% 外资持股
 许多国际企业可以通过外商独资的本地实体在沙特经营。持股比例只是决策的一部分。设立实体前，还应明确经营活动、登记流程、许可要求和运营模式。
-Vested KSA 发布于 2026 年 6 月 6 日
+Vested KSA 发布于 2026 年 6 月 6 日，更新于 2026 年 12 月 23 日
 ### 简要回答
 并非所有外资企业都必须有沙特合伙人。关键是确认拟开展的活动属于允许、限制还是除外范围，以及经营前需要哪些批准。沙特投资部（MISA）发布的《投资法》相关资料提到，外国投资者应在开展投资活动前登记。如果某项活动需要法定批准，投资部可与主管部门协调办理。
 **不要只看持股比例。** 即使拥有全部股权，企业如果没有理清许可、税务、银行业务、人力资源、客户准入以及本地决策权限等事项，商业计划仍可能受挫。
@@ -42,9 +42,12 @@ Vested KSA 发布于 2026 年 6 月 6 日
 5. 梳理设立后的税务、银行业务、薪资、办公场地、供应商和治理事项。
 ### Vested KSA 观点
 对大多数国际企业来说，决策要考虑的远不止 100% 持股还是引入合作伙伴。建议选择尽可能精简的架构，让企业能掌握合同管理权、满足许可要求、办理银行业务、招聘员工并赢得客户信任，同时避免过早承担不必要的成本。
+### 下一步准备什么
+确定股权结构前，请先列出沙特实体的实际业务，并明确首份合同的签约主体。
+[查看沙特业务启动计划](https://vestedksa.com/zh/saudi-market-entry)
 ### 官方资料
 - [沙特投资部（MISA）｜修订后的《投资法》及其实施条例](https://misa.gov.sa/activities/laws-regulations-copy/)
-- [投资沙特（Invest Saudi）｜投资者服务概览](https://eservices.misa.gov.sa/en/investorServicesOverview)
+- [沙特投资部投资者指南](https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf)
 - [沙特商务部｜设立有限责任公司](https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=99)
 本指南仅提供一般信息，不构成法律或税务建议。在决定是否及如何提交申请前，请向沙特相关主管部门或专业顾问核实具体业务的要求。
 计划在沙特设立实体或开展本地业务？
@@ -55,8 +58,9 @@ Vested KSA 发布于 2026 年 6 月 6 日
 
 ### Links
 
+- [查看沙特业务启动计划](https://vestedksa.com/zh/saudi-market-entry)
 - [沙特投资部（MISA）｜修订后的《投资法》及其实施条例](https://misa.gov.sa/activities/laws-regulations-copy/)
-- [投资沙特（Invest Saudi）｜投资者服务概览](https://eservices.misa.gov.sa/en/investorServicesOverview)
+- [沙特投资部投资者指南](https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf)
 - [沙特商务部｜设立有限责任公司](https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=99)
 - [下载沙特市场准入准备清单](https://vestedksa.com/ksa-entry-checklist-zh.txt)
 - [与我们讨论这些要求](https://vestedksa.com/zh/contact?service=formation)
@@ -82,7 +86,7 @@ Vested KSA 发布于 2026 年 6 月 6 日
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "dateModified": "2026-06-06",
+  "dateModified": "2026-12-23",
   "headline": "沙特阿拉伯的 100% 外资持股",
   "mainEntityOfPage": "https://vestedksa.com/zh/insights/foreign-ownership-saudi-arabia"
 }

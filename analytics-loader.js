@@ -4,7 +4,87 @@
   const GA4_ID = 'G-7STG2HDV42';
   const GTM_ID = 'GTM-WL2FN4PR';
   const QA_KEY = 'vested-ksa-qa-until';
+  const CAMPAIGN_KEY = 'vested-ksa-landing';
+  const LIFETIME = 30 * 60 * 1000;
+  const LABELS = { utm_source: 'campaign_source', utm_medium: 'campaign_medium', utm_campaign: 'campaign_name' };
   let qaDetected = false;
+  let consent;
+  let firstVisit;
+  let expiryTimer;
+
+  function safeLabel(value) {
+    return typeof value === 'string' && /^[a-zA-Z][a-zA-Z0-9_-]{0,99}$/.test(value) && !/\d{9,}/.test(value);
+  }
+
+  function safePath(path) {
+    return typeof path === 'string' && /^\/[a-z0-9/-]{0,99}$/.test(path) && !/\d{9,}/.test(path);
+  }
+
+  function pageCampaign() {
+    const query = new URLSearchParams(window.location.search || '');
+    const labels = {};
+    for (const [key, field] of Object.entries(LABELS)) {
+      const values = query.getAll(key);
+      if (values.length === 1 && safeLabel(values[0])) labels[field] = values[0];
+    }
+    const canonical = document.querySelector?.('link[rel="canonical"]');
+    if (canonical) {
+      const path = new URL(canonical.href).pathname;
+      if (safePath(path)) labels.first_landing_path = path;
+    }
+    return labels;
+  }
+
+  // First consented landing per tab. Never retain arbitrary URL or form input.
+  function campaign() {
+    if (readConsent() !== 'accepted') return {};
+    const now = Date.now();
+    if (!firstVisit) {
+      try {
+        const stored = JSON.parse(sessionStorage.getItem(CAMPAIGN_KEY));
+        if (stored && stored.until > now && stored.until <= now + LIFETIME) {
+          const labels = {};
+          for (const key of Object.values(LABELS)) {
+            if (safeLabel(stored[key])) labels[key] = stored[key];
+          }
+          if (safePath(stored.first_landing_path)) labels.first_landing_path = stored.first_landing_path;
+          firstVisit = { ...labels, until: Number(stored.until) };
+        }
+      } catch (_) { /* Continue without storage. */ }
+      if (!firstVisit) {
+        firstVisit = { ...pageCampaign(), until: now + LIFETIME };
+        try {
+          if (Object.keys(firstVisit).length > 1) sessionStorage.setItem(CAMPAIGN_KEY, JSON.stringify(firstVisit));
+          else sessionStorage.removeItem(CAMPAIGN_KEY);
+        } catch (_) { /* Restrict attribution to this page. */ }
+      }
+      expiryTimer = window.setTimeout?.(() => {
+        try {
+          const stored = JSON.parse(sessionStorage.getItem(CAMPAIGN_KEY));
+          if (stored?.until <= Date.now()) sessionStorage.removeItem(CAMPAIGN_KEY);
+        } catch (_) { /* No storage available. */ }
+      }, firstVisit.until - now);
+    }
+    const { until, ...labels } = firstVisit;
+    return until > now ? labels : {};
+  }
+
+  function track(name, payload = {}) {
+    if (readConsent() !== 'accepted') return;
+    const event = qaEventName(name);
+    const details = name.startsWith('lead_form_')
+      ? { ...payload, ...campaign(), send_to: GA4_ID }
+      : payload;
+    window.dataLayer.push({ event, ...details });
+    window.gtag('event', event, details);
+  }
+
+  function referrerOrigin() {
+    try {
+      const url = new URL(document.referrer);
+      return /^https?:$/.test(url.protocol) ? url.origin : '';
+    } catch (_) { return ''; }
+  }
 
   function isQaTraffic() {
     const query = new URLSearchParams(window.location.search || '');
@@ -27,7 +107,7 @@
   }
 
   window.VestedAnalytics = Object.freeze({
-    isQaTraffic,
+    isQaTraffic, campaign, track, referrerOrigin,
     eventName: qaEventName,
     markQa: function () { qaDetected = true; isQaTraffic(); },
   });
@@ -56,6 +136,7 @@
   window.gtag('set', 'ads_data_redaction', true);
 
   function readConsent() {
+    if (consent) return consent;
     try {
       return localStorage.getItem(CONSENT_KEY) || localStorage.getItem(LEGACY_CONSENT_KEY) || '';
     } catch (_error) {
@@ -73,7 +154,13 @@
   }
 
   function loadAnalyticsScripts() {
+    window['ga-disable-' + GA4_ID] = false;
+    campaign();
     if (window.__vestedAnalyticsScriptsLoaded) return;
+    // Do not replay diagnostic click objects that predate consent into GTM.
+    for (let i = window.dataLayer.length - 1; i >= 0; i--) {
+      if (window.dataLayer[i].preconsent) window.dataLayer.splice(i, 1);
+    }
     window.__vestedAnalyticsScriptsLoaded = true;
 
     const gtagScript = document.createElement('script');
@@ -82,7 +169,17 @@
     document.head.appendChild(gtagScript);
 
     window.gtag('js', new Date());
-    window.gtag('config', GA4_ID);
+    const current = pageCampaign();
+    const labels = new URLSearchParams();
+    for (const [key, field] of Object.entries(LABELS)) {
+      if (current[field]) labels.set(key, current[field]);
+    }
+    const path = current.first_landing_path || '/';
+    const query = labels.toString();
+    window.gtag('config', GA4_ID, {
+      page_location: (window.location.origin || '') + path + (query ? '?' + query : ''),
+      page_referrer: referrerOrigin(),
+    });
 
     window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
 
@@ -98,20 +195,29 @@
     }));
   }
 
-  function accept() {
-    persistConsent('accepted');
-    window.gtag('consent', 'update', consentPayload(true));
-    loadAnalyticsScripts();
-    window.gtag('event', 'cookie_consent_update', { consent_status: 'accepted' });
-    notify('accepted');
+  function updateConsent(status, persist) {
+    const changed = readConsent() !== status;
+    consent = status;
+    if (persist) persistConsent(status);
+    if (status === 'accepted') {
+      window.gtag('consent', 'update', consentPayload(true));
+      loadAnalyticsScripts();
+      if (persist && changed) track('cookie_consent_update', { consent_status: status });
+    } else {
+      window['ga-disable-' + GA4_ID] = true;
+      window.gtag('consent', 'update', consentPayload(false));
+      firstVisit = undefined;
+      window.clearTimeout?.(expiryTimer);
+      try {
+        sessionStorage.removeItem(QA_KEY);
+        sessionStorage.removeItem(CAMPAIGN_KEY);
+      } catch (_) { /* No storage available. */ }
+    }
+    notify(status);
   }
 
-  function decline() {
-    persistConsent('declined');
-    window.gtag('consent', 'update', consentPayload(false));
-    try { sessionStorage.removeItem(QA_KEY); } catch (_error) { /* No storage available. */ }
-    notify('declined');
-  }
+  function accept() { updateConsent('accepted', true); }
+  function decline() { updateConsent('declined', true); }
 
   window.VestedConsent = Object.freeze({
     accept,
@@ -173,13 +279,8 @@
   }
 
   window.addEventListener('storage', function (event) {
-    if (event.key !== CONSENT_KEY && event.key !== LEGACY_CONSENT_KEY) return;
-    if (event.newValue === 'accepted') {
-      window.gtag('consent', 'update', consentPayload(true));
-      loadAnalyticsScripts();
-    } else {
-      window.gtag('consent', 'update', consentPayload(false));
-    }
+    if (event.key !== CONSENT_KEY && event.key !== LEGACY_CONSENT_KEY && event.key !== null) return;
+    updateConsent(event.newValue === 'accepted' ? 'accepted' : 'declined', false);
   });
 
   if (typeof document.addEventListener === 'function') {
@@ -190,21 +291,17 @@
       if (!link) return;
 
       const href = String(link.getAttribute('href') || '').toLowerCase();
-      let eventName = href.startsWith('tel:')
+      const eventName = href.startsWith('tel:')
         ? 'phone_click'
         : href.startsWith('https://wa.me/')
           ? 'whatsapp_click'
           : '';
       if (!eventName) return;
-      eventName = qaEventName(eventName);
-
-      const payload = {
-        page_path: window.location.pathname,
-        language: document.documentElement.lang || 'en',
-      };
-      window.dataLayer.push({ event: eventName, ...payload });
-      if (window.VestedConsent.hasAnalyticsConsent()) {
-        window.gtag('event', eventName, payload);
+      const locale = document.documentElement.lang || 'en';
+      const payload = { page_path: window.location.pathname, language: locale, page_locale: locale };
+      if (window.VestedConsent.hasAnalyticsConsent()) track(eventName, payload);
+      else if (!window.__vestedAnalyticsScriptsLoaded) {
+        window.dataLayer.push({ event: qaEventName(eventName), preconsent: true });
       }
     });
   }

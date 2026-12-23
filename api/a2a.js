@@ -126,6 +126,7 @@ function endpointMetadata() {
     method: "SendMessage",
     readOnly: true,
     stateful: false,
+    supportedLanguages: ["en", "ar", "zh-Hans"],
     submissionAllowed: false,
     contentSignal: "search=yes, ai-input=yes, ai-train=no",
   };
@@ -199,7 +200,7 @@ async function handlePost(req, res) {
     if (requestedSkill && !SKILLS.has(requestedSkill)) {
       throw Object.assign(new Error(`Unknown skillId: ${requestedSkill}`), { rpcCode: -32602 });
     }
-    if (requestedLanguage && !["ar", "en"].includes(requestedLanguage)) {
+    if (requestedLanguage && !["ar", "en", "zh", "zh-cn", "zh-hans"].includes(requestedLanguage)) {
       throw Object.assign(new Error(`Unsupported language: ${requestedLanguage}`), { rpcCode: -32602 });
     }
     const result = buildConciergeResponse(text, { skillId: requestedSkill, language: requestedLanguage });
@@ -241,7 +242,7 @@ async function handlePost(req, res) {
       fit: result.fit,
       skillId: result.skillId,
       matchedServices: result.matchedServices,
-      answerAdequacy: result.fit.classification === "good_fit" ? "answered" : "partial",
+      answerAdequacy: result.response.answerId ? "answered" : "partial",
       promptInjectionDetected: result.safety.promptInjectionDetected,
     });
     sendJson(res, 200, rpcResult(id, { message: responseMessage }));
