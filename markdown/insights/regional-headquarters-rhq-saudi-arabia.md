@@ -22,7 +22,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/re
 ## Main Content
 ## Regional Headquarters (RHQ) Program in Saudi Arabia
 A Saudi regional headquarters (RHQ) manages activities across the region. MISA limits its direct revenue-generating operations to activities covered by the RHQ licence. Decide which management functions, decision rights and resources will actually move to the Kingdom, and assess any separate sales operations on their own terms.
-Published June 6, 2026 by Vested KSA
+Published June 6, 2026 by Vested KSA · Updated December 23, 2026
 ### What the RHQ program is
 MISA describes RHQ as a program inviting global companies to relocate regional headquarters to Saudi Arabia, established as a joint initiative between the Ministry of Investment and the Royal Commission for Riyadh City. MISA's FAQ describes the program as a joint initiative to position the Kingdom as a leading regional hub for multinational companies.
 ### Who should evaluate RHQ
@@ -41,10 +41,11 @@ MISA describes RHQ as a program inviting global companies to relocate regional h
 Common issues include treating RHQ as a branding exercise, underestimating local staffing and payroll setup, failing to define intercompany service flows, not preparing finance controls, or creating an entity that is not ready to support procurement and customer expectations.
 ### Vested KSA view
 RHQ can be powerful when it matches a genuine regional operating mandate. Before applying, leadership should decide which activities will move to Saudi Arabia, who owns decisions locally, what evidence supports the RHQ substance, and how the entity will run day to day.
+### What to prepare next
+Separate the regional management functions from the work invoiced to Saudi customers. Show which entity employs each team, signs the contract and issues the invoice.
+[Review the Saudi launch plan](https://vestedksa.com/saudi-market-entry)
 ### Official sources
-- [Invest Saudi - Regional Headquarters (RHQ)](https://eservices.misa.gov.sa/en/rhq)
-- [MISA Investor Guide 2026 - RHQ registration requirements](https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf)
-- [Invest Saudi - Investor Services Overview](https://eservices.misa.gov.sa/en/investorServicesOverview)
+- [MISA regional headquarters requirements, page 58](https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf#page=58)
 This guide is general information, not legal or tax advice. Confirm RHQ eligibility and obligations with MISA, ZATCA, and qualified advisers before filing.
 Considering an RHQ or Saudi regional operating base?
 [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
@@ -54,9 +55,8 @@ Considering an RHQ or Saudi regional operating base?
 
 ### Links
 
-- [Invest Saudi - Regional Headquarters (RHQ)](https://eservices.misa.gov.sa/en/rhq)
-- [MISA Investor Guide 2026 - RHQ registration requirements](https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf)
-- [Invest Saudi - Investor Services Overview](https://eservices.misa.gov.sa/en/investorServicesOverview)
+- [Review the Saudi launch plan](https://vestedksa.com/saudi-market-entry)
+- [MISA regional headquarters requirements, page 58](https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf#page=58)
 - [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
 - [Discuss these requirements](https://vestedksa.com/contact?service=launch)
 
@@ -81,7 +81,7 @@ Considering an RHQ or Saudi regional operating base?
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "dateModified": "2026-06-06",
+  "dateModified": "2026-12-23",
   "headline": "Regional Headquarters (RHQ) Program in Saudi Arabia",
   "mainEntityOfPage": "https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia"
 }

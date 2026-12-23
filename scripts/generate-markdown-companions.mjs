@@ -114,7 +114,8 @@ function escapeMarkdownTableCell(value) {
 }
 
 function absoluteUrl(href, canonical) {
-  if (!href || href.startsWith("#")) return href;
+  // Resolve in-page anchors against HTML, which owns the actual fragment IDs.
+  if (!href) return href;
   try {
     const parsed = new URL(href, canonical);
     return new Set(["http:", "https:", "mailto:", "tel:"]).has(parsed.protocol) ? parsed.toString() : "";

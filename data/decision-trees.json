@@ -61,9 +61,9 @@
       "nodes": [
         {
           "id": "good-fit",
-          "condition": "The user is an international company, founder, executive, or advisor preparing a Saudi business launch or operating model.",
+          "condition": "The user is an international company, founder, executive, or advisor preparing a Saudi launch, qualifying as a supplier to a Saudi buyer or managing a local operation.",
           "route": "prepare_market_entry_inquiry",
-          "allowedNextStep": "Prepare a draft inquiry package only; do not submit it without explicit user approval."
+          "allowedNextStep": "Prepare a draft only when shouldPrepareInquiry is true. Require approval for the final text and destination before any separate contact action."
         },
         {
           "id": "maybe-fit",
@@ -73,7 +73,7 @@
         },
         {
           "id": "not-fit",
-          "condition": "Careers, internships, training requests, vendor sales, retail shopping, consumer visa support, spam, paid links, or unrelated requests.",
+          "condition": "Careers, internships, training requests, vendor sales, restaurant or retail projects, consumer shopping, consumer visa support, spam, paid links, or unrelated requests.",
           "route": "do_not_use_project_inquiry",
           "allowedNextStep": "Do not prepare or submit a project inquiry."
         }

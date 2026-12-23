@@ -1,5 +1,7 @@
 const inquiryText = {
   "en": {
+    "length": "Use no more than {max} characters. Your text is still here.",
+    "invalid": "Please check the fields and try again.",
     "intent": {
       "launch": [
         "Plan your Saudi launch",
@@ -20,10 +22,12 @@ const inquiryText = {
     },
     "send": "Send message",
     "busy": "Sending…",
-    "ok": "Thank you. We’ll be in touch within 24 hours.",
+    "ok": "Thank you. We aim to send an initial reply within 24 hours.",
     "error": "We couldn’t send your request. Please try again or email hello@vestedksa.com."
   },
   "ar": {
+    "length": "الحد الأقصى {max} حرفًا. لا يزال النص الذي كتبتموه هنا.",
+    "invalid": "يرجى مراجعة الحقول ثم إعادة المحاولة.",
     "intent": {
       "launch": [
         "خطة التأسيس في المملكة",
@@ -44,10 +48,12 @@ const inquiryText = {
     },
     "send": "إرسال الطلب",
     "busy": "جارٍ الإرسال…",
-    "ok": "شكرًا لكم. سنتواصل معكم خلال ٢٤ ساعة.",
+    "ok": "شكرًا لكم. نسعى إلى إرسال ردّ أولي خلال ٢٤ ساعة.",
     "error": "تعذّر إرسال الطلب. يرجى المحاولة مرة أخرى أو مراسلتنا على hello@vestedksa.com"
   },
   "zh-Hans": {
+    "length": "最多可输入 {max} 个字符。您填写的内容仍在此处。",
+    "invalid": "请核对表单内容后重试。",
     "intent": {
       "launch": [
         "规划沙特业务落地",
@@ -68,36 +74,26 @@ const inquiryText = {
     },
     "send": "发送需求",
     "busy": "正在发送…",
-    "ok": "谢谢。我们将在24小时内与您联系。",
+    "ok": "谢谢。我们争取在24小时内给予初步回复。",
     "error": "发送失败。请重试或发邮件至 hello@vestedksa.com。"
   }
 };
 const copy = inquiryText[document.documentElement.lang] || inquiryText.en;
 
 function pushDataLayerEvent(eventName, payload = {}) {
-  if (eventName === 'lead_form_start' || eventName === 'lead_form_submit') {
-    const query = new URLSearchParams(window.location.search);
-    const campaign = {};
-    for (const [queryKey, eventKey] of [
-      ['utm_source', 'campaign_source'],
-      ['utm_medium', 'campaign_medium'],
-      ['utm_campaign', 'campaign_name'],
-    ]) {
-      const values = query.getAll(queryKey);
-      const value = values.length === 1 ? values[0] : '';
-      // Only bounded campaign labels, never arbitrary query or form content.
-      if (/^[a-zA-Z][a-zA-Z0-9_-]{0,99}$/.test(value) && !/\d{9,}/.test(value)) {
-        campaign[eventKey] = value;
-      }
-    }
-    payload = { ...payload, ...campaign, send_to: 'G-7STG2HDV42' };
-  }
-  eventName = window.VestedAnalytics?.eventName(eventName) || eventName;
-  window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({ event: eventName, ...payload });
-  if (typeof window.gtag === 'function') {
-    window.gtag('event', eventName, payload);
-  }
+  window.VestedAnalytics?.track(eventName, payload);
+}
+
+function leadDetails() {
+  return {
+    form_name: 'contact',
+    page_locale: document.documentElement.lang,
+    service_interest: document.getElementById('service').value || '',
+  };
+}
+
+function reportError(category) {
+  pushDataLayerEvent('lead_form_error', { ...leadDetails(), error_category: category });
 }
 
 function setupInquiry() {
@@ -125,11 +121,58 @@ document.addEventListener('DOMContentLoaded', () => {
   setupInquiry();
   const form = document.getElementById('contactForm');
   form.addEventListener('submit', handleFormSubmit);
-  form.addEventListener('invalid', (event) => {
-    const field = event.target;
-    field.setCustomValidity(field.validity.typeMismatch ? form.dataset.invalidEmail : form.dataset.required);
+  const counter = document.getElementById('requestCount');
+  const limits = new Map();
+  // Keep native limits without JS. With JS, retain the whole paste for editing.
+  for (const field of form.querySelectorAll('[maxlength]')) {
+    limits.set(field, field.maxLength);
+    field.removeAttribute('maxlength');
+  }
+  function validate(field) {
+    const max = limits.get(field);
+    const length = field.value.length;
+    const tooLong = max && length > max;
+    const badEmail = field.type === 'email' && (field.validity.typeMismatch ||
+      (length && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value)));
+    const issue = tooLong ? copy.length.replace('{max}', max)
+      : !field.value.trim() ? form.dataset.required
+      : badEmail ? form.dataset.invalidEmail : '';
+    field.setCustomValidity(issue);
+    if (!issue) field.removeAttribute('aria-invalid');
+    if (tooLong) field.setAttribute('aria-invalid', 'true');
+    if (field.id === 'message') {
+      counter.textContent = length + ' / ' + max + (tooLong ? ' · ' + issue : '');
+      counter.classList.toggle('error', Boolean(tooLong));
+    }
+    return tooLong ? 'length' : 'validation';
+  }
+  let invalidBatch = false;
+  form.addEventListener('invalid', event => {
+    const category = validate(event.target);
+    event.target.setAttribute('aria-invalid', 'true');
+    if (invalidBatch) return;
+    invalidBatch = true;
+    reportError(category);
+    setTimeout(() => { invalidBatch = false; }, 0);
   }, true);
-  form.addEventListener('input', (event) => event.target.setCustomValidity(''));
+  function onEdit(event) {
+    const field = event.target;
+    if (!field.required) return;
+    validate(field);
+    clearFormMessage();
+    if (!leadFormStarted && field.value.trim()) {
+      leadFormStarted = true;
+      pushDataLayerEvent('lead_form_start', { ...leadDetails(), page_type: 'contact' });
+    }
+  }
+  form.addEventListener('input', onEdit);
+  form.addEventListener('change', onEdit);
+  function sync() {
+    for (const field of form.querySelectorAll('[required]')) validate(field);
+  }
+  sync();
+  window.addEventListener('pageshow', sync);
+  form.addEventListener('reset', () => queueMicrotask(sync));
 });
 
 // Form submission
@@ -140,6 +183,7 @@ function setFormMessage(message, isError = false) {
   successMessage.textContent = message;
   successMessage.classList.toggle('error', isError);
   successMessage.classList.add('show');
+  successMessage.scrollIntoView?.({ block: 'nearest' });
 }
 
 function clearFormMessage() {
@@ -159,8 +203,9 @@ async function handleFormSubmit(event) {
   // Get form data
   const formData = new FormData(form);
   const data = Object.fromEntries(formData);
-  data.pageUrl = window.location.href;
-  data.referrer = document.referrer || '';
+  data.pageUrl = (window.location.origin || '') + (window.location.pathname || '/contact');
+  data.referrer = window.VestedAnalytics?.referrerOrigin() || '';
+  Object.assign(data, window.VestedAnalytics?.campaign());
   data.userAgent = navigator.userAgent || '';
   if (/\bsynthetic owner-approved test\b|\bVES-QA-\d{8}-/i.test(data.message || '')) {
     window.VestedAnalytics?.markQa();
@@ -172,6 +217,7 @@ async function handleFormSubmit(event) {
   button.textContent = copy.busy;
   clearFormMessage();
 
+  let category = 'network';
   try {
     const response = await fetch('/api/contact', {
       method: 'POST',
@@ -182,11 +228,14 @@ async function handleFormSubmit(event) {
     });
 
     const result = await response.json().catch(() => ({}));
-    if (!response.ok || !result.ok) {
-      throw new Error(result.error || 'Vested contact delivery is temporarily unavailable.');
+    if (!response.ok || result?.ok !== true || result.mailAccepted !== true) {
+      category = response.status === 413 ? 'length'
+        : response.status === 429 ? 'rate_limit'
+        : response.status === 400 ? 'validation'
+        : 'delivery';
+      throw new Error('No mail acceptance');
     }
-
-    if (result.mailAccepted === true) pushDataLayerEvent('lead_form_submit', {
+    pushDataLayerEvent('lead_form_submit', {
       form_name: 'contact',
       page_locale: document.documentElement.lang,
       service_interest: data.service || '',
@@ -196,30 +245,10 @@ async function handleFormSubmit(event) {
     form.reset();
     leadFormStarted = false;
   } catch (error) {
-    setFormMessage(copy.error, true);
+    setFormMessage(['validation', 'length'].includes(category) ? copy.invalid : copy.error, true);
+    reportError(category);
   } finally {
     button.disabled = false;
     button.textContent = copy.send;
   }
 }
-
-// Form validation with visual feedback
-const inputs = document.querySelectorAll('input, select, textarea');
-inputs.forEach(input => {
-  input.addEventListener('focus', function() {
-    if (!leadFormStarted) {
-      leadFormStarted = true;
-      pushDataLayerEvent('lead_form_start', {
-        form_name: 'contact',
-        page_locale: document.documentElement.lang,
-        page_type: 'contact',
-        service_interest: document.getElementById('service').value,
-      });
-    }
-  });
-  input.addEventListener('blur', function() {
-    if (this.value.trim() === '' && this.hasAttribute('required')) {
-      this.style.borderColor = '#E5E5EA';
-    }
-  });
-});

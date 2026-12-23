@@ -29,14 +29,13 @@
   <link rel="manifest" href="/manifest.json">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-  <link rel="preload" as="image" href="/assets/hero-market-entry-2026.jpg" fetchpriority="high">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link href="/assets/business.css" rel="stylesheet">
-  <script src="/analytics-loader.js?v=20260822-3"></script>
-  <script src="/language-switcher.js?v=20261221-2" defer></script>
-  <script src="/assets/business.js?v=20261221-2" defer></script>
+  <link rel="preload" as="image" type="image/webp" media="(max-width: 767px)" href="/assets/hero-800.webp" fetchpriority="high">
+  <link rel="preload" as="image" type="image/webp" media="(min-width: 768px)" href="/assets/hero-1440.webp" fetchpriority="high">
+  <link rel="preload" as="font" href="/assets/fonts/noto-sans-arabic.woff2" type="font/woff2" crossorigin>
+  <link href="/assets/business.css?v=20261223-1" rel="stylesheet">
+  <script src="/analytics-loader.js?v=20261223-1"></script>
+  <script src="/language-switcher.js?v=20261223-1" defer></script>
+  <script src="/assets/business.js?v=20261223-1" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -54,7 +53,7 @@
       "name": "Saudi Arabia"
     },
     "knowsLanguage": ["en", "ar", "zh-Hans"],
-    "description": "Vested KSA is a Saudi market-entry and operations partner for international companies entering, establishing, hiring, registering vendors, and operating locally in Saudi Arabia.",
+    "description": "Vested KSA is a Saudi market-entry and operations partner for international companies entering, establishing, hiring, qualifying as suppliers to Saudi buyers, and operating locally in Saudi Arabia.",
     "email": "hello@vestedksa.com",
     "telephone": "+966500067865",
     "address": {
@@ -85,12 +84,17 @@
       <a href="/ar#faq">الأسئلة الشائعة</a>
     </div>
     <a class="contact-link" href="/ar/contact">تواصلوا معنا</a>
+    <div class="vested-language-switcher vested-language-switcher--desktop" role="group" aria-label="اللغة" dir="ltr">
+      <a class="vested-language-link" href="/" lang="en" hreflang="en" aria-label="EN English">EN</a>
+      <a class="vested-language-link is-active" href="/ar" lang="ar" hreflang="ar" aria-label="العربية" aria-current="page">ع</a>
+      <a class="vested-language-link" href="/zh" lang="zh-Hans" hreflang="zh-Hans" aria-label="简体中文">中文</a>
+    </div>
   </div></nav>
   <main id="main-content">
     <section class="hero"><div class="hero-inner">
       <div class="intro">
         <h1>فريقكم المحلي في السعودية</h1>
-        <p>نتولى للشركات الدولية إجراءات التأسيس ومتابعة التراخيص والأعمال الإدارية اليومية، ونوفّر لعملائها في المملكة جهة تواصل محلية.</p>
+        <p>نساعدكم من الرياض على بدء أعمالكم في أنحاء المملكة، ومتابعة طلبات المشترين وإدارة المهام اليومية. وتبقى قرارات التعاقد والإنفاق والتوظيف بيدكم.</p>
       </div>
       <div class="scene" aria-hidden="true"></div>
     </div></section>
@@ -116,7 +120,7 @@
           <h2>ما الذي يلزم قبل بدء النشاط؟</h2>
           <p class="description">نبدأ بتحديد طبيعة نشاطكم والموعد المستهدف. نراجع معكم متطلبات التسجيل والتراخيص، وننسّق تجهيز المستندات ونتابع الإجراءات مع الجهات المعنية حتى إتمامها.</p>
           <a class="action" href="/ar/contact?service=launch">ناقشوا خطة التأسيس معنا</a>
-          <a class="resource" href="/ksa-entry-checklist-ar.txt" download>تحميل قائمة متطلبات دخول السوق</a>
+          <a href="/ksa-90-day-launch-plan-ar.txt" class="resource" download>تحميل خطة أول 90 يومًا</a>
         </div>
         <aside class="sample">
           <h3>مثال على تعيين أول موظف</h3>
@@ -125,6 +129,7 @@
             <li>تحديد المسؤول عن العقد والراتب وتجهيز مكان العمل.</li>
             <li>حصر القرارات التي تتطلب موافقة الإدارة الرئيسية.</li>
           </ul>
+          <a href="/ar/saudi-market-entry" class="resource">اطّلعوا على نموذج لخطة بدء مشروع هندسي</a>
         </aside>
       </div>
     </section>
@@ -144,6 +149,7 @@
             <li>مطابقة اسم الشركة في الخطاب البنكي والفاتورة.</li>
             <li>متابعة النواقص مع العميل وفريقكم حتى استكمالها.</li>
           </ul>
+          <a href="/ar/saudi-supplier-qualification" class="resource">اطّلعوا على مثال لمراجعة عرض سعر معدات</a>
         </aside>
       </div>
     </section>
@@ -163,6 +169,7 @@
             <li>فواتير الموردين التي تختلف عن أوامر الشراء.</li>
             <li>القرارات المعلّقة والمسؤول عن كل قرار والموعد القادم.</li>
           </ul>
+          <a href="/ar/saudi-managed-operations" class="resource">اطّلعوا على نموذج للتقرير الأسبوعي</a>
         </aside>
       </div>
     </section>
@@ -181,42 +188,42 @@
         <details>
           <summary>تأسيس الشركات</summary>
           <p>نرتّب خطوات التأسيس وننسّق الطلبات والترجمات والتوقيعات.</p>
-          <a href="/ar/contact?service=formation">استفسروا عن هذه الخدمة</a>
+          <a href="/ar/contact?service=formation">استفسروا عن هذه الخدمة</a> · <a href="/ar/services#formation">تفاصيل الخدمة</a>
         </details>
         <details>
           <summary>إدارة العمليات</summary>
           <p>نوزّع المهام ونتابع المواعيد ونرفع التقارير للإدارة الرئيسية.</p>
-          <a href="/ar/contact?service=operations">استفسروا عن هذه الخدمة</a>
+          <a href="/ar/contact?service=operations">استفسروا عن هذه الخدمة</a> · <a href="/ar/services#operations">تفاصيل الخدمة</a>
         </details>
         <details>
           <summary>التوظيف والرواتب</summary>
           <p>ننسّق مستندات التوظيف وسجلات الموظفين وبيانات الرواتب.</p>
-          <a href="/ar/contact?service=hr">استفسروا عن هذه الخدمة</a>
+          <a href="/ar/contact?service=hr">استفسروا عن هذه الخدمة</a> · <a href="/ar/services#hr">تفاصيل الخدمة</a>
         </details>
         <details>
           <summary>المحاسبة والشؤون المالية</summary>
           <p>نتابع الفواتير واعتمادات الدفع ومواعيد التقارير مع فريقكم المالي.</p>
-          <a href="/ar/contact?service=finance">استفسروا عن هذه الخدمة</a>
+          <a href="/ar/contact?service=finance">استفسروا عن هذه الخدمة</a> · <a href="/ar/services#finance">تفاصيل الخدمة</a>
         </details>
         <details>
           <summary>تنسيق الشؤون القانونية والامتثال</summary>
           <p>نجمع المستندات ونتابع التجديدات وننسّق مع المختصين عند الحاجة.</p>
-          <a href="/ar/contact?service=legal">استفسروا عن هذه الخدمة</a>
+          <a href="/ar/contact?service=legal">استفسروا عن هذه الخدمة</a> · <a href="/ar/services#legal">تفاصيل الخدمة</a>
         </details>
         <details>
           <summary>المكاتب والمرافق</summary>
           <p>نقارن خيارات المكاتب وننسّق التجهيز والصيانة.</p>
-          <a href="/ar/contact?service=workspace">استفسروا عن هذه الخدمة</a>
+          <a href="/ar/contact?service=workspace">استفسروا عن هذه الخدمة</a> · <a href="/ar/services#workspace">تفاصيل الخدمة</a>
         </details>
         <details>
           <summary>الدعم والخدمات اللوجستية</summary>
           <p>ننظّم التنقلات والزيارات ونتابع الإجراءات الإدارية.</p>
-          <a href="/ar/contact?service=logistics">استفسروا عن هذه الخدمة</a>
+          <a href="/ar/contact?service=logistics">استفسروا عن هذه الخدمة</a> · <a href="/ar/services#logistics">تفاصيل الخدمة</a>
         </details>
         <details>
           <summary>تسجيل الموردين</summary>
           <p>نجهز مستندات التسجيل ونتابع إجراءات التأهيل لدى العملاء.</p>
-          <a href="/ar/contact?service=vendor">استفسروا عن هذه الخدمة</a>
+          <a href="/ar/contact?service=vendor">استفسروا عن هذه الخدمة</a> · <a href="/ar/services#vendor">تفاصيل الخدمة</a>
         </details>
       </div>
     </div></section>
@@ -243,7 +250,7 @@
     <a href="/ar/terms">الشروط</a>
     <a href="https://www.linkedin.com/company/vested-ksa/" dir="ltr">LinkedIn</a>
   </div></footer>
-  <div class="cookie-banner" id="cookieBanner">
+  <div class="cookie-banner" id="cookieBanner" role="region" aria-label="تفضيلات ملفات تعريف الارتباط">
     <p>هل تسمحون باستخدام ملفات تعريف الارتباط التحليلية لفهم استخدام الموقع؟</p>
     <div class="cookie-banner-buttons">
       <button type="button" id="cookieAccept">قبول</button>

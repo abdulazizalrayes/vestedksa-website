@@ -22,7 +22,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/va
 ## Main Content
 ## VAT and Zakat in Saudi Arabia
 Tax readiness should be designed before the first invoice, employee, or supplier payment. Saudi VAT, Zakat, and income-tax workflows affect pricing, contracts, accounting systems, and management reporting from day one.
-Published June 6, 2026 by Vested KSA
+Published June 6, 2026 by Vested KSA · Updated December 23, 2026
 ### VAT registration
 For Saudi residents, VAT registration is generally mandatory if taxable supplies exceeded SAR 375,000 in the past 12 months or are expected to exceed that amount in the next 12 months. Residents may qualify for voluntary registration if taxable supplies or taxable expenses exceed SAR 187,500 over a 12-month period. Nonresidents liable to pay Saudi VAT on supplies they make or receive in the Kingdom must register regardless of the amount. ZATCA issues a VAT account number after registration.
 ### Zakat registration
@@ -43,6 +43,9 @@ ZATCA's Zakat journey explains that a Taxpayer Identification Number is generate
 5. How will approvals and payment records be stored for audit?
 ### Vested KSA view
 The strongest finance setup is boring in the best way: one tax owner, one clean filing calendar, one source of truth for invoices and supporting documents, and payment controls that headquarters can review without chasing local context.
+### What to prepare next
+For each reporting period, assign responsibility for missing invoices, reconciliation and review. Keep filing decisions with the company and its appointed advisers.
+[See how local operations are managed](https://vestedksa.com/saudi-managed-operations)
 ### Official sources
 - [ZATCA FAQ - VAT registration thresholds](https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?page=FAQ_024)
 - [ZATCA - VAT Journey](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/tax-journey.aspx)
@@ -57,6 +60,7 @@ Need a Saudi finance and tax readiness plan?
 
 ### Links
 
+- [See how local operations are managed](https://vestedksa.com/saudi-managed-operations)
 - [ZATCA FAQ - VAT registration thresholds](https://zatca.gov.sa/en/HelpCenter/FAQs/Pages/FAQArchiveEservices.aspx?page=FAQ_024)
 - [ZATCA - VAT Journey](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/tax-journey.aspx)
 - [ZATCA - Zakat Journey](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/zakat-journey.aspx)
@@ -85,7 +89,7 @@ Need a Saudi finance and tax readiness plan?
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "dateModified": "2026-06-06",
+  "dateModified": "2026-12-23",
   "headline": "VAT and Zakat in Saudi Arabia",
   "mainEntityOfPage": "https://vestedksa.com/insights/vat-zakat-saudi-arabia"
 }

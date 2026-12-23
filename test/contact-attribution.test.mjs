@@ -104,7 +104,7 @@ test('every Vested homepage has three local paths plus combined intake and eight
     const homepage = fs.readFileSync(new URL('../' + prefix + 'index.html', import.meta.url), 'utf8');
     const form = fs.readFileSync(new URL('../' + prefix + 'contact.html', import.meta.url), 'utf8');
     assert.ok(form.includes('action="/api/contact" method="post"'));
-    assert.ok(form.includes('src="/assets/inquiry.js"'));
+    assert.ok(form.includes('src="/assets/inquiry.js?v=20261223-1"'));
     for (const service of ['launch','operations','vendor','combined','formation','hr','finance','legal','workspace','logistics']) {
       assert.ok(homepage.includes('href="/' + prefix + 'contact?service=' + service + '"'));
       assert.ok(form.includes('value="' + service + '"'));

@@ -20,6 +20,39 @@
   ],
   "redirects": [
     {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.vestedksa.com"
+        }
+      ],
+      "destination": "https://vestedksa.com/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(ar|zh)/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.vestedksa.com"
+        }
+      ],
+      "destination": "https://vestedksa.com/:lang",
+      "permanent": true
+    },
+    {
+      "source": "/:path+.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.vestedksa.com"
+        }
+      ],
+      "destination": "https://vestedksa.com/:path",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
@@ -195,15 +228,6 @@
     },
     {
       "source": "/(.*)\\.(ico|png|jpg|jpeg|gif|svg|webp|woff|woff2)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/assets/:path*",
       "headers": [
         {
           "key": "Cache-Control",

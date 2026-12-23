@@ -22,7 +22,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/sa
 ## Main Content
 ## 沙特电子发票与财务内控
 做好财务准备还需考虑税务登记以外的工作。国际企业应在沙特发生第一笔交易前确定开票流程、审批记录的留存方式、文件负责人以及所用系统。
-Vested KSA 发布于 2026 年 6 月 18 日
+Vested KSA 发布于 2026 年 6 月 18 日，更新于 2026 年 12 月 23 日
 ### 为什么要在开业计划中考虑电子发票？
 沙特天课、税务和海关总局（ZATCA）通过 Fatoorah 计划分两个阶段推行电子发票。第一阶段涵盖电子发票的开具和记录保存。第二阶段分批实施，要求纳入各批次的纳税人对接 ZATCA 系统，并满足相应的技术及业务要求。
 在沙特开展新业务时，除了确认企业是否属于当前实施批次，还应评估随着业务增长，财务体系能否支持合规开票、准确记账、税务复核、客户准入手续和审计资料调取。
@@ -43,6 +43,9 @@ Vested KSA 发布于 2026 年 6 月 18 日
 5. 总部和沙特团队使用的财务数据不一致。
 ### Vested KSA 观点
 最好在取得首笔收入前就设计好财务流程。保持系统简洁，指定一名总负责人，并随业务进展及时留存凭证，确保每张发票、每家供应商、每笔付款和每项税务流程都能向当地相关方和总部解释清楚。
+### 下一步准备什么
+发票被退回时，记录发票编号、异常原因和更正审批人，并指定专人在下一批开票前复核结果。
+[查看本地运营分工示例](https://vestedksa.com/zh/saudi-managed-operations)
 ### 官方资料
 - [沙特天课、税务和海关总局（ZATCA）｜电子发票](https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx)
 - [沙特天课、税务和海关总局（ZATCA）｜什么是电子发票？](https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/What-is-e-invoicing.aspx)
@@ -56,6 +59,7 @@ Vested KSA 发布于 2026 年 6 月 18 日
 
 ### Links
 
+- [查看本地运营分工示例](https://vestedksa.com/zh/saudi-managed-operations)
 - [沙特天课、税务和海关总局（ZATCA）｜电子发票](https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx)
 - [沙特天课、税务和海关总局（ZATCA）｜什么是电子发票？](https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/What-is-e-invoicing.aspx)
 - [沙特天课、税务和海关总局（ZATCA）｜实施阶段](https://zatca.gov.sa/en/E-Invoicing/Introduction/Pages/Roll-out-phases.aspx)
@@ -83,7 +87,7 @@ Vested KSA 发布于 2026 年 6 月 18 日
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "dateModified": "2026-06-18",
+  "dateModified": "2026-12-23",
   "headline": "沙特电子发票与财务内控",
   "mainEntityOfPage": "https://vestedksa.com/zh/insights/saudi-e-invoicing-operating-controls"
 }

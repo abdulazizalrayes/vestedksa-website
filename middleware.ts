@@ -6,6 +6,7 @@ import {
   resolveSidecarEntry,
   selectRepresentation,
 } from './lib/markdown-negotiation.cjs';
+import { isQaRequest } from './lib/qa-traffic.cjs';
 import { MARKDOWN_ROUTES } from './markdown-routes';
 
 const manifest = {
@@ -20,6 +21,9 @@ export const config = {
     '/zh/:path*',
     '/about',
     '/services',
+    '/saudi-market-entry',
+    '/saudi-supplier-qualification',
+    '/saudi-managed-operations',
     '/why-saudi',
     '/ethics',
     '/insights',
@@ -33,6 +37,9 @@ export const config = {
     '/zh.md',
     '/about.md',
     '/services.md',
+    '/saudi-market-entry.md',
+    '/saudi-supplier-qualification.md',
+    '/saudi-managed-operations.md',
     '/why-saudi.md',
     '/ethics.md',
     '/insights.md',
@@ -74,6 +81,7 @@ function markdownRewrite(request: Request, entry: (typeof MARKDOWN_ROUTES)[numbe
   const destination = new URL('/api/markdown', request.url);
   destination.searchParams.set('path', entry.path);
   if (direct) destination.searchParams.set('direct', '1');
+  if (isQaRequest({ pageUrl: request.url })) destination.searchParams.set('qa', '1');
   return rewrite(destination);
 }
 
@@ -113,9 +121,10 @@ function surfaceAction(pathname: string, userAgentClass: string) {
 }
 
 function recordTelemetry(request: Request, action: string) {
-  if (!action) return;
+  if (!action || request.method !== 'GET') return;
   const url = new URL(request.url);
   const userAgentClass = classifyUserAgent(request.headers.get('user-agent') || '');
+  if (userAgentClass === 'validation-probe' || isQaRequest({ pageUrl: request.url })) return;
   const record = {
     type: 'agent_surface_event',
     timestamp: new Date().toISOString(),
@@ -161,11 +170,9 @@ export default function middleware(request: Request) {
   const sidecarEntry = resolveSidecarEntry(url.pathname, manifest);
 
   if (directEntry) {
-    recordTelemetry(request, 'markdown_representation_read');
     return markdownRewrite(request, directEntry, true);
   }
   if (sidecarEntry) {
-    recordTelemetry(request, 'markdown_representation_read');
     return markdownRewrite(request, sidecarEntry, true);
   }
   if (!entry) {
@@ -176,13 +183,11 @@ export default function middleware(request: Request) {
 
   const selected = selectRepresentation(request.headers.get('accept'));
   if (selected === 'markdown') {
-    recordTelemetry(request, 'markdown_representation_read');
     return markdownRewrite(request, entry, false);
   }
-  const userAgentClass = classifyUserAgent(request.headers.get('user-agent') || '');
-  recordTelemetry(request, surfaceAction(url.pathname, userAgentClass));
   if (selected === 'not-acceptable') {
     return new Response(null, { status: 406, headers: htmlHeaders(entry) });
   }
+  recordTelemetry(request, surfaceAction(entry.path, classifyUserAgent(request.headers.get('user-agent') || '')));
   return next({ headers: htmlHeaders(entry) });
 }

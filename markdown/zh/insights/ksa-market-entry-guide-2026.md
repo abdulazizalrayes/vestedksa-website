@@ -22,7 +22,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/ks
 ## Main Content
 ## 2026 年沙特市场进入指南
 本指南帮助国际企业选择进入沙特市场的方式，明确前期准备工作，帮助团队在前 90 天按计划推进运营。
-Vested KSA 于 2026 年 6 月 2 日发布，2026 年 6 月 6 日更新
+Vested KSA 发布于 2026 年 6 月 2 日，更新于 2026 年 12 月 23 日
 ### 1. 先理清运营方式，再选择实体
 多数市场进入项目出现延误，是因为企业在明确运营模式之前就着手办理手续。选择架构前，先确定首位沙特客户、收入来源、本地业务、所需团队和采购渠道，并明确哪些决策由总部保留，哪些授权给当地团队。
 **可以用一个简单的方法来判断。** 如果还说不清前 90 天要在当地做什么，现在选择实体形式可能为时过早。
@@ -57,8 +57,11 @@ Vested KSA 于 2026 年 6 月 2 日发布，2026 年 6 月 6 日更新
 - [沙特地区总部计划](https://vestedksa.com/zh/insights/regional-headquarters-rhq-saudi-arabia)
 - [沙特供应商注册指南（沙特阿美、沙特基础工业公司、NEOM 及公共投资基金旗下企业）](https://vestedksa.com/zh/insights/saudi-vendor-registration-aramco-pif)
 - [国际企业的沙特就业本地化与 Nitaqat 计划](https://vestedksa.com/zh/insights/saudization-nitaqat-hr-saudi-arabia)
+### 下一步准备什么
+先确定首个业务节点。签订合同、首位员工入职和开具第一张发票各有不同的准备工作。
+[查看沙特业务启动计划](https://vestedksa.com/zh/saudi-market-entry)
 ### 官方资料
-- [投资沙特（Invest Saudi）｜投资者服务概览](https://eservices.misa.gov.sa/en/investorServicesOverview)
+- [沙特投资部投资者指南](https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf)
 - [沙特商务部｜设立有限责任公司](https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=99)
 - [沙特天课、税务和海关总局（ZATCA）｜增值税办理流程](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/tax-journey.aspx)
 - [Qiwa 平台｜Nitaqat 计划](https://www.qiwa.sa/en/business-owners/manage-establishment/what-nitaqat-and-how-it-calculated)
@@ -78,7 +81,8 @@ Vested KSA 于 2026 年 6 月 2 日发布，2026 年 6 月 6 日更新
 - [沙特地区总部计划](https://vestedksa.com/zh/insights/regional-headquarters-rhq-saudi-arabia)
 - [沙特供应商注册指南（沙特阿美、沙特基础工业公司、NEOM 及公共投资基金旗下企业）](https://vestedksa.com/zh/insights/saudi-vendor-registration-aramco-pif)
 - [国际企业的沙特就业本地化与 Nitaqat 计划](https://vestedksa.com/zh/insights/saudization-nitaqat-hr-saudi-arabia)
-- [投资沙特（Invest Saudi）｜投资者服务概览](https://eservices.misa.gov.sa/en/investorServicesOverview)
+- [查看沙特业务启动计划](https://vestedksa.com/zh/saudi-market-entry)
+- [沙特投资部投资者指南](https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf)
 - [沙特商务部｜设立有限责任公司](https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=99)
 - [沙特天课、税务和海关总局（ZATCA）｜增值税办理流程](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/tax-journey.aspx)
 - [Qiwa 平台｜Nitaqat 计划](https://www.qiwa.sa/en/business-owners/manage-establishment/what-nitaqat-and-how-it-calculated)
@@ -107,7 +111,7 @@ Vested KSA 于 2026 年 6 月 2 日发布，2026 年 6 月 6 日更新
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "dateModified": "2026-06-06",
+  "dateModified": "2026-12-23",
   "headline": "2026 年沙特市场进入指南",
   "mainEntityOfPage": "https://vestedksa.com/zh/insights/ksa-market-entry-guide-2026"
 }

@@ -14,7 +14,13 @@ Count distinct, verified company inquiries in the sales record. Qualify only aft
 
 The revised lead_form_submit signals SMTP acceptance only. Earlier client successes can include filtered submissions. Keep language switches, downloads, email, phone and WhatsApp clicks diagnostic. Never add overlapping CTA events together.
 
+Use `page_locale` (en, ar, zh-Hans) for reporting. Map the legacy `language` parameter and zh code when comparing older data. Use `npm run report:genuine-conversions` with aggregate rows for diagnostics. Optional verified, deduplicated sales counts come only from a separate owner-reviewed aggregate. Unknown values remain null. Never add stages to one another.
+
+Review by segment and language at 28 and 56 days after release. Compare non-overlapping windows, separating search impressions, AI placements, accepted forms, verified contacts, qualified projects, meetings, proposals and wins. Keep clicks to email, WhatsApp and phone distinct from actual replies. Exclude restaurants and retail from prospect counts. Count recurring needs or substantial projects with a credible organization, sponsor and next decision. Keep company names out of analytics.
+
 Supporting events
+- `service_path_select`
+- `lead_form_error`
 
 - `lead_form_start`
 - `lead_cta_click`

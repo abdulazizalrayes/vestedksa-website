@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://vestedksa.com/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh" />
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/ar</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh" />
@@ -19,7 +19,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/zh</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh" />
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/about</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/about" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/about" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/about" />
@@ -35,7 +35,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/ar/about</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/about" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/about" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/about" />
@@ -43,7 +43,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/zh/about</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/about" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/about" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/about" />
@@ -51,7 +51,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/services</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/services" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/services" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/services" />
@@ -59,7 +59,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/ar/services</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/services" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/services" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/services" />
@@ -67,15 +67,87 @@
   </url>
   <url>
     <loc>https://vestedksa.com/zh/services</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/services" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/services" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/services" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vestedksa.com/services" />
   </url>
   <url>
+    <loc>https://vestedksa.com/saudi-market-entry</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/saudi-market-entry" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/saudi-market-entry" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/saudi-market-entry" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vestedksa.com/saudi-market-entry" />
+  </url>
+  <url>
+    <loc>https://vestedksa.com/ar/saudi-market-entry</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/saudi-market-entry" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/saudi-market-entry" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/saudi-market-entry" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vestedksa.com/saudi-market-entry" />
+  </url>
+  <url>
+    <loc>https://vestedksa.com/zh/saudi-market-entry</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/saudi-market-entry" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/saudi-market-entry" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/saudi-market-entry" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vestedksa.com/saudi-market-entry" />
+  </url>
+  <url>
+    <loc>https://vestedksa.com/saudi-supplier-qualification</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/saudi-supplier-qualification" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/saudi-supplier-qualification" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/saudi-supplier-qualification" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vestedksa.com/saudi-supplier-qualification" />
+  </url>
+  <url>
+    <loc>https://vestedksa.com/ar/saudi-supplier-qualification</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/saudi-supplier-qualification" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/saudi-supplier-qualification" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/saudi-supplier-qualification" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vestedksa.com/saudi-supplier-qualification" />
+  </url>
+  <url>
+    <loc>https://vestedksa.com/zh/saudi-supplier-qualification</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/saudi-supplier-qualification" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/saudi-supplier-qualification" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/saudi-supplier-qualification" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vestedksa.com/saudi-supplier-qualification" />
+  </url>
+  <url>
+    <loc>https://vestedksa.com/saudi-managed-operations</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/saudi-managed-operations" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/saudi-managed-operations" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/saudi-managed-operations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vestedksa.com/saudi-managed-operations" />
+  </url>
+  <url>
+    <loc>https://vestedksa.com/ar/saudi-managed-operations</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/saudi-managed-operations" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/saudi-managed-operations" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/saudi-managed-operations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vestedksa.com/saudi-managed-operations" />
+  </url>
+  <url>
+    <loc>https://vestedksa.com/zh/saudi-managed-operations</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/saudi-managed-operations" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/saudi-managed-operations" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/saudi-managed-operations" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vestedksa.com/saudi-managed-operations" />
+  </url>
+  <url>
     <loc>https://vestedksa.com/why-saudi</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/why-saudi" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/why-saudi" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/why-saudi" />
@@ -83,7 +155,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/ar/why-saudi</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/why-saudi" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/why-saudi" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/why-saudi" />
@@ -91,7 +163,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/zh/why-saudi</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/why-saudi" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/why-saudi" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/why-saudi" />
@@ -147,7 +219,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/insights/ksa-market-entry-guide-2026</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/ksa-market-entry-guide-2026" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/ksa-market-entry-guide-2026" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/ksa-market-entry-guide-2026" />
@@ -155,7 +227,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/ar/insights/ksa-market-entry-guide-2026</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/ksa-market-entry-guide-2026" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/ksa-market-entry-guide-2026" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/ksa-market-entry-guide-2026" />
@@ -163,7 +235,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/zh/insights/ksa-market-entry-guide-2026</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/ksa-market-entry-guide-2026" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/ksa-market-entry-guide-2026" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/ksa-market-entry-guide-2026" />
@@ -171,7 +243,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/insights/foreign-ownership-saudi-arabia</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/foreign-ownership-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/foreign-ownership-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/foreign-ownership-saudi-arabia" />
@@ -179,7 +251,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/ar/insights/foreign-ownership-saudi-arabia</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/foreign-ownership-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/foreign-ownership-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/foreign-ownership-saudi-arabia" />
@@ -187,7 +259,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/zh/insights/foreign-ownership-saudi-arabia</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/foreign-ownership-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/foreign-ownership-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/foreign-ownership-saudi-arabia" />
@@ -195,7 +267,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/misa-licensing-commercial-registration-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/misa-licensing-commercial-registration-saudi-arabia" />
@@ -203,7 +275,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/ar/insights/misa-licensing-commercial-registration-saudi-arabia</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/misa-licensing-commercial-registration-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/misa-licensing-commercial-registration-saudi-arabia" />
@@ -211,7 +283,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/zh/insights/misa-licensing-commercial-registration-saudi-arabia</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/misa-licensing-commercial-registration-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/misa-licensing-commercial-registration-saudi-arabia" />
@@ -219,7 +291,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/insights/vat-zakat-saudi-arabia</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/vat-zakat-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/vat-zakat-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/vat-zakat-saudi-arabia" />
@@ -227,7 +299,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/ar/insights/vat-zakat-saudi-arabia</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/vat-zakat-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/vat-zakat-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/vat-zakat-saudi-arabia" />
@@ -235,7 +307,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/zh/insights/vat-zakat-saudi-arabia</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/vat-zakat-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/vat-zakat-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/vat-zakat-saudi-arabia" />
@@ -243,7 +315,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/insights/saudi-e-invoicing-operating-controls</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/saudi-e-invoicing-operating-controls" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/saudi-e-invoicing-operating-controls" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/saudi-e-invoicing-operating-controls" />
@@ -251,7 +323,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/ar/insights/saudi-e-invoicing-operating-controls</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/saudi-e-invoicing-operating-controls" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/saudi-e-invoicing-operating-controls" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/saudi-e-invoicing-operating-controls" />
@@ -259,7 +331,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/zh/insights/saudi-e-invoicing-operating-controls</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/saudi-e-invoicing-operating-controls" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/saudi-e-invoicing-operating-controls" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/saudi-e-invoicing-operating-controls" />
@@ -267,7 +339,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/regional-headquarters-rhq-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/regional-headquarters-rhq-saudi-arabia" />
@@ -275,7 +347,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/ar/insights/regional-headquarters-rhq-saudi-arabia</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/regional-headquarters-rhq-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/regional-headquarters-rhq-saudi-arabia" />
@@ -283,7 +355,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/zh/insights/regional-headquarters-rhq-saudi-arabia</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/regional-headquarters-rhq-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/regional-headquarters-rhq-saudi-arabia" />
@@ -291,7 +363,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/saudi-vendor-registration-aramco-pif" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/saudi-vendor-registration-aramco-pif" />
@@ -299,7 +371,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/ar/insights/saudi-vendor-registration-aramco-pif</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/saudi-vendor-registration-aramco-pif" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/saudi-vendor-registration-aramco-pif" />
@@ -307,7 +379,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/zh/insights/saudi-vendor-registration-aramco-pif</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/saudi-vendor-registration-aramco-pif" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/saudi-vendor-registration-aramco-pif" />
@@ -315,7 +387,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/saudization-nitaqat-hr-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/saudization-nitaqat-hr-saudi-arabia" />
@@ -323,7 +395,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/ar/insights/saudization-nitaqat-hr-saudi-arabia</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/saudization-nitaqat-hr-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/saudization-nitaqat-hr-saudi-arabia" />
@@ -331,7 +403,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/zh/insights/saudization-nitaqat-hr-saudi-arabia</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/insights/saudization-nitaqat-hr-saudi-arabia" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/insights/saudization-nitaqat-hr-saudi-arabia" />
@@ -363,7 +435,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/contact</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/contact" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/contact" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/contact" />
@@ -371,7 +443,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/ar/contact</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/contact" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/contact" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/contact" />
@@ -379,7 +451,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/zh/contact</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/contact" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/contact" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/contact" />
@@ -387,7 +459,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/privacy</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/privacy" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/privacy" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/privacy" />
@@ -395,7 +467,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/ar/privacy</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/privacy" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/privacy" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/privacy" />
@@ -403,7 +475,7 @@
   </url>
   <url>
     <loc>https://vestedksa.com/zh/privacy</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://vestedksa.com/privacy" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://vestedksa.com/ar/privacy" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://vestedksa.com/zh/privacy" />

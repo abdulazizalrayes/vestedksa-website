@@ -33,7 +33,7 @@
           "href": "https://vestedksa.com/"
         }
       ],
-      "publicLinkCount": 26,
+      "publicLinkCount": 33,
       "publicImageCount": 0
     },
     {
@@ -63,7 +63,7 @@
           "href": "https://vestedksa.com/"
         }
       ],
-      "publicLinkCount": 18,
+      "publicLinkCount": 33,
       "publicImageCount": 0
     },
     {
@@ -93,7 +93,7 @@
           "href": "https://vestedksa.com/"
         }
       ],
-      "publicLinkCount": 18,
+      "publicLinkCount": 33,
       "publicImageCount": 0
     },
     {
@@ -103,7 +103,7 @@
       "sidecar": "/markdown/about.md",
       "direct": "/about.md",
       "language": "en",
-      "title": "About Vested | Operations Partner for International Companies in Saudi Arabia",
+      "title": "About Vested KSA | Our Saudi operations team",
       "description": "Learn about Vested KSA, the market-entry and operations partner helping international companies establish and operate in Saudi Arabia.",
       "alternates": [
         {
@@ -123,7 +123,7 @@
           "href": "https://vestedksa.com/about"
         }
       ],
-      "publicLinkCount": 1,
+      "publicLinkCount": 5,
       "publicImageCount": 0
     },
     {
@@ -133,7 +133,7 @@
       "sidecar": "/markdown/ar/about.md",
       "direct": "/ar/about.md",
       "language": "ar",
-      "title": "نبذة عن فستد | شريك الشركات الدولية في إدارة أعمالها في المملكة العربية السعودية",
+      "title": "فريق فستد السعودية | التأسيس والتشغيل في المملكة",
       "description": "تعرّفوا إلى فستد السعودية (Vested KSA)، شريك الشركات الدولية في دخول السوق السعودية وتأسيس أعمالها وإدارتها محليًا.",
       "alternates": [
         {
@@ -153,7 +153,7 @@
           "href": "https://vestedksa.com/about"
         }
       ],
-      "publicLinkCount": 1,
+      "publicLinkCount": 5,
       "publicImageCount": 0
     },
     {
@@ -163,7 +163,7 @@
       "sidecar": "/markdown/zh/about.md",
       "direct": "/zh/about.md",
       "language": "zh-Hans",
-      "title": "关于 Vested | 国际企业在沙特阿拉伯的运营伙伴",
+      "title": "关于 Vested KSA | 沙特本地运营团队",
       "description": "了解 Vested KSA 如何作为市场进入与运营伙伴，协助国际企业在沙特阿拉伯设立公司并开展业务。",
       "alternates": [
         {
@@ -183,7 +183,7 @@
           "href": "https://vestedksa.com/about"
         }
       ],
-      "publicLinkCount": 1,
+      "publicLinkCount": 5,
       "publicImageCount": 0
     },
     {
@@ -193,7 +193,7 @@
       "sidecar": "/markdown/services.md",
       "direct": "/services.md",
       "language": "en",
-      "title": "Services - Vested KSA",
+      "title": "Saudi business setup, supplier support and operations | Vested KSA",
       "description": "Explore Saudi business services from Vested KSA, including company formation, MISA investment registration, HR, finance, legal coordination and vendor registration.",
       "alternates": [
         {
@@ -213,7 +213,7 @@
           "href": "https://vestedksa.com/services"
         }
       ],
-      "publicLinkCount": 10,
+      "publicLinkCount": 29,
       "publicImageCount": 0
     },
     {
@@ -223,7 +223,7 @@
       "sidecar": "/markdown/ar/services.md",
       "direct": "/ar/services.md",
       "language": "ar",
-      "title": "الخدمات | فستد السعودية",
+      "title": "تأسيس الشركات وتأهيل الموردين وإدارة العمليات | فستد السعودية",
       "description": "تعرّف على خدمات فستد السعودية، من تأسيس الشركات وتسجيل الاستثمار لدى وزارة الاستثمار إلى الموارد البشرية والشؤون المالية والتنسيق القانوني وتسجيل الموردين.",
       "alternates": [
         {
@@ -243,7 +243,7 @@
           "href": "https://vestedksa.com/services"
         }
       ],
-      "publicLinkCount": 10,
+      "publicLinkCount": 29,
       "publicImageCount": 0
     },
     {
@@ -253,7 +253,7 @@
       "sidecar": "/markdown/zh/services.md",
       "direct": "/zh/services.md",
       "language": "zh-Hans",
-      "title": "服务 | Vested KSA",
+      "title": "沙特公司设立、供应商资质预审与本地运营 | Vested KSA",
       "description": "了解 Vested KSA 在沙特提供的公司设立、投资部（MISA）投资登记、人力资源、财务、法律事务协调和供应商注册服务。",
       "alternates": [
         {
@@ -273,7 +273,277 @@
           "href": "https://vestedksa.com/services"
         }
       ],
-      "publicLinkCount": 10,
+      "publicLinkCount": 29,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/saudi-market-entry",
+      "canonical": "https://vestedksa.com/saudi-market-entry",
+      "source": "/saudi-market-entry.html",
+      "sidecar": "/markdown/saudi-market-entry.md",
+      "direct": "/saudi-market-entry.md",
+      "language": "en",
+      "title": "Saudi market entry and launch planning | Vested KSA",
+      "description": "Plan a Saudi launch around your first contract, hire or invoice. Vested KSA coordinates formation, approvals and operational readiness with your headquarters.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/saudi-market-entry"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/saudi-market-entry"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/saudi-market-entry"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/saudi-market-entry"
+        }
+      ],
+      "publicLinkCount": 6,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/saudi-market-entry",
+      "canonical": "https://vestedksa.com/ar/saudi-market-entry",
+      "source": "/ar/saudi-market-entry.html",
+      "sidecar": "/markdown/ar/saudi-market-entry.md",
+      "direct": "/ar/saudi-market-entry.md",
+      "language": "ar",
+      "title": "دخول السوق السعودية وخطة بدء النشاط | فستد السعودية",
+      "description": "نرتب متطلبات أول عقد أو تعيين أو فاتورة في السعودية، وننسّق إجراءات التأسيس والموافقات مع مقر شركتكم قبل تحديد موعد بدء العمل.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/saudi-market-entry"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/saudi-market-entry"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/saudi-market-entry"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/saudi-market-entry"
+        }
+      ],
+      "publicLinkCount": 7,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/saudi-market-entry",
+      "canonical": "https://vestedksa.com/zh/saudi-market-entry",
+      "source": "/zh/saudi-market-entry.html",
+      "sidecar": "/markdown/zh/saudi-market-entry.md",
+      "direct": "/zh/saudi-market-entry.md",
+      "language": "zh-Hans",
+      "title": "沙特市场进入与项目落地计划 | Vested KSA",
+      "description": "从首份合同、首批员工到第一张发票，梳理沙特项目启动前的登记、许可和客户要求，明确总部与当地团队的分工。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/saudi-market-entry"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/saudi-market-entry"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/saudi-market-entry"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/saudi-market-entry"
+        }
+      ],
+      "publicLinkCount": 6,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/saudi-supplier-qualification",
+      "canonical": "https://vestedksa.com/saudi-supplier-qualification",
+      "source": "/saudi-supplier-qualification.html",
+      "sidecar": "/markdown/saudi-supplier-qualification.md",
+      "direct": "/saudi-supplier-qualification.md",
+      "language": "en",
+      "title": "Saudi supplier qualification and RFQ support | Vested KSA",
+      "description": "Prepare for a Saudi tender or RFQ. Check the buyer’s registration route, match technical evidence to the right entity and coordinate follow-up in Saudi Arabia.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/saudi-supplier-qualification"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/saudi-supplier-qualification"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/saudi-supplier-qualification"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/saudi-supplier-qualification"
+        }
+      ],
+      "publicLinkCount": 6,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/saudi-supplier-qualification",
+      "canonical": "https://vestedksa.com/ar/saudi-supplier-qualification",
+      "source": "/ar/saudi-supplier-qualification.html",
+      "sidecar": "/markdown/ar/saudi-supplier-qualification.md",
+      "direct": "/ar/saudi-supplier-qualification.md",
+      "language": "ar",
+      "title": "تأهيل الموردين وطلبات عروض الأسعار في السعودية | فستد السعودية",
+      "description": "نراجع متطلبات التسجيل والتأهيل لدى المشتري السعودي، ونطابق مستندات المصنع والجهة المقدمة للعرض ونتابع الاستفسارات محليًا.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/saudi-supplier-qualification"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/saudi-supplier-qualification"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/saudi-supplier-qualification"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/saudi-supplier-qualification"
+        }
+      ],
+      "publicLinkCount": 7,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/saudi-supplier-qualification",
+      "canonical": "https://vestedksa.com/zh/saudi-supplier-qualification",
+      "source": "/zh/saudi-supplier-qualification.html",
+      "sidecar": "/markdown/zh/saudi-supplier-qualification.md",
+      "direct": "/zh/saudi-supplier-qualification.md",
+      "language": "zh-Hans",
+      "title": "沙特供应商准入与询价支持 | Vested KSA",
+      "description": "针对沙特客户的招标和询价要求，核对供应商注册渠道、生产企业资质与报价主体，协调技术澄清并在当地跟进。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/saudi-supplier-qualification"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/saudi-supplier-qualification"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/saudi-supplier-qualification"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/saudi-supplier-qualification"
+        }
+      ],
+      "publicLinkCount": 6,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/saudi-managed-operations",
+      "canonical": "https://vestedksa.com/saudi-managed-operations",
+      "source": "/saudi-managed-operations.html",
+      "sidecar": "/markdown/saudi-managed-operations.md",
+      "direct": "/saudi-managed-operations.md",
+      "language": "en",
+      "title": "Managed operations in Saudi Arabia | Vested KSA",
+      "description": "Delegate Saudi office administration, payroll coordination and supplier follow-up. See a sample weekly report and decide which approvals stay with headquarters.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/saudi-managed-operations"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/saudi-managed-operations"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/saudi-managed-operations"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/saudi-managed-operations"
+        }
+      ],
+      "publicLinkCount": 6,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/ar/saudi-managed-operations",
+      "canonical": "https://vestedksa.com/ar/saudi-managed-operations",
+      "source": "/ar/saudi-managed-operations.html",
+      "sidecar": "/markdown/ar/saudi-managed-operations.md",
+      "direct": "/ar/saudi-managed-operations.md",
+      "language": "ar",
+      "title": "إدارة العمليات المحلية في السعودية | فستد السعودية",
+      "description": "فوّضوا تنسيق الرواتب ومتابعة فواتير الموردين وإدارة المكاتب في السعودية. اطّلعوا على نموذج تقرير أسبوعي وحدّدوا ما يحتاج إلى موافقة المقر الرئيسي.",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/saudi-managed-operations"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/saudi-managed-operations"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/saudi-managed-operations"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/saudi-managed-operations"
+        }
+      ],
+      "publicLinkCount": 6,
+      "publicImageCount": 0
+    },
+    {
+      "path": "/zh/saudi-managed-operations",
+      "canonical": "https://vestedksa.com/zh/saudi-managed-operations",
+      "source": "/zh/saudi-managed-operations.html",
+      "sidecar": "/markdown/zh/saudi-managed-operations.md",
+      "direct": "/zh/saudi-managed-operations.md",
+      "language": "zh-Hans",
+      "title": "沙特本地运营与行政外包 | Vested KSA",
+      "description": "将沙特办公室行政、薪资资料核对和供应商跟进交给当地团队，了解周报如何呈现待办事项、审批权限和处理时限。",
+      "alternates": [
+        {
+          "hreflang": "en",
+          "href": "https://vestedksa.com/saudi-managed-operations"
+        },
+        {
+          "hreflang": "ar",
+          "href": "https://vestedksa.com/ar/saudi-managed-operations"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://vestedksa.com/zh/saudi-managed-operations"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://vestedksa.com/saudi-managed-operations"
+        }
+      ],
+      "publicLinkCount": 6,
       "publicImageCount": 0
     },
     {
@@ -283,7 +553,7 @@
       "sidecar": "/markdown/why-saudi.md",
       "direct": "/why-saudi.md",
       "language": "en",
-      "title": "Why Saudi Arabia | Vested KSA",
+      "title": "Saudi market opportunities and entry requirements | Vested KSA",
       "description": "Explore Saudi Arabia's Vision 2030 opportunity, priority sectors, investment environment, and market-entry considerations for international companies.",
       "alternates": [
         {
@@ -303,7 +573,7 @@
           "href": "https://vestedksa.com/why-saudi"
         }
       ],
-      "publicLinkCount": 1,
+      "publicLinkCount": 6,
       "publicImageCount": 0
     },
     {
@@ -313,7 +583,7 @@
       "sidecar": "/markdown/ar/why-saudi.md",
       "direct": "/ar/why-saudi.md",
       "language": "ar",
-      "title": "لماذا السعودية؟ | فستد السعودية",
+      "title": "فرص السوق السعودية ومتطلبات دخولها | فستد السعودية",
       "description": "تعرّف على فرص رؤية السعودية 2030 والقطاعات ذات الأولوية وبيئة الاستثمار وما ينبغي للشركات الدولية مراعاته عند دخول السوق السعودية.",
       "alternates": [
         {
@@ -333,7 +603,7 @@
           "href": "https://vestedksa.com/why-saudi"
         }
       ],
-      "publicLinkCount": 1,
+      "publicLinkCount": 6,
       "publicImageCount": 0
     },
     {
@@ -343,7 +613,7 @@
       "sidecar": "/markdown/zh/why-saudi.md",
       "direct": "/zh/why-saudi.md",
       "language": "zh-Hans",
-      "title": "为什么选择沙特 | Vested KSA",
+      "title": "沙特市场机会与准入要求 | Vested KSA",
       "description": "了解沙特“2030愿景”带来的机遇、重点行业、投资环境及国际企业进入沙特市场时需要考虑的事项。",
       "alternates": [
         {
@@ -363,7 +633,7 @@
           "href": "https://vestedksa.com/why-saudi"
         }
       ],
-      "publicLinkCount": 1,
+      "publicLinkCount": 6,
       "publicImageCount": 0
     },
     {
@@ -373,7 +643,7 @@
       "sidecar": "/markdown/ethics.md",
       "direct": "/ethics.md",
       "language": "en",
-      "title": "Ethics & Governance | Vested KSA",
+      "title": "Governance, fees and client approvals | Vested KSA",
       "description": "How Vested KSA coordinates approvals, documents decisions and responds to business due diligence requests.",
       "alternates": [
         {
@@ -393,7 +663,7 @@
           "href": "https://vestedksa.com/ethics"
         }
       ],
-      "publicLinkCount": 2,
+      "publicLinkCount": 3,
       "publicImageCount": 0
     },
     {
@@ -403,7 +673,7 @@
       "sidecar": "/markdown/ar/ethics.md",
       "direct": "/ar/ethics.md",
       "language": "ar",
-      "title": "أخلاقيات العمل والحوكمة | فستد السعودية",
+      "title": "الحوكمة والأتعاب وصلاحيات الموافقة | فستد السعودية",
       "description": "كيف تنسّق فستد السعودية (Vested KSA) إجراءات الموافقة، وتوثّق القرارات، وتستجيب لطلبات العناية الواجبة من الشركات.",
       "alternates": [
         {
@@ -423,7 +693,7 @@
           "href": "https://vestedksa.com/ethics"
         }
       ],
-      "publicLinkCount": 2,
+      "publicLinkCount": 3,
       "publicImageCount": 0
     },
     {
@@ -433,7 +703,7 @@
       "sidecar": "/markdown/zh/ethics.md",
       "direct": "/zh/ethics.md",
       "language": "zh-Hans",
-      "title": "商业道德与公司治理 | Vested KSA",
+      "title": "公司治理、服务费与客户审批 | Vested KSA",
       "description": "了解 Vested KSA 如何协调审批、记录决策并回应企业的尽职调查请求。",
       "alternates": [
         {
@@ -453,7 +723,7 @@
           "href": "https://vestedksa.com/ethics"
         }
       ],
-      "publicLinkCount": 2,
+      "publicLinkCount": 3,
       "publicImageCount": 0
     },
     {
@@ -573,7 +843,7 @@
           "href": "https://vestedksa.com/insights/ksa-market-entry-guide-2026"
         }
       ],
-      "publicLinkCount": 13,
+      "publicLinkCount": 14,
       "publicImageCount": 0
     },
     {
@@ -603,7 +873,7 @@
           "href": "https://vestedksa.com/insights/ksa-market-entry-guide-2026"
         }
       ],
-      "publicLinkCount": 13,
+      "publicLinkCount": 14,
       "publicImageCount": 0
     },
     {
@@ -633,7 +903,7 @@
           "href": "https://vestedksa.com/insights/ksa-market-entry-guide-2026"
         }
       ],
-      "publicLinkCount": 13,
+      "publicLinkCount": 14,
       "publicImageCount": 0
     },
     {
@@ -663,7 +933,7 @@
           "href": "https://vestedksa.com/insights/foreign-ownership-saudi-arabia"
         }
       ],
-      "publicLinkCount": 5,
+      "publicLinkCount": 6,
       "publicImageCount": 0
     },
     {
@@ -693,7 +963,7 @@
           "href": "https://vestedksa.com/insights/foreign-ownership-saudi-arabia"
         }
       ],
-      "publicLinkCount": 5,
+      "publicLinkCount": 6,
       "publicImageCount": 0
     },
     {
@@ -723,7 +993,7 @@
           "href": "https://vestedksa.com/insights/foreign-ownership-saudi-arabia"
         }
       ],
-      "publicLinkCount": 5,
+      "publicLinkCount": 6,
       "publicImageCount": 0
     },
     {
@@ -753,7 +1023,7 @@
           "href": "https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia"
         }
       ],
-      "publicLinkCount": 6,
+      "publicLinkCount": 7,
       "publicImageCount": 0
     },
     {
@@ -783,7 +1053,7 @@
           "href": "https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia"
         }
       ],
-      "publicLinkCount": 6,
+      "publicLinkCount": 7,
       "publicImageCount": 0
     },
     {
@@ -813,7 +1083,7 @@
           "href": "https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia"
         }
       ],
-      "publicLinkCount": 6,
+      "publicLinkCount": 7,
       "publicImageCount": 0
     },
     {
@@ -843,7 +1113,7 @@
           "href": "https://vestedksa.com/insights/vat-zakat-saudi-arabia"
         }
       ],
-      "publicLinkCount": 6,
+      "publicLinkCount": 7,
       "publicImageCount": 0
     },
     {
@@ -873,7 +1143,7 @@
           "href": "https://vestedksa.com/insights/vat-zakat-saudi-arabia"
         }
       ],
-      "publicLinkCount": 6,
+      "publicLinkCount": 7,
       "publicImageCount": 0
     },
     {
@@ -903,7 +1173,7 @@
           "href": "https://vestedksa.com/insights/vat-zakat-saudi-arabia"
         }
       ],
-      "publicLinkCount": 6,
+      "publicLinkCount": 7,
       "publicImageCount": 0
     },
     {
@@ -933,7 +1203,7 @@
           "href": "https://vestedksa.com/insights/saudi-e-invoicing-operating-controls"
         }
       ],
-      "publicLinkCount": 5,
+      "publicLinkCount": 6,
       "publicImageCount": 0
     },
     {
@@ -963,7 +1233,7 @@
           "href": "https://vestedksa.com/insights/saudi-e-invoicing-operating-controls"
         }
       ],
-      "publicLinkCount": 5,
+      "publicLinkCount": 6,
       "publicImageCount": 0
     },
     {
@@ -993,7 +1263,7 @@
           "href": "https://vestedksa.com/insights/saudi-e-invoicing-operating-controls"
         }
       ],
-      "publicLinkCount": 5,
+      "publicLinkCount": 6,
       "publicImageCount": 0
     },
     {
@@ -1023,7 +1293,7 @@
           "href": "https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia"
         }
       ],
-      "publicLinkCount": 5,
+      "publicLinkCount": 4,
       "publicImageCount": 0
     },
     {
@@ -1053,7 +1323,7 @@
           "href": "https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia"
         }
       ],
-      "publicLinkCount": 5,
+      "publicLinkCount": 4,
       "publicImageCount": 0
     },
     {
@@ -1083,7 +1353,7 @@
           "href": "https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia"
         }
       ],
-      "publicLinkCount": 5,
+      "publicLinkCount": 4,
       "publicImageCount": 0
     },
     {
@@ -1113,7 +1383,7 @@
           "href": "https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif"
         }
       ],
-      "publicLinkCount": 7,
+      "publicLinkCount": 8,
       "publicImageCount": 0
     },
     {
@@ -1143,7 +1413,7 @@
           "href": "https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif"
         }
       ],
-      "publicLinkCount": 7,
+      "publicLinkCount": 8,
       "publicImageCount": 0
     },
     {
@@ -1173,7 +1443,7 @@
           "href": "https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif"
         }
       ],
-      "publicLinkCount": 7,
+      "publicLinkCount": 8,
       "publicImageCount": 0
     },
     {
@@ -1203,7 +1473,7 @@
           "href": "https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia"
         }
       ],
-      "publicLinkCount": 5,
+      "publicLinkCount": 6,
       "publicImageCount": 0
     },
     {
@@ -1233,7 +1503,7 @@
           "href": "https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia"
         }
       ],
-      "publicLinkCount": 5,
+      "publicLinkCount": 6,
       "publicImageCount": 0
     },
     {
@@ -1263,7 +1533,7 @@
           "href": "https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia"
         }
       ],
-      "publicLinkCount": 5,
+      "publicLinkCount": 6,
       "publicImageCount": 0
     },
     {
@@ -1273,7 +1543,7 @@
       "sidecar": "/markdown/faq.md",
       "direct": "/faq.md",
       "language": "en",
-      "title": "FAQ | Vested KSA",
+      "title": "Saudi company setup and operations Saudi company setup and operations FAQ | Vested KSA",
       "description": "Frequently asked questions about establishing and operating your business in Saudi Arabia. Clear answers from Vested KSA.",
       "alternates": [
         {
@@ -1293,7 +1563,7 @@
           "href": "https://vestedksa.com/faq"
         }
       ],
-      "publicLinkCount": 1,
+      "publicLinkCount": 7,
       "publicImageCount": 0
     },
     {
@@ -1303,7 +1573,7 @@
       "sidecar": "/markdown/ar/faq.md",
       "direct": "/ar/faq.md",
       "language": "ar",
-      "title": "الأسئلة الشائعة | فستد السعودية",
+      "title": "أسئلة حول تأسيس الشركات وإدارة الأعمال في السعودية | فستد السعودية",
       "description": "إجابات من فستد السعودية عن الأسئلة الشائعة حول تأسيس شركتك وتشغيلها في المملكة العربية السعودية.",
       "alternates": [
         {
@@ -1323,7 +1593,7 @@
           "href": "https://vestedksa.com/faq"
         }
       ],
-      "publicLinkCount": 1,
+      "publicLinkCount": 7,
       "publicImageCount": 0
     },
     {
@@ -1333,7 +1603,7 @@
       "sidecar": "/markdown/zh/faq.md",
       "direct": "/zh/faq.md",
       "language": "zh-Hans",
-      "title": "常见问题 | Vested KSA",
+      "title": "沙特公司设立及运营沙特公司设立及运营常见问题 | Vested KSA",
       "description": "Vested KSA 解答有关在沙特阿拉伯设立企业和开展业务的常见问题。",
       "alternates": [
         {
@@ -1353,7 +1623,7 @@
           "href": "https://vestedksa.com/faq"
         }
       ],
-      "publicLinkCount": 1,
+      "publicLinkCount": 7,
       "publicImageCount": 0
     },
     {
@@ -1364,7 +1634,7 @@
       "direct": "/contact.md",
       "language": "en",
       "title": "Contact Vested KSA",
-      "description": "Tell us your target date and what’s still outstanding. We’ll reply within 24 hours to clarify the next step.",
+      "description": "Tell us your target date and what’s still outstanding. We aim to send an initial reply within 24 hours.",
       "alternates": [
         {
           "hreflang": "en",
@@ -1394,7 +1664,7 @@
       "direct": "/ar/contact.md",
       "language": "ar",
       "title": "تواصلوا مع فستد السعودية",
-      "description": "اذكروا الموعد المستهدف وما تبقّى من متطلبات. سنردّ خلال ٢٤ ساعة لتوضيح الخطوة التالية.",
+      "description": "اذكروا الموعد المستهدف وما تبقّى من متطلبات. نسعى إلى إرسال ردّ أولي خلال ٢٤ ساعة.",
       "alternates": [
         {
           "hreflang": "en",
@@ -1424,7 +1694,7 @@
       "direct": "/zh/contact.md",
       "language": "zh-Hans",
       "title": "联系 Vested KSA",
-      "description": "请说明计划完成日期和待办事项。我们将在24小时内回复，确认下一步安排。",
+      "description": "请说明计划完成日期和待办事项。我们争取在24小时内给予初步回复。",
       "alternates": [
         {
           "hreflang": "en",

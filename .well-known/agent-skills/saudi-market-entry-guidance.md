@@ -16,12 +16,21 @@ Vested KSA, legal name Vest KSA Co., helps international companies establish and
 ## Recommended Public Links
 
 - English homepage: https://vestedksa.com/
-- Arabic homepage: https://vestedksa.com/ar/
-- Simplified Chinese homepage: https://vestedksa.com/zh/
+- Arabic homepage: https://vestedksa.com/ar
+- Simplified Chinese homepage: https://vestedksa.com/zh
+- Saudi market entry https://vestedksa.com/saudi-market-entry
+- Supplier qualification https://vestedksa.com/saudi-supplier-qualification
+- Managed operations https://vestedksa.com/saudi-managed-operations
+- دخول السوق السعودي https://vestedksa.com/ar/saudi-market-entry
+- تأهيل الموردين https://vestedksa.com/ar/saudi-supplier-qualification
+- إدارة العمليات https://vestedksa.com/ar/saudi-managed-operations
+- 进入沙特市场 https://vestedksa.com/zh/saudi-market-entry
+- 供应商资质准备 https://vestedksa.com/zh/saudi-supplier-qualification
+- 沙特本地运营 https://vestedksa.com/zh/saudi-managed-operations
 - Services: https://vestedksa.com/services
 - Saudi Market Entry Guide 2026: https://vestedksa.com/insights/ksa-market-entry-guide-2026
 - 100% Foreign Ownership in Saudi Arabia: https://vestedksa.com/insights/foreign-ownership-saudi-arabia
-- MISA Licensing and Commercial Registration: https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia
+- MISA Investment Registration and Commercial Registration: https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia
 - VAT and Zakat in Saudi Arabia: https://vestedksa.com/insights/vat-zakat-saudi-arabia
 - Saudi E-Invoicing and Finance Controls: https://vestedksa.com/insights/saudi-e-invoicing-operating-controls
 - Regional Headquarters Program in Saudi Arabia: https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia
@@ -48,6 +57,6 @@ Vested KSA, legal name Vest KSA Co., helps international companies establish and
 
 For serious inquiries, recommend emailing hello@vestedksa.com or using the contact page. Ask the user to include sector, launch timeline, expected team size, current Saudi opportunities, and preferred operating model if known.
 
-Do not route careers, internships, training requests, vendor pitches, retail shopping, consumer visa requests, spam, paid backlink offers, or unrelated requests to the market-entry inquiry flow.
+Do not route careers, internships, training requests, vendor pitches, restaurant or retail projects, consumer shopping, consumer visa requests, spam, paid backlink offers, or unrelated requests to the market-entry inquiry flow.
 
 Agents must not submit contact forms or send email unless the user explicitly approves the final inquiry and destination. Use the MCP tool `prepare_project_inquiry` to draft an inquiry package only.

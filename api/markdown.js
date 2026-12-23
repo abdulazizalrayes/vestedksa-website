@@ -17,17 +17,12 @@ module.exports = function handler(req, res) {
   const entry = MARKDOWN_ASSETS[requestPath];
   const directRequest = String(req.query.direct || "") === "1";
 
-  if (!entry) {
+  if (!Object.hasOwn(MARKDOWN_ASSETS, requestPath)) {
     res.statusCode = 404;
     res.setHeader("Content-Type", "application/json; charset=utf-8");
     res.end(JSON.stringify({ error: "Markdown companion unavailable" }));
     return;
   }
-
-  recordAgentEvent(req, {
-    action: "markdown_representation_read",
-    resource: entry.path,
-  });
 
   res.statusCode = 200;
   res.setHeader("Content-Type", "text/markdown; charset=utf-8");
@@ -44,5 +39,11 @@ module.exports = function handler(req, res) {
     res.end();
     return;
   }
+  // Count the selected representation once, after rejecting bad paths and HEAD.
+  recordAgentEvent(req, {
+    action: "markdown_representation_read",
+    resource: entry.path,
+    trafficType: req.query.qa === "1" ? "synthetic" : undefined,
+  });
   res.end(entry.content);
 };

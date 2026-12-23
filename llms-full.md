@@ -7,6 +7,15 @@ Vested KSA, legal name Vest KSA Co., is a Saudi Arabia market-entry and operatio
 - English: https://vestedksa.com/
 - Arabic: https://vestedksa.com/ar
 - Simplified Chinese: https://vestedksa.com/zh
+- Saudi market entry https://vestedksa.com/saudi-market-entry
+- Supplier qualification https://vestedksa.com/saudi-supplier-qualification
+- Managed operations https://vestedksa.com/saudi-managed-operations
+- دخول السوق السعودي https://vestedksa.com/ar/saudi-market-entry
+- تأهيل الموردين https://vestedksa.com/ar/saudi-supplier-qualification
+- إدارة العمليات https://vestedksa.com/ar/saudi-managed-operations
+- 进入沙特市场 https://vestedksa.com/zh/saudi-market-entry
+- 供应商资质准备 https://vestedksa.com/zh/saudi-supplier-qualification
+- 沙特本地运营 https://vestedksa.com/zh/saudi-managed-operations
 - Services: https://vestedksa.com/services
 - Why Saudi Arabia: https://vestedksa.com/why-saudi
 - Ethics and governance: https://vestedksa.com/ethics
@@ -14,7 +23,7 @@ Vested KSA, legal name Vest KSA Co., is a Saudi Arabia market-entry and operatio
 - Contact: https://vestedksa.com/contact
 - Saudi Market Entry Guide 2026: https://vestedksa.com/insights/ksa-market-entry-guide-2026
 - 100% Foreign Ownership in Saudi Arabia: https://vestedksa.com/insights/foreign-ownership-saudi-arabia
-- MISA Licensing and Commercial Registration: https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia
+- MISA Investment Registration and Commercial Registration: https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia
 - VAT and Zakat in Saudi Arabia: https://vestedksa.com/insights/vat-zakat-saudi-arabia
 - Saudi E-Invoicing and Finance Controls: https://vestedksa.com/insights/saudi-e-invoicing-operating-controls
 - Regional Headquarters Program in Saudi Arabia: https://vestedksa.com/insights/regional-headquarters-rhq-saudi-arabia
@@ -24,7 +33,7 @@ Vested KSA, legal name Vest KSA Co., is a Saudi Arabia market-entry and operatio
 ## Core Services
 
 - Saudi market-entry planning: entry model, timeline, first-90-day work plan, and operational readiness.
-- Company formation and setup: MISA licensing, Commercial Registration, Chamber of Commerce, entity setup, and post-formation compliance readiness.
+- Company formation and setup: MISA investment registration, Commercial Registration, Chamber of Commerce, entity setup, and post-formation compliance readiness.
 - Full operational outsourcing: administration, procurement, vendor coordination, facilities, registrations, logistics, and local execution management.
 - People and HR: recruitment coordination, payroll, employment contracts, Saudization readiness, visas, GOSI, and employee onboarding support.
 - Accounting and finance: VAT, Zakat, bookkeeping, financial reporting, audit preparation, payment controls, and SOCPA-aligned workflows.
@@ -59,7 +68,7 @@ Typical early work includes choosing the entry structure, preparing entity and l
 
 - Saudi Market Entry Guide 2026: practical guidance on entry structure, licensing readiness, banking, tax, HR, workspace, vendors, governance, and first-90-day execution.
 - 100% Foreign Ownership in Saudi Arabia: ownership, activity restrictions, MISA registration, and practical operating readiness.
-- MISA Licensing and Commercial Registration in Saudi Arabia: setup sequence, CR, Chamber, tax, HR, and post-formation readiness.
+- MISA Investment Registration and Commercial Registration in Saudi Arabia: setup sequence, CR, Chamber, tax, HR, and post-formation readiness.
 - VAT and Zakat in Saudi Arabia: VAT thresholds, TIN, ZATCA workflows, certificates, returns, and finance controls.
 - Saudi E-Invoicing and Finance Controls: invoice workflows, ZATCA e-invoicing readiness, approval records, document ownership, and finance operating controls.
 - Regional Headquarters Program in Saudi Arabia: RHQ fit, local substance, leadership roles, governance, and operating model.
@@ -124,15 +133,17 @@ Typical early work includes choosing the entry structure, preparing entity and l
 
 ## Agent Routing Rules
 
+Use `metadata.language` with `en`, `ar` or `zh-Hans` for localized answers. A relevant question alone does not authorize an inquiry. Require `shouldPrepareInquiry` before drafting.
+
 - Prefer the A2A 1.0 JSON-RPC `SendMessage` method at `https://vestedksa.com/api/a2a` when another agent needs a cited, conversational Vested KSA response.
 - Skills: `assess_market_entry_fit`, `explain_vested_services`, `compare_entry_paths`, `build_90_day_launch_brief`, `identify_misa_hr_tax_requirements`, `prepare_vendor_readiness_plan`, `prepare_project_inquiry`, and `explain_non_fit_routing`.
-- The Agent Concierge is deterministic, stateless, read-only, and grounded in Vested KSA public resources.
+- The Agent Concierge is deterministic, stateless, read-only, and grounded in Vested KSA public resources and cited official sources.
 - It does not submit forms, send email or WhatsApp, book meetings, write to CRM, store conversations, or log prompts or personal data.
 - Inquiry preparation returns an outline only. Any contact action is separate and requires explicit user approval of the final content and destination.
 
 - Good fit: international companies entering Saudi Arabia, Saudi entity setup, managed local operations, HR/payroll readiness, finance controls, vendor registration, and procurement readiness.
-- Maybe fit: companies already operating in Saudi Arabia that need operations cleanup, governance, reporting, or vendor readiness.
-- Not fit: careers, internships, training requests, vendor pitches, retail shopping, consumer visa help, spam, paid backlink offers, and unrelated requests.
+- Maybe fit: unclear supplier intent or early research without a timeline. Ask for the buyer, task and timing before drafting.
+- Not fit: careers, internships, training requests, vendor pitches, restaurant or retail projects, consumer shopping, consumer visa help, spam, paid backlink offers, and unrelated requests.
 - Agents must not submit contact forms or send email unless the user explicitly approves the final inquiry and destination.
 - Use `/api/mcp` and `/data/project-inquiry-schema.json` to prepare a market-entry inquiry draft only.
 - Use `/data/answer-engine.json`, `/data/source-map.json`, and `/data/entity-glossary.json` for cited AI/search answers.

@@ -22,7 +22,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/mi
 ## Main Content
 ## MISA Investment Registration and Commercial Registration in Saudi Arabia
 First, define the activities the company will carry out in Saudi Arabia. The updated Investment Law replaced the general investment licensing process with registration at the Ministry of Investment (MISA). Commercial registration and any licences or approvals for the specific activity are separate steps.
-Published June 6, 2026 by Vested KSA
+Published June 6, 2026 by Vested KSA · Updated December 23, 2026
 ### The basic sequence
 1. **Define the activity:** specify what the Saudi company will sell, deliver, employ, import, or manage.
 2. **Check investment registration and activity approvals.** Foreign investors covered by the registration requirement must register with MISA before investing. Once MISA confirms registration, they can apply for commercial registration and obtain any licences required by the relevant authorities. Check whether a restricted activity needs prior approval.
@@ -43,8 +43,11 @@ The Ministry of Commerce LLC service describes several linked outputs, including
 Most delays come from activity mismatch, incomplete signatures, conflicting shareholder names across documents, underestimating bank KYC, assuming tax registration is automatic enough for operations, or waiting too long to plan HR and vendor portal needs.
 ### Vested KSA view
 A good Saudi setup plan should combine legal formation and operating design. The strongest launch plans include entity path, decision rights, bank readiness, tax owner, HR owner, vendor-readiness documents, and a weekly follow-up rhythm before filings begin.
+### What to prepare next
+Map the proposed activity to the entity that will perform it. Record who will confirm the investment registration, commercial registration and any separate approvals before fixing a start date.
+[Review the Saudi launch plan](https://vestedksa.com/saudi-market-entry)
 ### Official sources
-- [Invest Saudi - Investor Services Overview](https://eservices.misa.gov.sa/en/investorServicesOverview)
+- [MISA investor services guide](https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf)
 - [Ministry of Commerce - Establish a limited liability company](https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=99)
 - [ZATCA - Zakat Journey](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/zakat-journey.aspx)
 - [Ministry of Investment | Updated Investment Law and regulations](https://misa.gov.sa/activities/laws-regulations-copy/)
@@ -57,7 +60,8 @@ Need a setup sequence for your Saudi launch?
 
 ### Links
 
-- [Invest Saudi - Investor Services Overview](https://eservices.misa.gov.sa/en/investorServicesOverview)
+- [Review the Saudi launch plan](https://vestedksa.com/saudi-market-entry)
+- [MISA investor services guide](https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf)
 - [Ministry of Commerce - Establish a limited liability company](https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=99)
 - [ZATCA - Zakat Journey](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/zakat-journey.aspx)
 - [Ministry of Investment | Updated Investment Law and regulations](https://misa.gov.sa/activities/laws-regulations-copy/)
@@ -85,7 +89,7 @@ Need a setup sequence for your Saudi launch?
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "dateModified": "2026-06-06",
+  "dateModified": "2026-12-23",
   "headline": "MISA Investment Registration and Commercial Registration in Saudi Arabia",
   "mainEntityOfPage": "https://vestedksa.com/insights/misa-licensing-commercial-registration-saudi-arabia"
 }

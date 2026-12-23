@@ -22,7 +22,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/mi
 ## Main Content
 ## 沙特投资部（MISA）投资登记与商业登记
 首先明确公司拟在沙特开展的经营活动。根据修订后的《投资法》，原有的一般投资许可程序已改为向沙特投资部（MISA）办理投资登记。企业还需另行办理商业登记，并取得具体经营活动所需的许可或批准。
-Vested KSA 发布于 2026 年 6 月 6 日
+Vested KSA 发布于 2026 年 6 月 6 日，更新于 2026 年 12 月 23 日
 ### 基本办理顺序
 1. **确定经营活动时，** 应明确沙特公司将销售什么、交付哪些产品或服务、雇用哪些人员，以及将进口或管理哪些项目。
 2. **核实投资登记和经营活动审批要求。** 适用登记要求的外国投资者必须在投资前向沙特投资部（MISA）登记。收到登记完成通知后，即可申请商业登记，并向主管部门办理所需许可。如经营活动受到限制，还应核实是否需要事先批准。
@@ -43,8 +43,11 @@ Vested KSA 发布于 2026 年 6 月 6 日
 多数延误源于经营活动与实际业务不符、签字不全、不同文件上的股东名称不一致，或低估银行对客户身份核实的要求。有些企业以为自动完成税务登记就足以满足运营需要，或是太晚才开始规划人力资源和供应商门户所需的准备工作，也会耽误进度。
 ### Vested KSA 观点
 在沙特设立公司的计划应同时涵盖法定设立手续和实际运营安排。理想的做法是在提交申请前就确定企业设立路径、决策权限、银行业务准备情况、税务及人力资源负责人，备好供应商登记文件并安排每周跟进。
+### 下一步准备什么
+先明确每项业务由哪个实体开展，再指定负责人核实投资登记、商业登记及专项许可，之后再确定启动日期。
+[查看沙特业务启动计划](https://vestedksa.com/zh/saudi-market-entry)
 ### 官方资料
-- [投资沙特（Invest Saudi）｜投资者服务概览](https://eservices.misa.gov.sa/en/investorServicesOverview)
+- [沙特投资部投资者指南](https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf)
 - [沙特商务部｜设立有限责任公司](https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=99)
 - [沙特天课、税务和海关总局（ZATCA）｜天课办理流程](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/zakat-journey.aspx)
 - [沙特投资部 | 更新后的投资法及实施条例](https://misa.gov.sa/activities/laws-regulations-copy/)
@@ -57,7 +60,8 @@ Vested KSA 发布于 2026 年 6 月 6 日
 
 ### Links
 
-- [投资沙特（Invest Saudi）｜投资者服务概览](https://eservices.misa.gov.sa/en/investorServicesOverview)
+- [查看沙特业务启动计划](https://vestedksa.com/zh/saudi-market-entry)
+- [沙特投资部投资者指南](https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf)
 - [沙特商务部｜设立有限责任公司](https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=99)
 - [沙特天课、税务和海关总局（ZATCA）｜天课办理流程](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/zakat-journey.aspx)
 - [沙特投资部 | 更新后的投资法及实施条例](https://misa.gov.sa/activities/laws-regulations-copy/)
@@ -85,7 +89,7 @@ Vested KSA 发布于 2026 年 6 月 6 日
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "dateModified": "2026-06-06",
+  "dateModified": "2026-12-23",
   "headline": "沙特投资部（MISA）投资登记与商业登记",
   "mainEntityOfPage": "https://vestedksa.com/zh/insights/misa-licensing-commercial-registration-saudi-arabia"
 }

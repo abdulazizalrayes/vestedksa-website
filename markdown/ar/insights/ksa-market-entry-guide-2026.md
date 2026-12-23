@@ -22,7 +22,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/ks
 ## Main Content
 ## دليل دخول السوق السعودية لعام 2026
 دليل عملي يساعد الشركات الدولية على اختيار طريقة دخول السوق السعودية، وتحديد ما يلزمها من استعدادات، والحفاظ على سير العمل وفق الخطة خلال أول 90 يومًا.
-نشرته Vested KSA في 2 يونيو 2026 وحدّثته في 6 يونيو 2026
+نشرته Vested KSA في 2 يونيو 2026 وحدّثته في 23 ديسمبر 2026
 ### 1. حدّد كيف ستعمل قبل اختيار الكيان
 تتأخر معظم مشاريع دخول السوق حين تبدأ الشركة في إعداد الأوراق قبل تحديد نموذج التشغيل. وقبل اختيار الهيكل، حدّد أول عميل في السعودية وكيف ستحقق الإيرادات وما الأنشطة المحلية والفريق وقنوات الشراء التي تحتاج إليها. واتفق على القرارات التي سيحتفظ بها المقر الرئيسي وتلك التي سيفوّضها للفريق المحلي.
 **جرّب هذا الاختبار البسيط.** إذا لم تستطع وصف ما سيفعله فريقك محليًا خلال أول 90 يومًا، فربما لا يزال اختيار الكيان مبكرًا.
@@ -57,8 +57,11 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/ks
 - [برنامج المقرات الإقليمية في السعودية](https://vestedksa.com/ar/insights/regional-headquarters-rhq-saudi-arabia)
 - [التسجيل كمورّد في السعودية لدى أرامكو وسابك ونيوم وشركات صندوق الاستثمارات العامة](https://vestedksa.com/ar/insights/saudi-vendor-registration-aramco-pif)
 - [التوطين وبرنامج نطاقات للشركات الدولية](https://vestedksa.com/ar/insights/saudization-nitaqat-hr-saudi-arabia)
+### الخطوة التالية
+حدّدوا أول التزام للفريق في السعودية. فتوقيع عقد وتعيين أول موظف وإصدار أول فاتورة تتطلب ترتيبات مختلفة.
+[اطّلعوا على خطة بدء الأعمال في السعودية](https://vestedksa.com/ar/saudi-market-entry)
 ### المصادر الرسمية
-- [استثمر في السعودية | نظرة عامة على خدمات المستثمرين](https://eservices.misa.gov.sa/en/investorServicesOverview)
+- [وزارة الاستثمار | دليل المستثمر](https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf)
 - [وزارة التجارة | تأسيس شركة ذات مسؤولية محدودة](https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=99)
 - [هيئة الزكاة والضريبة والجمارك (ZATCA) | رحلة ضريبة القيمة المضافة](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/tax-journey.aspx)
 - [قوى | نطاقات](https://www.qiwa.sa/en/business-owners/manage-establishment/what-nitaqat-and-how-it-calculated)
@@ -78,7 +81,8 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/ks
 - [برنامج المقرات الإقليمية في السعودية](https://vestedksa.com/ar/insights/regional-headquarters-rhq-saudi-arabia)
 - [التسجيل كمورّد في السعودية لدى أرامكو وسابك ونيوم وشركات صندوق الاستثمارات العامة](https://vestedksa.com/ar/insights/saudi-vendor-registration-aramco-pif)
 - [التوطين وبرنامج نطاقات للشركات الدولية](https://vestedksa.com/ar/insights/saudization-nitaqat-hr-saudi-arabia)
-- [استثمر في السعودية | نظرة عامة على خدمات المستثمرين](https://eservices.misa.gov.sa/en/investorServicesOverview)
+- [اطّلعوا على خطة بدء الأعمال في السعودية](https://vestedksa.com/ar/saudi-market-entry)
+- [وزارة الاستثمار | دليل المستثمر](https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf)
 - [وزارة التجارة | تأسيس شركة ذات مسؤولية محدودة](https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=99)
 - [هيئة الزكاة والضريبة والجمارك (ZATCA) | رحلة ضريبة القيمة المضافة](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/tax-journey.aspx)
 - [قوى | نطاقات](https://www.qiwa.sa/en/business-owners/manage-establishment/what-nitaqat-and-how-it-calculated)
@@ -107,7 +111,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/ks
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "dateModified": "2026-06-06",
+  "dateModified": "2026-12-23",
   "headline": "دليل دخول السوق السعودية لعام 2026",
   "mainEntityOfPage": "https://vestedksa.com/ar/insights/ksa-market-entry-guide-2026"
 }

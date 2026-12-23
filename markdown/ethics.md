@@ -1,5 +1,5 @@
 ---
-title: "Ethics & Governance | Vested KSA"
+title: "Governance, fees and client approvals | Vested KSA"
 description: "How Vested KSA coordinates approvals, documents decisions and responds to business due diligence requests."
 canonical: "https://vestedksa.com/ethics"
 language: "en"
@@ -10,7 +10,7 @@ direct_markdown: "/ethics.md"
 alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/ethics"},{"hreflang":"ar","href":"https://vestedksa.com/ar/ethics"},{"hreflang":"zh-Hans","href":"https://vestedksa.com/zh/ethics"},{"hreflang":"x-default","href":"https://vestedksa.com/ethics"}]
 ---
 
-# Ethics & Governance | Vested KSA
+# Governance, fees and client approvals | Vested KSA
 > How Vested KSA coordinates approvals, documents decisions and responds to business due diligence requests.
 ## Page Metadata
 - Canonical: https://vestedksa.com/ethics
@@ -21,7 +21,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/ethics"},{"
 - Alternate languages: en (https://vestedksa.com/ethics), ar (https://vestedksa.com/ar/ethics), zh-Hans (https://vestedksa.com/zh/ethics), x-default (https://vestedksa.com/ethics)
 ## Main Content
 ## Ethics & Governance.
-How we operate. What we stand for. The standards we hold ourselves to.
+Who can act on your behalf, who approves costs and what records can your team review?
 ### Our Governance Framework
 Before work starts, we agree on responsibilities, approval limits and the records your team needs to review.
 #### Why This Matters
@@ -30,32 +30,32 @@ For example, your local coordinator can collect supplier quotations while your f
 #### Due diligence requests
 Send your due diligence checklist to hello@vestedksa.com. We will confirm which records are available and any confidentiality conditions before sharing.
 ### Code of Conduct
-Our code of conduct applies to every employee, contractor, and partner. It's non-negotiable.
+The following principles guide our work with clients, contractors and business partners.
 #### Anti-Bribery & Anti-Corruption
 We prohibit bribery and facilitation payments. Raise any request to bypass an approval process with the engagement lead.
 #### Conflict of Interest
-We disclose all potential conflicts. If a team member has a financial interest in a decision, they recuse themselves. We document everything.
+Disclose any personal or financial interest in a supplier before reviewing its quote. Agree who will assess the offer independently and document that decision.
 #### Fair Dealing
-We treat clients, partners, and employees fairly. We don't engage in deceptive practices. We honor commitments. We admit mistakes and correct them.
-#### Whistleblower Protection
-Employees and contractors can report misconduct confidentially, without fear of retaliation. This is essential for maintaining integrity.
-#### Zero Tolerance for Fraud
-Any employee or partner engaged in fraud is immediately terminated and reported to relevant authorities. We don't hide problems.
+Give suppliers the same brief and record the reasons for a recommendation. The authorised client representative decides which offer to accept.
+#### Reporting concerns
+Ask for a confidential reporting channel if the concern involves your usual contact. Share sensitive details only after confirming who will receive them.
+#### Suspected fraud
+If a payment request looks suspicious, pause the transfer. Verify the request through a previously confirmed contact and preserve the original records for review.
 #### Professional Excellence
 Ask which qualifications are relevant to your work and what evidence can be shared.
 ### Financial Transparency
-Your money is yours. We are custodians, not owners. Here's how we protect it.
-**Every client gets a dedicated account ledger.** Monthly, we provide detailed reporting of all transactions, fees, and activities. No surprises. No hidden costs. Open-book operations.
+Set spending limits and identify your authorised approvers before anyone incurs costs on your behalf.
+For example, your local coordinator may request quotations and compare prices. A purchase order still needs approval from the person your company designates.
 #### Client funds
 Before transferring money, obtain written confirmation of how any client funds will be held, who can approve payments and how transactions will be reconciled.
 #### Monthly Reporting
-Every client receives a monthly statement showing all deposits, expenses, transactions, and balances. You always know where your money is.
+If you request monthly reporting, agree which amounts, approvals and supporting records each statement must include.
 #### Financial review
 Specify the reporting period and evidence your procurement team needs.
 #### Clear Fee Structure
-All fees are quoted upfront and in writing. No surprise charges. No "miscellaneous" line items. What we quote is what you pay.
+Agree our fees in writing for the defined scope. Identify government charges, third-party estimates and how to approve any change before adding work.
 ### Compliance Framework
-We operate under Saudi law, international best practices, and client contractual requirements. Compliance isn't optional, it's foundational.
+We coordinate records and deadlines within the agreed scope. Refer legal and tax interpretations to qualified advisers.
 #### Saudi Regulatory Compliance
 We identify filing requirements for the agreed activities, coordinate applications and track response dates. Licensed advisers address legal questions. Approval rests with the relevant authority.
 #### International Standards
@@ -67,10 +67,10 @@ Agree on authorised recipients and a suitable channel before sharing confidentia
 #### Review schedule
 Agree review frequency, scope and reporting responsibilities in the engagement terms.
 ### We Welcome Due Diligence
-If you're a serious company considering engaging with us, we encourage you to vet us thoroughly. We provide everything you need to make an informed decision.
-We provide prospective clients with the due-diligence materials that can be shared for their engagement, including company identity records, governance policies, operating controls, and reference materials where confidentiality permits. Ask. We'll route the right evidence through the right process.
+Your procurement team can request evidence before appointing a local service provider.
+Tell us which records are mandatory for your review. We confirm what is available and whether access requires a confidentiality agreement. A request for a certificate does not imply we hold it.
 #### What You Can Request
-- Commercial registration and business license (CR)
+- Commercial Registration (CR) and any relevant activity licences
 - Audit, insurance, or certification records where applicable to the engagement
 - Registration or good-standing evidence that can be shared through due-diligence channels
 - Detailed organizational chart and key personnel backgrounds
@@ -81,21 +81,22 @@ We provide prospective clients with the due-diligence materials that can be shar
 #### How to Conduct Due Diligence
 Email hello@vestedksa.com with the records you need and your deadline. We will confirm availability and the process for sharing them.
 [Download the partner due-diligence request list →](https://vestedksa.com/ksa-due-diligence-request-list.txt)
-### What Clients Receive
-Transparency is built into our operations. Here's what you get, every month.
-#### Monthly Operations Report
-Summary of activities, milestones, key decisions, and updates on all services provided. This is your window into what we're doing for you.
-#### Financial Statements
-Detailed ledger of all transactions, expenses, and balances. Every penny accounted for.
-#### Compliance Status
-Are we compliant with all applicable laws? We tell you. If there's a risk or gap, we flag it immediately and propose solutions.
+### Reporting options
+Select the reports, frequency and authorised recipients in the scope of work. These are examples of what a report can cover.
+#### Operations report
+Completed tasks, next deadlines and decisions awaiting headquarters’ approval.
+#### Expense records
+Agreed expense categories, available receipts and items awaiting reconciliation.
+#### Filing status
+Filing dates, outstanding evidence and questions to refer to a qualified adviser. A status report is an administrative record and carries no legal opinion.
 #### HR Dashboard
-For clients using our people services: headcount, turnover, salary ranges, training completed, and compliance status.
+Staffing totals and upcoming deadlines. Agree separately who can access any individual employee records.
 #### Milestone Tracking
-Are we on schedule? On budget? We track it and report it. You always know where you stand.
+Planned and actual dates, reasons for delays and the person responsible for the next step.
 #### Ad-Hoc Reporting
-Need a special report for your board or auditors? We provide it. Transparency is the default, not an exception.
+For a board or audit request, provide the reporting period, purpose and deadline so we can confirm what is available.
 ### Have questions about our governance?
+[See a sample weekly report](https://vestedksa.com/saudi-managed-operations#example)
 [Contact us →](https://vestedksa.com/contact)
 
 ## Public Page Resources
@@ -103,6 +104,7 @@ Need a special report for your board or auditors? We provide it. Transparency is
 ### Links
 
 - [Download the partner due-diligence request list →](https://vestedksa.com/ksa-due-diligence-request-list.txt)
+- [See a sample weekly report](https://vestedksa.com/saudi-managed-operations#example)
 - [Contact us →](https://vestedksa.com/contact)
 
 ## Public Structured Data
@@ -113,7 +115,7 @@ Need a special report for your board or auditors? We provide it. Transparency is
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Ethics & Governance | Vested KSA",
+  "name": "Governance, fees and client approvals | Vested KSA",
   "url": "https://vestedksa.com/ethics",
   "description": "How Vested KSA coordinates approvals, documents decisions and responds to business due diligence requests.",
   "inLanguage": "en",

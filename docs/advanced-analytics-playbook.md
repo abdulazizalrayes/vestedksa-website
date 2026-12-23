@@ -6,7 +6,7 @@ This is a non-visual operating playbook for Search Console, GA4, Vercel logs, an
 
 Use `/data/analytics-events.json` as the source of truth for event names, allowed parameters, funnel stages, and privacy rules.
 
-Core GA4 key events:
+Contact and engagement diagnostics (SMTP acceptance, clicks and downloads). None establishes qualification.
 
 - `lead_form_submit`
 - `email_click`
@@ -18,6 +18,8 @@ Core GA4 key events:
 Supporting events:
 
 - `lead_form_start`
+- `lead_form_error`
+- `service_path_select`
 - `lead_cta_click`
 - `view_key_page`
 - `agent_resource_read`
@@ -48,7 +50,7 @@ Agent-surface events are emitted as privacy-safe JSON in Vercel runtime logs. Wh
 
 3. GA4
    - Review traffic and leads by country, source, medium, landing page, and service interest.
-   - Mark the six core conversion events as key events.
+   - Reconcile mail acceptance with actual receipt and verified opportunities. Keep CTA and download events diagnostic. Never count QA or agent events as sales.
    - Segment traffic from GCC, United States, United Kingdom, China, India, Germany, and France.
    - Review language switch demand before adding more localized content.
 

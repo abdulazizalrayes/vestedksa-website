@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "mapVersion": "2026-12-21",
+  "mapVersion": "2026-12-23",
   "title": "Vested KSA Website Architecture",
   "description": "Authoritative machine-readable map of the Vested KSA public website, agent-readiness layer, data contracts, runtime flows, integrations, deployment boundaries, and change guidance.",
   "identityLock": {
@@ -21,10 +21,10 @@
   },
   "sourceState": {
     "privateReportAccess": "scripts/check-private-demand-report.mjs uses existing authenticated Vercel CLI access, verifies the exact production-only private store and repository, and reads aggregate reports in memory without rotating secrets or persisting private data locally.",
-    "mapBasis": "Current Vested main tree plus release evidence recorded in Paperclip VES-406",
+    "mapBasis": "Tracked Vested KSA release tree. Confirm the live commit and alias with GitHub and Vercel for each release.",
     "branch": "main",
-    "commit": "Use current GitHub main; exact Agent Concierge release commit is recorded in VES-406",
-    "productionDeployment": "Exact validated deployment is recorded in VES-406",
+    "commit": "Use the verified main merge commit for the release. Historical evidence below is dated.",
+    "productionDeployment": "Resolve the current production deployment via vercel inspect vestedksa.com. Verify the linked Vested project and main commit.",
     "productionDeploymentState": "Release is complete only after the live validation suite passes",
     "productionAlias": "https://vestedksa.com",
     "releaseReconciliation": {
@@ -99,13 +99,13 @@
       }
     ],
     "metrics": {
-      "canonicalHtmlPages": 54,
-      "sitemapUrls": 54,
+      "canonicalHtmlPages": 63,
+      "sitemapUrls": 63,
       "insightGuides": 8,
       "structuredDataResources": 16,
-      "markdownCompanions": 54,
+      "markdownCompanions": 63,
       "mcpTools": 11,
-      "mcpResources": 15,
+      "mcpResources": 17,
       "serverlessEndpoints": 6,
       "publicLanguages": 3
     }
@@ -242,14 +242,28 @@
       "/zh",
       "/contact",
       "/ar/contact",
-      "/zh/contact"
+      "/zh/contact",
+      "/saudi-market-entry",
+      "/ar/saudi-market-entry",
+      "/zh/saudi-market-entry",
+      "/saudi-supplier-qualification",
+      "/ar/saudi-supplier-qualification",
+      "/zh/saudi-supplier-qualification",
+      "/saudi-managed-operations",
+      "/ar/saudi-managed-operations",
+      "/zh/saudi-managed-operations"
     ],
     "assets": [
       "assets/business.css",
       "assets/business.js",
       "assets/inquiry.js",
       "language-switcher.js",
-      "assets/reading.css"
+      "assets/reading.css",
+      "assets/fonts/",
+      "assets/hero-800.webp",
+      "assets/hero-1440.webp",
+      "favicon.ico",
+      "404.html"
     ],
     "routing": "Market entry, suppliers, operations, combined or an individual service. Shared POST /api/contact. Only explicit SMTP acceptance counts as lead_form_submit. Confirm receipt and qualification separately.",
     "localizedDownloads": [
@@ -262,7 +276,9 @@
       "/ksa-vendor-registration-pack-ar.txt",
       "/ksa-vendor-registration-pack-zh.txt"
     ],
-    "localization": "Each of 18 page families shares an English, Arabic and Simplified Chinese alternate set and same-page language links. Service anchors and download languages follow the active locale."
+    "localization": "Each of 21 page families includes reciprocal HTML and sitemap alternates plus native language links. JavaScript preserves service selection and guards non-empty draft changes without storing the draft.",
+    "form": "Localized validation in the browser and API. Limits in UTF-16 units are name 120, work email 254, company 160, country 120, service 80, message 4000. Service selection helps route the brief. Agent fit does not prevent a human form from reaching the mail handler.",
+    "navigation": "The three project choices are available in all three languages with illustrative work tables. Every guide links directly to related scope. A mobile menu and cookie preference control remain reachable by keyboard."
   },
   "canonicalPages": [
     {
@@ -591,6 +607,60 @@
       "file": "zh/terms.html",
       "language": "zh-Hans",
       "type": "legal"
+    },
+    {
+      "path": "/saudi-market-entry",
+      "file": "saudi-market-entry.html",
+      "language": "en",
+      "type": "service"
+    },
+    {
+      "path": "/ar/saudi-market-entry",
+      "file": "ar/saudi-market-entry.html",
+      "language": "ar",
+      "type": "service"
+    },
+    {
+      "path": "/zh/saudi-market-entry",
+      "file": "zh/saudi-market-entry.html",
+      "language": "zh-Hans",
+      "type": "service"
+    },
+    {
+      "path": "/saudi-supplier-qualification",
+      "file": "saudi-supplier-qualification.html",
+      "language": "en",
+      "type": "service"
+    },
+    {
+      "path": "/ar/saudi-supplier-qualification",
+      "file": "ar/saudi-supplier-qualification.html",
+      "language": "ar",
+      "type": "service"
+    },
+    {
+      "path": "/zh/saudi-supplier-qualification",
+      "file": "zh/saudi-supplier-qualification.html",
+      "language": "zh-Hans",
+      "type": "service"
+    },
+    {
+      "path": "/saudi-managed-operations",
+      "file": "saudi-managed-operations.html",
+      "language": "en",
+      "type": "service"
+    },
+    {
+      "path": "/ar/saudi-managed-operations",
+      "file": "ar/saudi-managed-operations.html",
+      "language": "ar",
+      "type": "service"
+    },
+    {
+      "path": "/zh/saudi-managed-operations",
+      "file": "zh/saudi-managed-operations.html",
+      "language": "zh-Hans",
+      "type": "service"
     }
   ],
   "publicDownloads": [
@@ -738,7 +808,8 @@
       "routeMap": "markdown-routes.ts",
       "purpose": "Select HTML or Markdown using q-values, media-range specificity, q=0 exclusion, and an HTML tie/default rule",
       "fallback": "Continue to ordinary static HTML when Markdown is not preferred or no companion is available",
-      "runtime": "nodejs"
+      "runtime": "nodejs",
+      "telemetry": "GET only. Exclude validation traffic. The Markdown response handler owns completed representation reads for negotiated and direct paths."
     },
     "serverlessEndpoints": [
       {
@@ -805,7 +876,7 @@
           "method": "SendMessage"
         },
         "dependency": "lib/agent-concierge.cjs, lib/agent-localization.cjs, lib/demand-capture.cjs, and verified public data/*.json",
-        "purpose": "Stateless, deterministic, bilingual cited market-entry conversation and inquiry preparation for other agents, with isolated sanitized demand capture",
+        "purpose": "Stateless, deterministic, trilingual cited market-entry conversation and inquiry preparation for other agents, with isolated sanitized demand capture",
         "protections": [
           "Vercel edge rate limit shared with the MCP endpoint",
           "32 KiB body limit",
@@ -856,7 +927,7 @@
     "sidecarRoot": "markdown/",
     "directUrlPattern": "Clean page path plus .md, with /index.md for the root page",
     "legacyUrlPattern": "/markdown/<page>.md",
-    "coverage": "54 of 54 canonical, indexable HTML sitemap pages",
+    "coverage": "63 of 63 canonical, indexable HTML sitemap pages",
     "exclusions": [
       "Navigation",
       "Headers",
@@ -929,7 +1000,8 @@
       "schema-versions",
       "changelog",
       "procurement-routing",
-      "agent-concierge"
+      "agent-concierge",
+      "markdown-manifest"
     ],
     "safety": {
       "submitsForms": false,
@@ -942,13 +1014,15 @@
         "internships",
         "training",
         "vendor pitches",
-        "retail shopping",
+        "retail",
         "consumer visa requests",
         "spam",
         "paid backlinks",
-        "unrelated requests"
+        "unrelated requests",
+        "restaurants"
       ]
-    }
+    },
+    "transport": "JSON-RPC via POST. GET metadata remains available. Streaming GET requests receive 405."
   },
   "a2a": {
     "name": "Vested KSA Agent Concierge",
@@ -961,7 +1035,8 @@
     "readOnly": true,
     "responseLanguages": [
       "en",
-      "ar"
+      "ar",
+      "zh-Hans"
     ],
     "ambiguityPolicy": "Supplier wording without explicit Saudi buyer registration need or explicit inbound sales intent remains maybe_fit and cannot prepare an inquiry.",
     "skills": [
@@ -985,7 +1060,8 @@
       "sanitizedDemandRetentionDays": 90,
       "logsPromptsOrPersonalData": false,
       "explicitApprovalRequiredBeforeExternalContact": true
-    }
+    },
+    "classification": "Shared with MCP. Classify actual business context, role and service, using separate decisions for public information, draft eligibility and sanitized private demand. Preserve explicit approval for any external communication."
   },
   "privateDemandLearning": {
     "documentation": "docs/demand-learning.md",
@@ -1106,10 +1182,11 @@
     "client": {
       "ga4MeasurementId": "G-7STG2HDV42",
       "gtmContainerId": "GTM-WL2FN4PR",
-      "consentMechanism": "One consent-aware analytics-loader.js on all 54 canonical pages; analytics and advertising storage default to denied and GA4/GTM load only after acceptance. Direct-entry pages without the homepage banner receive an English, Arabic, or Chinese accept/decline prompt; stored choices suppress it.",
+      "consentMechanism": "One consent-aware analytics-loader.js on all 63 canonical pages; analytics and advertising storage default to denied and GA4/GTM load only after acceptance. Direct-entry pages without the homepage banner receive an English, Arabic, or Chinese accept/decline prompt; stored choices suppress it.",
       "globalTracker": "analytics-loader.js plus language-switcher.js and page-level event helpers",
-      "contactCampaignAttribution": "Contact start/submit events explicitly target the Vested measurement ID and include validated current-page UTM source, medium and campaign labels. No session reset or historical event replay. See docs/contact-attribution.md.",
-      "qaIsolation": "Labelled QA emits qa_ diagnostics instead of business conversion names. A consented tab-local QA expiry lasts 30 minutes of activity; no identity or message is stored. Contact QA is labelled in email and excluded before demand persistence. Aggregate conversion reporting excludes QA and separates unverified legacy attribution. See docs/qa-exclusion.md."
+      "contactCampaignAttribution": "Consent-gated, validated first landing and short-lived first-touch campaign labels survive local navigation. Clear on withdrawal. No free text or email in analytics.",
+      "qaIsolation": "Labelled QA emits qa_ diagnostics instead of business conversion names. A consented tab-local QA expiry lasts 30 minutes of activity; no identity or message is stored. Contact QA is labelled in email and excluded before demand persistence. Aggregate conversion reporting excludes QA and separates unverified legacy attribution. See docs/qa-exclusion.md.",
+      "reporting": "Separate QA, machine events, interactions, mail acceptance and independent reviewed sales aggregates. Missing verified sales counts are unknown. Do not infer a lead from a click."
     },
     "keyEvents": [
       "lead_form_submit",
@@ -1159,7 +1236,7 @@
     },
     {
       "id": "google-analytics",
-      "role": "Client analytics and conversion events"
+      "role": "Client analytics and mail acceptance events"
     },
     {
       "id": "google-tag-manager",
@@ -1230,14 +1307,13 @@
     },
     "releaseSequence": [
       "npm run validate:release",
-      "npm audit --omit=dev",
+      "npm audit --audit-level=moderate",
       "vercel build --prod",
       "npm run validate:deployment-output",
-      "Commit and push the exact source state",
-      "vercel deploy --prebuilt --prod",
-      "npm run validate:live",
+      "Push the tested branch and verify its preview. Merge into main for production through the existing Git integration. Avoid a second deployment when Git is healthy.",
+      "Confirm project and commit identity, run npm run validate:live and verify the custom domain",
       "npm run indexnow:submit",
-      "Record evidence in VES-406"
+      "Record verification, rollback and any external checks still pending"
     ],
     "deploymentIgnore": [
       "previews/",
@@ -1298,7 +1374,7 @@
       "layer": "application",
       "name": "Static multipage site",
       "kind": "frontend",
-      "description": "54 canonical HTML pages across three languages, including eight guides per language and twelve localized download files."
+      "description": "63 canonical HTML pages across three languages, including eight guides per language and twelve localized download files."
     },
     {
       "id": "contact-form",
@@ -1333,7 +1409,7 @@
       "layer": "application",
       "name": "Agent Concierge",
       "kind": "serverless-function",
-      "description": "Implements bilingual A2A 1.0 JSON-RPC SendMessage with deterministic, cited, stateless market-entry guidance, client-only routing and isolated sanitized demand capture."
+      "description": "Implements trilingual A2A 1.0 JSON-RPC SendMessage with deterministic, cited, stateless market-entry guidance, client-only routing and isolated sanitized demand capture."
     },
     {
       "id": "demand-sanitizer",
@@ -1389,7 +1465,7 @@
       "layer": "discovery",
       "name": "Sitemap and robots",
       "kind": "discovery",
-      "description": "54 canonical indexable HTML sitemap URLs and an explicit search/input-versus-training crawler policy."
+      "description": "63 canonical indexable HTML sitemap URLs and an explicit search/input-versus-training crawler policy."
     },
     {
       "id": "llms-discovery",
@@ -1445,7 +1521,7 @@
       "layer": "external",
       "name": "GA4 and GTM",
       "kind": "external-service",
-      "description": "Receives privacy-safe page, intent, language, download, and conversion events."
+      "description": "Receives privacy-safe page, intent, language, download, and mail acceptance events."
     },
     {
       "id": "google-search",
@@ -1473,7 +1549,7 @@
       "layer": "operations",
       "name": "Validation suite",
       "kind": "operations",
-      "description": "Determinism, schema, A2A, bilingual routing, redaction, isolation, retention, poison resistance, clustering, MCP, SEO, build inventory, live endpoint, and dependency checks."
+      "description": "Determinism, schema, A2A, trilingual routing, redaction, isolation, retention, poison resistance, clustering, MCP, SEO, build inventory, live endpoint, and dependency checks."
     },
     {
       "id": "vercel-deploy",
@@ -1699,7 +1775,7 @@
         "No form, email, WhatsApp, meeting, or CRM action",
         "No raw prompt, personal-data, or conversation storage",
         "Only sanitized genuine client-demand records enter the isolated private store",
-        "English and Arabic routing use the same client-only fit boundary",
+        "English, Arabic and Chinese routing use the same client-only fit boundary",
         "No legal, tax, licensing, or approval guarantee",
         "Inquiry preparation remains not_submitted",
         "Content-Signal remains search=yes, ai-input=yes, ai-train=no"
@@ -1783,7 +1859,7 @@
         {
           "from": "contact-form",
           "to": "ga4-gtm",
-          "action": "Record privacy-safe conversion event after success"
+          "action": "Record only SMTP acceptance after success"
         }
       ],
       "invariants": [
@@ -2172,7 +2248,7 @@
     "Repository-local architecture files are intentionally excluded from the public Vercel deployment."
   ],
   "freshness": {
-    "lastAudited": "2026-09-08",
+    "lastAudited": "2026-12-23",
     "updateThisMapWhen": [
       "A canonical route is added, removed, or renamed",
       "A data contract or MCP tool changes",

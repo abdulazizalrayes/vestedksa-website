@@ -22,7 +22,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/mi
 ## Main Content
 ## التسجيل الاستثماري لدى وزارة الاستثمار والسجل التجاري في السعودية
 حدّد أولًا الأنشطة التي ستزاولها الشركة في السعودية. أحلّ نظام الاستثمار المحدّث التسجيل لدى وزارة الاستثمار محلّ إجراءات الترخيص الاستثماري العام. ويظلّ إصدار السجل التجاري والحصول على ما يتطلبه النشاط من تراخيص أو موافقات إجراءات مستقلة.
-نشرته Vested KSA في 6 يونيو 2026
+نشرته Vested KSA في 6 يونيو 2026 وحدّثته في 23 ديسمبر 2026
 ### الخطوات الأساسية بالترتيب
 1. **عند تحديد النشاط،** وضّح ما ستبيعه الشركة السعودية وما ستقدّمه من منتجات أو خدمات، ومن ستوظّف، وما ستستورده أو تديره.
 2. **تحقّق من التسجيل الاستثماري وموافقات النشاط.** على المستثمر الأجنبي المشمول بمتطلب التسجيل أن يسجّل لدى وزارة الاستثمار قبل الاستثمار. وبعد إشعار الوزارة باكتمال التسجيل، يمكنه التقدّم لإصدار السجل التجاري والحصول على التراخيص اللازمة من الجهات المختصة. وإذا كان النشاط مقيّدًا، فتحقّق من حاجته إلى موافقة مسبقة.
@@ -43,8 +43,11 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/mi
 ترجع معظم حالات التأخير إلى عدم تطابق النشاط مع العمل الفعلي، أو نقص التوقيعات، أو اختلاف أسماء الشركاء أو المساهمين بين المستندات، أو التقليل من متطلبات البنك للتحقق من هوية العميل. وقد يتعطل العمل أيضًا بسبب افتراض أن مجرد التسجيل الضريبي التلقائي يفي بمتطلبات التشغيل، أو تأخير التخطيط لاحتياجات الموارد البشرية وبوابات الموردين.
 ### رأي Vested KSA
 ينبغي أن تجمع خطة التأسيس في السعودية بين الإجراءات النظامية وتصميم آلية التشغيل. ومن الأفضل أن تحدد الخطة قبل تقديم أي طلب مسار تأسيس الكيان وصلاحيات اتخاذ القرار ومدى الجاهزية المصرفية ومسؤولَي الضرائب والموارد البشرية، وأن تشمل مستندات التسجيل كمورّد وجدولًا للمتابعة الأسبوعية.
+### الخطوة التالية
+اربطوا كل نشاط بالكيان الذي سيزاوله. وقبل تحديد موعد البدء، عيّنوا مسؤولاً للتحقق من التسجيل الاستثماري والسجل التجاري وأي موافقات أخرى.
+[اطّلعوا على خطة بدء الأعمال في السعودية](https://vestedksa.com/ar/saudi-market-entry)
 ### المصادر الرسمية
-- [استثمر في السعودية | نظرة عامة على خدمات المستثمرين](https://eservices.misa.gov.sa/en/investorServicesOverview)
+- [وزارة الاستثمار | دليل المستثمر](https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf)
 - [وزارة التجارة | تأسيس شركة ذات مسؤولية محدودة](https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=99)
 - [هيئة الزكاة والضريبة والجمارك (ZATCA) | رحلة الزكاة](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/zakat-journey.aspx)
 - [وزارة الاستثمار | نظام الاستثمار المحدّث ولوائحه](https://misa.gov.sa/activities/laws-regulations-copy/)
@@ -57,7 +60,8 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/mi
 
 ### Links
 
-- [استثمر في السعودية | نظرة عامة على خدمات المستثمرين](https://eservices.misa.gov.sa/en/investorServicesOverview)
+- [اطّلعوا على خطة بدء الأعمال في السعودية](https://vestedksa.com/ar/saudi-market-entry)
+- [وزارة الاستثمار | دليل المستثمر](https://misa.gov.sa/app/uploads/2026/07/Investor-Guide_13-02_compressed_compressed.pdf)
 - [وزارة التجارة | تأسيس شركة ذات مسؤولية محدودة](https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=99)
 - [هيئة الزكاة والضريبة والجمارك (ZATCA) | رحلة الزكاة](https://zatca.gov.sa/en/HelpCenter/CustomerJourney/Pages/zakat-journey.aspx)
 - [وزارة الاستثمار | نظام الاستثمار المحدّث ولوائحه](https://misa.gov.sa/activities/laws-regulations-copy/)
@@ -85,7 +89,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/mi
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "dateModified": "2026-06-06",
+  "dateModified": "2026-12-23",
   "headline": "التسجيل الاستثماري لدى وزارة الاستثمار والسجل التجاري في السعودية",
   "mainEntityOfPage": "https://vestedksa.com/ar/insights/misa-licensing-commercial-registration-saudi-arabia"
 }

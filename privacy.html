@@ -30,14 +30,12 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link href="/assets/business.css" rel="stylesheet">
-  <script src="/analytics-loader.js?v=20260822-3"></script>
-  <script src="/language-switcher.js?v=20261221-2" defer></script>
-  <script src="/assets/business.js?v=20261221-2" defer></script>
-  <link href="/assets/reading.css" rel="stylesheet">
+  <link rel="preload" as="font" href="/assets/fonts/inter-latin.woff2" type="font/woff2" crossorigin>
+  <link href="/assets/business.css?v=20261223-1" rel="stylesheet">
+  <script src="/analytics-loader.js?v=20261223-1"></script>
+  <script src="/language-switcher.js?v=20261223-1" defer></script>
+  <script src="/assets/business.js?v=20261223-1" defer></script>
+  <link href="/assets/reading.css?v=20261223-1" rel="stylesheet">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -82,11 +80,16 @@
       <a href="/#faq">FAQ</a>
     </div>
     <a class="contact-link" href="/contact">Contact us</a>
+    <div class="vested-language-switcher vested-language-switcher--desktop" role="group" aria-label="Language" dir="ltr">
+      <a class="vested-language-link is-active" href="/privacy" lang="en" hreflang="en" aria-label="EN English" aria-current="page">EN</a>
+      <a class="vested-language-link" href="/ar/privacy" lang="ar" hreflang="ar" aria-label="العربية">ع</a>
+      <a class="vested-language-link" href="/zh/privacy" lang="zh-Hans" hreflang="zh-Hans" aria-label="简体中文">中文</a>
+    </div>
   </div></nav>
   <main class="wrap reading" id="main-content">
 <div class="container">
 <h1>Privacy Policy</h1>
-<p class="last-updated">Last updated: March 23, 2026</p>
+<p class="last-updated">Last updated 23 December 2026</p>
 <section>
 <h2>Introduction</h2>
 <p>Vested KSA ("we," "us," "our," or "Company") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website <strong>https://vestedksa.com</strong> (the "Site").</p>
@@ -99,22 +102,14 @@
 <ul>
 <li>Your name</li>
 <li>Email address</li>
-<li>Phone number</li>
+<li>Country</li>
+<li>Service requested</li>
 <li>Company name</li>
 <li>Message content</li>
 <li>Any additional information you choose to provide</li>
 </ul>
 <h3>Automatically Collected Information</h3>
-<p>When you visit our Site, we automatically collect certain information about your device and interaction:</p>
-<ul>
-<li>IP address</li>
-<li>Browser type and version</li>
-<li>Operating system</li>
-<li>Pages visited and time spent</li>
-<li>Referral source</li>
-<li>Device identifiers</li>
-<li>Cookies and similar tracking technologies</li>
-</ul>
+<p>For delivery and security, our systems process technical data such as your IP address and browser type. Inquiry emails include the contact page, referral source when available and browser details. With your permission, analytics also records page visits, time spent and interactions using cookies and device identifiers.</p>
 </section>
 <section>
 <h2>2. How We Use Your Information</h2>
@@ -152,13 +147,8 @@
 </section>
 <section>
 <h2>5. Cookies and Tracking Technologies</h2>
-<p>Our Site uses cookies and similar tracking technologies to enhance your experience. These include:</p>
-<ul>
-<li><strong>Essential cookies:</strong> Required for Site functionality</li>
-<li><strong>Analytics cookies:</strong> Help us understand how you use the Site (Google Analytics)</li>
-<li><strong>Preference cookies:</strong> Remember your settings and preferences</li>
-</ul>
-<p>You can control cookie settings through your browser preferences. Disabling certain cookies may affect Site functionality.</p>
+<p>We save your cookie choice in this browser. Google Analytics and Tag Manager load only when you accept analytics. With permission, we keep the initial page path and validated campaign labels in this tab for up to 30 minutes. If you submit an inquiry during that time, we include these details in our internal inquiry email. We do not save form text in browser storage for analytics.</p>
+<p>Use Cookie preferences in the footer to change your choice. Declining stops analytics and clears the campaign details saved in this tab. You can still send an inquiry.</p>
 </section>
 <section>
 <h2>6. Third-Party Services</h2>
@@ -171,6 +161,7 @@
 </section>
 <section>
 <h2>7. Data Retention</h2>
+<p>We also use sanitized information about eligible business requests to understand demand. Those records exclude contact details and are retained for 90 days. Aggregate reports are retained for 180 days.</p>
 <p>We retain your personal information for as long as necessary to fulfill the purposes for which it was collected, unless a longer retention period is required by law. Typically:</p>
 <ul>
 <li>Contact form data: Up to 2 years</li>
@@ -225,7 +216,7 @@
 </section>
 </div>
   </main>
-  <div class="wrap reading-contacts"><div class="contact-links">
+  <div class="wrap reading-contacts" role="region" aria-label="Contact details"><div class="contact-links">
       <a dir="ltr" href="mailto:hello@vestedksa.com">hello@vestedksa.com</a>
       <a dir="ltr" href="tel:+966500067865">+966 50 006 7865</a>
       <a dir="ltr" href="https://wa.me/966500067865?text=Hello%20Vested%20KSA%2C%20I%20would%20like%20to%20discuss%20business%20support%20in%20Saudi%20Arabia." target="_blank" rel="noopener noreferrer">WhatsApp</a>
@@ -242,7 +233,7 @@
     <a href="/terms">Terms</a>
     <a href="https://www.linkedin.com/company/vested-ksa/" dir="ltr">LinkedIn</a>
   </div></footer>
-  <div class="cookie-banner" id="cookieBanner">
+  <div class="cookie-banner" id="cookieBanner" role="region" aria-label="Cookie preferences">
     <p>May we use analytics cookies to understand site usage?</p>
     <div class="cookie-banner-buttons">
       <button type="button" id="cookieAccept">Accept</button>

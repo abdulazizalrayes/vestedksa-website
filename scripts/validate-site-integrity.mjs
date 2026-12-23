@@ -8,7 +8,7 @@ import * as parse5 from "parse5";
 
 const ROOT = process.cwd();
 const BASE_URL = "https://vestedksa.com";
-const ANALYTICS_LOADER_SRC = "/analytics-loader.js?v=20260822-3";
+const ANALYTICS_LOADER_SRC = "/analytics-loader.js?v=20261223-1";
 const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, "markdown/manifest.json"), "utf8"));
 const company = JSON.parse(fs.readFileSync(path.join(ROOT, "data/company.json"), "utf8"));
 const RETIRED_LINKS = [
@@ -194,9 +194,11 @@ const middleware = read("middleware.ts");
 for (const route of ["/llms.txt", "/openapi.json", "/api/a2a", "/data/:path*", "/.well-known/:path*"]) {
   assert.ok(middleware.includes(`'${route}'`), `middleware telemetry coverage is missing ${route}`);
 }
-for (const event of ["crawler_visit", "markdown_representation_read", "llms_read", "openapi_read", "agent_resource_read"]) {
+for (const event of ["crawler_visit", "llms_read", "openapi_read", "agent_resource_read"]) {
   assert.ok(middleware.includes(`'${event}'`), `middleware telemetry event is missing ${event}`);
 }
+assert.ok(!middleware.includes("markdown_representation_read"), "Markdown reads belong only to the response handler");
+assert.equal(read("api/markdown.js").match(/markdown_representation_read/g)?.length, 1);
 const telemetry = read("lib/server-agent-telemetry.cjs");
 assert.ok(telemetry.includes("GA4_API_SECRET"), "server-side agent telemetry delivery is missing");
 assert.ok(!telemetry.includes('headers["x-forwarded-for"]'), "agent telemetry must not record IP addresses");
@@ -219,11 +221,21 @@ for (const token of ["storesConversation: false", "logsPromptOrPersonalData: fal
   assert.ok(concierge.includes(token), `Agent Concierge safety contract missing ${token}`);
 }
 
-const heroBytes = fs.statSync(path.join(ROOT, "assets/hero-market-entry-2026.jpg")).size;
-assert.ok(heroBytes <= 170 * 1024, `hero image exceeds 170 KiB budget: ${heroBytes} bytes`);
+const assetSize = file => fs.statSync(path.join(ROOT, file)).size;
+const mobile = assetSize("assets/hero-800.webp");
+const desktop = assetSize("assets/hero-1440.webp");
+assert.ok(mobile < 45 * 1024 && desktop < 100 * 1024, "Responsive image budget exceeded");
+assert.ok(assetSize("assets/fonts/noto-sans-arabic.woff2") < 100 * 1024);
+for (const file of ["index.html", "ar/index.html", "zh/index.html"]) {
+  for (const image of ["hero-800.webp", "hero-1440.webp"]) {
+    assert.ok(read(file).includes(image) && read("assets/business.css").includes(image));
+  }
+}
+assert.ok(read("404.html").includes("noindex"));
+assert.ok(assetSize("favicon.ico") > 0);
 
 console.log(
   `Site integrity validation passed: ${sitemapUrls.length} canonical pages, ` +
   `${entityFacts.length} consistent organization nodes, consent gate on every page, ` +
-  `phone and WhatsApp on every page, crawler policy aligned, hero ${heroBytes} bytes.`
+  `phone and WhatsApp on every page, crawler policy aligned, mobile/desktop images ${mobile}/${desktop} bytes.`
 );

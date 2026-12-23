@@ -30,14 +30,12 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link href="/assets/business.css" rel="stylesheet">
-  <script src="/analytics-loader.js?v=20260822-3"></script>
-  <script src="/language-switcher.js?v=20261221-2" defer></script>
-  <script src="/assets/business.js?v=20261221-2" defer></script>
-  <link href="/assets/reading.css" rel="stylesheet">
+  <link rel="preload" as="font" href="/assets/fonts/inter-latin.woff2" type="font/woff2" crossorigin>
+  <link href="/assets/business.css?v=20261223-1" rel="stylesheet">
+  <script src="/analytics-loader.js?v=20261223-1"></script>
+  <script src="/language-switcher.js?v=20261223-1" defer></script>
+  <script src="/assets/business.js?v=20261223-1" defer></script>
+  <link href="/assets/reading.css?v=20261223-1" rel="stylesheet">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -55,7 +53,7 @@
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "dateModified": "2026-06-06",
+  "dateModified": "2026-12-23",
   "headline": "Saudi Vendor Registration: Aramco, SABIC, NEOM and PIF Companies",
   "mainEntityOfPage": "https://vestedksa.com/insights/saudi-vendor-registration-aramco-pif"
 }
@@ -97,12 +95,17 @@
       <a href="/#faq">FAQ</a>
     </div>
     <a class="contact-link" href="/contact">Contact us</a>
+    <div class="vested-language-switcher vested-language-switcher--desktop" role="group" aria-label="Language" dir="ltr">
+      <a class="vested-language-link is-active" href="/insights/saudi-vendor-registration-aramco-pif" lang="en" hreflang="en" aria-label="EN English" aria-current="page">EN</a>
+      <a class="vested-language-link" href="/ar/insights/saudi-vendor-registration-aramco-pif" lang="ar" hreflang="ar" aria-label="العربية">ع</a>
+      <a class="vested-language-link" href="/zh/insights/saudi-vendor-registration-aramco-pif" lang="zh-Hans" hreflang="zh-Hans" aria-label="简体中文">中文</a>
+    </div>
   </div></nav>
   <main class="wrap reading" id="main-content">
 <p class="eyebrow">Vendor readiness</p>
 <h1>Saudi Vendor Registration: Aramco, SABIC, NEOM and PIF Companies</h1>
 <p class="lead">For many foreign companies, the sales bottleneck is not incorporation. It is becoming credible and complete enough to pass customer, supplier, and procurement registration requirements with major Saudi buyers.</p>
-<p class="meta">Published June 6, 2026 by Vested KSA</p>
+<p class="meta">Published June 6, 2026 by Vested KSA · Updated December 23, 2026</p>
 <h2>What major buyers expect</h2>
 <p>Aramco describes its supplier hub as a place for supplier resources, registration, qualification, contact information, and supplier portal access. SABIC's registration process covers profile creation, due diligence, technical qualification, and supplier onboarding. NEOM asks suppliers to register through its supplier portal and complete company details and supporting documents. Red Sea Global notes that suitable opportunities can lead to a formal vendor registration process and emphasizes supplier code-of-conduct requirements.</p>
 <h2>Core registration pack</h2>
@@ -123,10 +126,15 @@
 <p>PIF portfolio and giga-project opportunities are not one single portal or one uniform process. Many portfolio companies and project companies manage procurement through their own supplier portals, questionnaires, SAP Ariba workflows, or invitation-based processes. The practical move is to build a reusable Saudi supplier evidence pack, then adapt it to each buyer.</p>
 <h2>Vested KSA view</h2>
 <p>Vendor registration should begin before the sales team needs it. Companies that prepare a clean supplier pack, portal ownership process, and Saudi operating records early move faster when an RFI, RFQ, or tender opportunity appears.</p>
+<section class="project-step">
+<h2>What to prepare next</h2>
+<p>If the buyer has returned a file, keep the exact request, responding entity, product category and due date together. A difference between the factory name and the seller’s name may need buyer confirmation.</p>
+<p><a href="/saudi-supplier-qualification">See how we review a supplier file</a></p>
+</section>
 <div class="sources">
 <h2>Official and buyer sources</h2>
 <ul>
-<li><a href="https://www.aramco.com/en/what-we-do/suppliers">Aramco - Supplier hub</a></li>
+<li><a href="https://www.aramco.com/en/what-we-do/suppliers/become-a-supplier/international-suppliers">Aramco international suppliers</a></li>
 <li><a href="https://supplier.sabic.com/RegisterSABICSupplier.aspx">SABIC - Register as a supplier</a></li>
 <li><a href="https://www.neom.com/en-us/our-business/suppliers">NEOM - Suppliers portal</a></li>
 <li><a href="https://www.redseaglobal.com/en/vendor-registration/">Red Sea Global - Vendor registration</a></li>
@@ -140,7 +148,7 @@
 <a class="action" href="/contact?service=vendor">Request a vendor review</a>
 </div>
   </main>
-  <div class="wrap reading-contacts"><div class="contact-links">
+  <div class="wrap reading-contacts" role="region" aria-label="Contact details"><div class="contact-links">
       <a dir="ltr" href="mailto:hello@vestedksa.com">hello@vestedksa.com</a>
       <a dir="ltr" href="tel:+966500067865">+966 50 006 7865</a>
       <a dir="ltr" href="https://wa.me/966500067865?text=Hello%20Vested%20KSA%2C%20I%20would%20like%20to%20discuss%20business%20support%20in%20Saudi%20Arabia." target="_blank" rel="noopener noreferrer">WhatsApp</a>
@@ -157,7 +165,7 @@
     <a href="/terms">Terms</a>
     <a href="https://www.linkedin.com/company/vested-ksa/" dir="ltr">LinkedIn</a>
   </div></footer>
-  <div class="cookie-banner" id="cookieBanner">
+  <div class="cookie-banner" id="cookieBanner" role="region" aria-label="Cookie preferences">
     <p>May we use analytics cookies to understand site usage?</p>
     <div class="cookie-banner-buttons">
       <button type="button" id="cookieAccept">Accept</button>

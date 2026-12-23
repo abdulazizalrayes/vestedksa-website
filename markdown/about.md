@@ -1,5 +1,5 @@
 ---
-title: "About Vested | Operations Partner for International Companies in Saudi Arabia"
+title: "About Vested KSA | Our Saudi operations team"
 description: "Learn about Vested KSA, the market-entry and operations partner helping international companies establish and operate in Saudi Arabia."
 canonical: "https://vestedksa.com/about"
 language: "en"
@@ -10,7 +10,7 @@ direct_markdown: "/about.md"
 alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/about"},{"hreflang":"ar","href":"https://vestedksa.com/ar/about"},{"hreflang":"zh-Hans","href":"https://vestedksa.com/zh/about"},{"hreflang":"x-default","href":"https://vestedksa.com/about"}]
 ---
 
-# About Vested | Operations Partner for International Companies in Saudi Arabia
+# About Vested KSA | Our Saudi operations team
 > Learn about Vested KSA, the market-entry and operations partner helping international companies establish and operate in Saudi Arabia.
 ## Page Metadata
 - Canonical: https://vestedksa.com/about
@@ -21,25 +21,25 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/about"},{"h
 - Alternate languages: en (https://vestedksa.com/about), ar (https://vestedksa.com/ar/about), zh-Hans (https://vestedksa.com/zh/about), x-default (https://vestedksa.com/about)
 ## Main Content
 ## Who we are.
-A team built to help international companies succeed in Saudi Arabia.
-### Our Story
-When international companies decide to enter Saudi Arabia, they face a gap that no single consultant can fill. They need operational expertise, local market knowledge, compliance guidance, and a partner they can trust, someone who understands both the expectations of Western executives and the realities of Saudi business.
-Vested was founded by people who lived this gap. We've spent years working across the border, navigating the complexity, building networks, and understanding what it truly takes to help a foreign company not just establish itself in Saudi Arabia, but grow there with confidence and in compliance with local requirements.
-We built Vested because we realized that the best operations partner needed to be someone accountable, verified, and transparent. Someone who would be there from day one through year five. Someone who would move at startup speed while respecting Saudi Arabia's market dynamics. That's us.
+Our Riyadh team coordinates Saudi projects for international companies.
+### How we help
+A Saudi customer asks whether your engineers can start on site next month. Your headquarters needs to know who can sign, which approvals are outstanding and whether the team can travel in time.
+That is where our work starts. We agree who will follow up locally, collect the outstanding requirements and give your customer a contact in Saudi Arabia. Headquarters receives a record of open decisions and who is responsible for each one.
+You retain authority over contracts, hiring and spending. A local contact helps resolve day-to-day questions. Any required registration, licence or legal opinion is a separate matter for the relevant authority or qualified adviser.
 ### Mission & Vision
 #### Our Mission
-To be the most reliable operations partner for international companies entering Saudi Arabia.
+Give international teams a reliable way to manage work in Saudi Arabia from their first contract onwards.
 #### Our Vision
-A Saudi Arabia where every qualified international company can establish and grow efficiently, compliantly, and confidently.
+Saudi customers know whom to call and international headquarters know what needs their attention.
 ### Our Values
 #### Transparency
-We operate with full visibility. No hidden fees, no surprises, no ambiguity.
+We distinguish our fees from government charges and third-party costs in the proposed scope.
 #### Accountability
-Every engagement is founder-led. We take personal responsibility for your success.
+We agree on a local contact and an escalation route for unresolved issues.
 #### Speed
 Before work starts, we agree on the timeline and identify which steps depend on other tasks or approvals.
 #### Integrity
-We do what we say. Our reputation is our most valuable asset.
+If a decision requires a licensed specialist, we identify the question and coordinate the referral with your approval.
 ### Leadership
 #### Abdulkareem Alrammah
 Founder & CEO
@@ -49,21 +49,25 @@ Deep expertise in Saudi business formation, corporate structuring, and cross-bor
 VP
 BSc in Electrical Engineering & Biomedical Engineering | California State University
 Combines technical rigor with strategic advisory to help international companies establish and scale in Saudi Arabia. Specializes in operational design, process optimization, and building the infrastructure that lets foreign businesses move fast and stay compliant.
-Founder-led support for international companies establishing and operating in Saudi Arabia.
-### Company Milestones
-#### Founder-led model
-Vested KSA is built in Riyadh with a clear mission: to become the most reliable operations partner for international companies entering Saudi Arabia.
-#### Expanded Service Offering
-Grew from company formation into full operational outsourcing, covering HR, finance, legal, workspace, and logistics under one roof.
-#### Reference-grade guidance
-Expanded public resources for international companies evaluating Saudi ownership, MISA licensing, VAT, Zakat, RHQ, vendor registration, and Saudization.
-### Ready to enter Saudi Arabia?
+[Review approvals and due diligence](https://vestedksa.com/ethics)
+### Working with our team
+#### [Saudi market entry](https://vestedksa.com/saudi-market-entry)
+Identify the activity, contracting entity, intended starting date and approvals still needed.
+#### [Supplier qualification](https://vestedksa.com/saudi-supplier-qualification)
+Check the customer’s document list, assign each open item and follow up on queries with your approval.
+#### [Managed operations](https://vestedksa.com/saudi-managed-operations)
+Agree a reporting schedule for recurring work and flag exceptions that need a decision from headquarters.
+### What does your team need in Saudi Arabia?
 [Work with us →](https://vestedksa.com/contact)
 
 ## Public Page Resources
 
 ### Links
 
+- [Review approvals and due diligence](https://vestedksa.com/ethics)
+- [Saudi market entry](https://vestedksa.com/saudi-market-entry)
+- [Supplier qualification](https://vestedksa.com/saudi-supplier-qualification)
+- [Managed operations](https://vestedksa.com/saudi-managed-operations)
 - [Work with us →](https://vestedksa.com/contact)
 
 ## Public Structured Data
@@ -74,7 +78,7 @@ Expanded public resources for international companies evaluating Saudi ownership
 {
   "@context": "https://schema.org",
   "@type": "AboutPage",
-  "name": "About Vested | Operations Partner for International Companies in Saudi Arabia",
+  "name": "About Vested KSA | Our Saudi operations team",
   "url": "https://vestedksa.com/about",
   "description": "Learn about Vested KSA, the market-entry and operations partner helping international companies establish and operate in Saudi Arabia.",
   "inLanguage": "en",

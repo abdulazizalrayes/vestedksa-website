@@ -1,6 +1,6 @@
 ---
 title: "تواصلوا مع فستد السعودية"
-description: "اذكروا الموعد المستهدف وما تبقّى من متطلبات. سنردّ خلال ٢٤ ساعة لتوضيح الخطوة التالية."
+description: "اذكروا الموعد المستهدف وما تبقّى من متطلبات. نسعى إلى إرسال ردّ أولي خلال ٢٤ ساعة."
 canonical: "https://vestedksa.com/ar/contact"
 language: "ar"
 content_signal: "search=yes, ai-input=yes, ai-train=no"
@@ -11,7 +11,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/contact"},{
 ---
 
 # تواصلوا مع فستد السعودية
-> اذكروا الموعد المستهدف وما تبقّى من متطلبات. سنردّ خلال ٢٤ ساعة لتوضيح الخطوة التالية.
+> اذكروا الموعد المستهدف وما تبقّى من متطلبات. نسعى إلى إرسال ردّ أولي خلال ٢٤ ساعة.
 ## Page Metadata
 - Canonical: https://vestedksa.com/ar/contact
 - Language: ar
@@ -21,7 +21,8 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/contact"},{
 - Alternate languages: en (https://vestedksa.com/contact), ar (https://vestedksa.com/ar/contact), zh-Hans (https://vestedksa.com/zh/contact), x-default (https://vestedksa.com/contact)
 ## Main Content
 ## ما الذي تحتاجونه في السعودية؟
-اذكروا الموعد المستهدف وما تبقّى من متطلبات. سنردّ خلال ٢٤ ساعة لتوضيح الخطوة التالية.
+اذكروا الموعد المستهدف وما تبقّى من متطلبات. نسعى إلى إرسال ردّ أولي خلال ٢٤ ساعة.
+تفضّلون البريد الإلكتروني؟ أرسلوا نبذة عن مشروعكم إلى [hello@vestedksa.com](mailto:hello@vestedksa.com)
 ### أرسلوا لنا طلبكم
 ### بيانات التواصل
 [hello@vestedksa.com](mailto:hello@vestedksa.com)
@@ -47,7 +48,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/contact"},{
   "name": "تواصلوا مع فستد السعودية",
   "url": "https://vestedksa.com/ar/contact",
   "inLanguage": "ar",
-  "description": "اذكروا الموعد المستهدف وما تبقّى من متطلبات. سنردّ خلال ٢٤ ساعة لتوضيح الخطوة التالية.",
+  "description": "اذكروا الموعد المستهدف وما تبقّى من متطلبات. نسعى إلى إرسال ردّ أولي خلال ٢٤ ساعة.",
   "publisher": {
     "@id": "https://vestedksa.com/#organization"
   }

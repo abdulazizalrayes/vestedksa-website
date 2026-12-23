@@ -1,6 +1,6 @@
 ---
 title: "联系 Vested KSA"
-description: "请说明计划完成日期和待办事项。我们将在24小时内回复，确认下一步安排。"
+description: "请说明计划完成日期和待办事项。我们争取在24小时内给予初步回复。"
 canonical: "https://vestedksa.com/zh/contact"
 language: "zh-Hans"
 content_signal: "search=yes, ai-input=yes, ai-train=no"
@@ -11,7 +11,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/contact"},{
 ---
 
 # 联系 Vested KSA
-> 请说明计划完成日期和待办事项。我们将在24小时内回复，确认下一步安排。
+> 请说明计划完成日期和待办事项。我们争取在24小时内给予初步回复。
 ## Page Metadata
 - Canonical: https://vestedksa.com/zh/contact
 - Language: zh-Hans
@@ -21,7 +21,8 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/contact"},{
 - Alternate languages: en (https://vestedksa.com/contact), ar (https://vestedksa.com/ar/contact), zh-Hans (https://vestedksa.com/zh/contact), x-default (https://vestedksa.com/contact)
 ## Main Content
 ## 您在沙特需要哪些支持？
-请说明计划完成日期和待办事项。我们将在24小时内回复，确认下一步安排。
+请说明计划完成日期和待办事项。我们争取在24小时内给予初步回复。
+也可将项目需求直接发至 [hello@vestedksa.com](mailto:hello@vestedksa.com)
 ### 提交需求
 ### 联系方式
 [hello@vestedksa.com](mailto:hello@vestedksa.com)
@@ -47,7 +48,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/contact"},{
   "name": "联系 Vested KSA",
   "url": "https://vestedksa.com/zh/contact",
   "inLanguage": "zh-Hans",
-  "description": "请说明计划完成日期和待办事项。我们将在24小时内回复，确认下一步安排。",
+  "description": "请说明计划完成日期和待办事项。我们争取在24小时内给予初步回复。",
   "publisher": {
     "@id": "https://vestedksa.com/#organization"
   }

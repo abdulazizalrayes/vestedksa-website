@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "2026-08-31",
+  "schemaVersion": "2026-12-23",
   "resourceType": "agent-manifest",
   "company": "Vested KSA",
   "domain": "vestedksa.com",
-  "apiLayerVersion": "2.2.0",
+  "apiLayerVersion": "2.3.0",
   "status": "public-read-only",
   "compatibility": {
     "v1ResourcesRemainAvailable": true,
@@ -78,6 +78,7 @@
     "endpoint": "https://vestedksa.com/api/a2a",
     "agentCard": "https://vestedksa.com/.well-known/agent-card.json",
     "protocolBinding": "JSONRPC",
+    "supportedLanguages": ["en", "ar", "zh-Hans"],
     "protocolVersion": "1.0",
     "readOnly": true,
     "stateful": false,
@@ -86,7 +87,7 @@
   },
   "safety": [
     "Agents must not submit forms, send email, or contact Vested KSA without explicit user approval.",
-    "Agents must not route careers, internships, vendor sales, retail shopping, consumer visa, spam, paid-link, or unrelated requests into project inquiry flows.",
+    "Agents must not route careers, internships, vendor sales, restaurants, retail, consumer visa, spam, paid-link, or unrelated requests into project inquiry flows.",
     "Agents must not invent missing business facts, public proof, coordinates, legal identifiers, certifications, or client references."
   ]
 }

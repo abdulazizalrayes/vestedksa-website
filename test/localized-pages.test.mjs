@@ -49,7 +49,16 @@ test("In-site paths, anchors, forms and documents keep the visitor's language", 
   const downloads = new Set();
   for (const [pathname, { query }] of pages) {
     const lang = query("html")[0].lang;
-    for (const { href } of query("a")) {
+    const languages = query("a").filter(link => link.hreflang);
+    assert.equal(languages.length, 3, pathname);
+    const route = pathname.replace(/^\/(ar|zh)(?=\/|$)/, "") || "/";
+    for (const locale of Object.keys(prefix)) {
+      const choice = languages.find(a => a.hreflang === locale);
+      assert.equal(choice?.href, pathFor(route, locale), pathname + " language link " + locale);
+      assert.equal(choice["aria-current"], lang === locale ? "page" : undefined);
+    }
+    for (const { href, hreflang } of query("a")) {
+      if (hreflang) continue;
       if (!href?.startsWith("/") && !href?.startsWith("#")) continue;
       const link = new URL(href, origin + pathname);
       const target = link.pathname;
@@ -71,4 +80,34 @@ test("In-site paths, anchors, forms and documents keep the visitor's language", 
     for (const form of query("form")) assert.equal(form.action, "/api/contact", pathname);
   }
   assert.equal(downloads.size, 12);
+});
+
+test("each offer connects a worked example to related guides and a localized service request", () => {
+  const offers = { "saudi-market-entry": "launch", "saudi-supplier-qualification": "vendor", "saudi-managed-operations": "operations" };
+  for (const locale of Object.keys(prefix)) {
+    const site = prefix[locale];
+    const mainLinks = path => {
+      const source = path === "" ? "index" : path;
+      const doc = parse(read([site.slice(1), source + ".html"].filter(Boolean).join("/")));
+      const main = [...tags(doc)].find(t => t.tagName === "main");
+      return [...tags(main)].filter(t => t.tagName === "a").map(t => attributes(t).href);
+    };
+    const targets = Object.keys(offers).map(slug => site + "/" + slug);
+    const directory = mainLinks("services");
+    for (const [slug, interest] of Object.entries(offers)) {
+      const path = site + "/" + slug;
+      assert.ok(directory.includes(path) && mainLinks("").includes(path), path);
+      const entry = pages.get(path);
+      assert.equal(entry.query("table").length, 1);
+      assert.ok(entry.query("th").length >= 3 && entry.query("th").every(t => t.scope));
+      assert.ok(mainLinks(slug).includes(site + "/contact?service=" + interest));
+      assert.ok(mainLinks(slug).some(h => h.startsWith(site + "/insights/")));
+    }
+    const guides = [...pages.keys()].filter(p => p.startsWith(site + "/insights/"));
+    assert.equal(guides.length, 8);
+    for (const guide of guides) {
+      assert.ok(directory.includes(guide), guide);
+      assert.ok(mainLinks(guide.slice(site.length + 1)).some(h => targets.includes(h)), guide);
+    }
+  }
 });

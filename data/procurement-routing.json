@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "2026-06-29",
+  "schemaVersion": "2026-12-23",
   "resourceType": "procurement-agent-routing",
   "company": "Vested KSA",
   "purpose": "Help procurement, sourcing, and market-entry agents decide whether a request should become a Vested KSA project inquiry.",
@@ -54,7 +54,7 @@
     },
     {
       "id": "generic-supplier-listing",
-      "description": "Generic supplier directory, retail, consumer shopping, or non-market-entry procurement requests.",
+      "description": "Generic supplier directory, restaurant, retail, consumer shopping, or non-market-entry procurement requests.",
       "route": "do_not_use_project_inquiry"
     }
   ],

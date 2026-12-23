@@ -63,6 +63,69 @@ export const MARKDOWN_ROUTES = [
     "canonical": "https://vestedksa.com/zh/services"
   },
   {
+    "path": "/saudi-market-entry",
+    "sidecar": "/markdown/saudi-market-entry.md",
+    "direct": "/saudi-market-entry.md",
+    "language": "en",
+    "canonical": "https://vestedksa.com/saudi-market-entry"
+  },
+  {
+    "path": "/ar/saudi-market-entry",
+    "sidecar": "/markdown/ar/saudi-market-entry.md",
+    "direct": "/ar/saudi-market-entry.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/saudi-market-entry"
+  },
+  {
+    "path": "/zh/saudi-market-entry",
+    "sidecar": "/markdown/zh/saudi-market-entry.md",
+    "direct": "/zh/saudi-market-entry.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/saudi-market-entry"
+  },
+  {
+    "path": "/saudi-supplier-qualification",
+    "sidecar": "/markdown/saudi-supplier-qualification.md",
+    "direct": "/saudi-supplier-qualification.md",
+    "language": "en",
+    "canonical": "https://vestedksa.com/saudi-supplier-qualification"
+  },
+  {
+    "path": "/ar/saudi-supplier-qualification",
+    "sidecar": "/markdown/ar/saudi-supplier-qualification.md",
+    "direct": "/ar/saudi-supplier-qualification.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/saudi-supplier-qualification"
+  },
+  {
+    "path": "/zh/saudi-supplier-qualification",
+    "sidecar": "/markdown/zh/saudi-supplier-qualification.md",
+    "direct": "/zh/saudi-supplier-qualification.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/saudi-supplier-qualification"
+  },
+  {
+    "path": "/saudi-managed-operations",
+    "sidecar": "/markdown/saudi-managed-operations.md",
+    "direct": "/saudi-managed-operations.md",
+    "language": "en",
+    "canonical": "https://vestedksa.com/saudi-managed-operations"
+  },
+  {
+    "path": "/ar/saudi-managed-operations",
+    "sidecar": "/markdown/ar/saudi-managed-operations.md",
+    "direct": "/ar/saudi-managed-operations.md",
+    "language": "ar",
+    "canonical": "https://vestedksa.com/ar/saudi-managed-operations"
+  },
+  {
+    "path": "/zh/saudi-managed-operations",
+    "sidecar": "/markdown/zh/saudi-managed-operations.md",
+    "direct": "/zh/saudi-managed-operations.md",
+    "language": "zh-Hans",
+    "canonical": "https://vestedksa.com/zh/saudi-managed-operations"
+  },
+  {
     "path": "/why-saudi",
     "sidecar": "/markdown/why-saudi.md",
     "direct": "/why-saudi.md",

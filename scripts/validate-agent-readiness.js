@@ -50,6 +50,7 @@ const requiredFiles = [
   "scripts/validate-live-agent-surface.mjs",
   "scripts/validate-markdown-layer.mjs",
   "test/markdown-layer.test.mjs",
+  "test/agent-qualification.test.mjs",
   "analytics-loader.js",
   "robots.txt",
   "sitemap.xml",
@@ -328,7 +329,37 @@ for (const skill of [
 ]) {
   if (!agentCard.skills?.some((entry) => entry.id === skill)) fail(`agent-card.json missing A2A skill ${skill}`);
 }
-ok("agent card lists supported interfaces");
+const agentContract = JSON.parse(read("data/agent-concierge.json"));
+const answerLibrary = JSON.parse(read("data/answer-engine.json"));
+const languages = { en: "/", ar: "/ar/", "zh-Hans": "/zh/" };
+for (const [language, prefix] of Object.entries(languages)) {
+  for (const declared of [agentCard.supportedLanguages, agentContract.protocol.responseLanguages, answerLibrary.languages]) {
+    if (!declared?.includes(language)) fail("Missing language " + language);
+  }
+  for (const answer of answerLibrary.answerBlocks) {
+    const version = language === "en" ? answer : answer.translations?.[language];
+    if (!version?.question || !version.shortAnswer || !version.sources?.length) {
+      fail("Incomplete localized answer " + answer.id + " " + language);
+      continue;
+    }
+    let local = false;
+    for (const source of version.sources) {
+      const url = new URL(source);
+      if (url.hostname !== "vestedksa.com") continue;
+      local = true;
+      const wrongLocale = language === "en" ? /^\/(ar|zh)\//.test(url.pathname) : !url.pathname.startsWith(prefix);
+      if (wrongLocale || !fs.existsSync(path.join(root, url.pathname + ".html"))) {
+        fail("Invalid " + language + " answer citation " + source);
+      }
+    }
+    if (!local) fail("Missing localized Vested citation for " + answer.id);
+  }
+}
+for (const file of ["llms.txt", "llms-full.txt", "llms-full.md", "service-pages.json", "data/answer-engine.json",
+  ".well-known/agent-skills/index.json", ".well-known/agent-skills/saudi-market-entry-guidance.md"]) {
+  if (/MISA licensing/i.test(read(file))) fail("Update investment registration terminology in " + file);
+}
+ok("Agent card, response languages and localized answer sources checked");
 
 const mcpCard = JSON.parse(read(".well-known/mcp/server-card.json"));
 if (mcpCard.protocolVersion !== "2025-11-25") {
@@ -363,7 +394,7 @@ const analyticsLoader = read("analytics-loader.js");
   if (!analyticsLoader.includes(identifier)) fail(`analytics-loader.js missing ${identifier}`);
 });
 for (const file of [...htmlFiles, "ar/index.html", "zh/index.html", ...insightHtmlFiles]) {
-  if (!read(file).includes('<script src="/analytics-loader.js?v=20260822-3"></script>')) {
+  if (!read(file).includes('<script src="/analytics-loader.js?v=20261223-1"></script>')) {
     fail(`${file} missing shared analytics loader`);
   }
   if (["googletagmanager.com/gtag", "googletagmanager.com/gtm", "googletagmanager.com/ns.html"].some((value) => read(file).includes(value))) {
@@ -465,7 +496,7 @@ function callMcp(payload, headers = {}) {
     req.url = "/api/mcp";
     req.headers = {
       "content-type": "application/json",
-      "user-agent": "agent-readiness-validator",
+      "user-agent": "Vested-Validation/1.0",
       ...headers,
     };
     req.destroy = reject;
@@ -624,7 +655,19 @@ async function validateMcpRuntime() {
     fail("MCP match_procurement_scope does not route Saudi vendor-registration requests correctly");
   }
 
-  ok("MCP runtime tools route and read safely");
+  for (const kind of ["tools", "resources"]) {
+    const listing = await callMcp({ jsonrpc: "2.0", id: 6, method: kind + "/list", params: {} });
+    const names = listing.body?.result?.[kind]?.map(entry => entry.name) || [];
+    if (names.length !== mcpCard[kind].length || !mcpCard[kind].every(name => names.includes(name))) {
+      fail("MCP public card differs from the runtime " + kind);
+    }
+  }
+  const manifest = await callMcp({ jsonrpc: "2.0", id: 7, method: "resources/read",
+    params: { uri: "vestedksa://public/markdown-manifest" } });
+  if (manifest.body?.result?.contents?.[0]?.text !== JSON.stringify(JSON.parse(read("markdown/manifest.json")), null, 2)) {
+    fail("MCP Markdown manifest differs from the public manifest");
+  }
+  ok("MCP resources, tools and manifest match the public contract");
 }
 
 function callA2a(payload, headers = {}) {
@@ -636,7 +679,7 @@ function callA2a(payload, headers = {}) {
     req.headers = {
       "content-type": "application/json",
       "a2a-version": "1.0",
-      "user-agent": "agent-readiness-validator",
+      "user-agent": "Vested-Validation/1.0",
       ...headers,
     };
     req.destroy = reject;
@@ -708,7 +751,17 @@ async function validateA2aRuntime() {
   if (nonFitData?.fit?.classification !== "not_fit" || nonFitData?.inquiry?.prepared !== false) {
     fail("A2A Agent Concierge did not route a vendor pitch away from project inquiry");
   }
-  ok("A2A runtime is protocol-correct, grounded, transaction-stateless, bilingual, privately demand-sanitized, and non-submitting");
+  for (const skill of agentCard.skills) {
+    for (const text of skill.examples || []) {
+      const sample = await callA2a({ jsonrpc: "2.0", id: 3, method: "SendMessage", params: {
+        message: { messageId: "validation", role: "ROLE_USER", parts: [{ text }] },
+        configuration: { acceptedOutputModes: ["application/json"] },
+      } });
+      const answer = sample.body?.result?.message?.parts?.[0]?.data;
+      if (answer?.skillId !== skill.id || answer.inquiry.contactActionPerformed) fail("A2A example does not match " + skill.id);
+    }
+  }
+  ok("A2A public examples, non-fit routing and read-only responses checked");
 }
 
 validateMcpRuntime()

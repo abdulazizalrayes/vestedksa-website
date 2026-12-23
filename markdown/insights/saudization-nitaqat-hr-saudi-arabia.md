@@ -22,7 +22,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/insights/sa
 ## Main Content
 ## Saudization and Nitaqat for International Companies
 Saudi workforce compliance should be planned before the first wave of hiring. Nitaqat status can affect visas, work permits, employee transfers, and the practical ability to scale a local team.
-Published June 6, 2026 by Vested KSA
+Published June 6, 2026 by Vested KSA · Updated December 23, 2026
 ### What Nitaqat is
 Qiwa describes Nitaqat as a nationalization program from the Ministry of Human Resources that requires establishments operating in Saudi Arabia to hire a certain number of Saudi nationals. Qiwa explains that classification depends on nationalization percentage, industry, and establishment size.
 ### Why it matters operationally
@@ -39,9 +39,12 @@ Nitaqat affects which employment services an establishment can use. Under the Mi
 International companies often underestimate the time required to recruit Saudi talent, hire too many non-Saudi roles before checking Nitaqat impact, treat payroll as separate from compliance, or lack one owner for Qiwa, contracts, GOSI, and employee records.
 ### Vested KSA view
 A Saudi HR plan should connect business needs and regulatory readiness. Start with the work to be done, decide which roles should be Saudi from day one, then build contracts, payroll, Qiwa administration, and management reporting around that plan.
+### What to prepare next
+Before confirming a start date, have the HR lead check the establishment’s current status and the proposed role. Flag unresolved items for approval before the payroll cutoff.
+[See how local operations are managed](https://vestedksa.com/saudi-managed-operations)
 ### Official sources
 - [Qiwa - What is Nitaqat and how is it calculated?](https://www.qiwa.sa/en/business-owners/manage-establishment/what-nitaqat-and-how-it-calculated)
-- [Qiwa - Nitaqat Calculator](https://www.qiwa.sa/en/tools-and-calculators/nitaqat-calculator)
+- [Ministry of Human Resources and Social Development | Nitaqat calculator](https://www.hrsd.gov.sa/en/ministry-services/services/%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9-%D9%86%D8%B7%D8%A7%D9%82%D8%A7%D8%AA)
 - [Ministry of Human Resources and Social Development | Nitaqat guide (Arabic PDF)](https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-alajray-y-ntaqat-almtwr-alnskht-2026.pdf#page=11)
 This guide is general information, not legal advice. Nitaqat requirements vary by activity and workforce size; verify current requirements in Qiwa or with qualified HR/legal advisers.
 Need a Saudi workforce readiness plan?
@@ -52,8 +55,9 @@ Need a Saudi workforce readiness plan?
 
 ### Links
 
+- [See how local operations are managed](https://vestedksa.com/saudi-managed-operations)
 - [Qiwa - What is Nitaqat and how is it calculated?](https://www.qiwa.sa/en/business-owners/manage-establishment/what-nitaqat-and-how-it-calculated)
-- [Qiwa - Nitaqat Calculator](https://www.qiwa.sa/en/tools-and-calculators/nitaqat-calculator)
+- [Ministry of Human Resources and Social Development | Nitaqat calculator](https://www.hrsd.gov.sa/en/ministry-services/services/%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9-%D9%86%D8%B7%D8%A7%D9%82%D8%A7%D8%AA)
 - [Ministry of Human Resources and Social Development | Nitaqat guide (Arabic PDF)](https://www.hrsd.gov.sa/sites/default/files/2026-01/aldlyl-alajray-y-ntaqat-almtwr-alnskht-2026.pdf#page=11)
 - [Download the Saudi market-entry checklist](https://vestedksa.com/ksa-entry-checklist.txt)
 - [Discuss these requirements](https://vestedksa.com/contact?service=hr)
@@ -79,7 +83,7 @@ Need a Saudi workforce readiness plan?
     "name": "Vested KSA",
     "url": "https://vestedksa.com"
   },
-  "dateModified": "2026-06-06",
+  "dateModified": "2026-12-23",
   "headline": "Saudization and Nitaqat for International Companies",
   "mainEntityOfPage": "https://vestedksa.com/insights/saudization-nitaqat-hr-saudi-arabia"
 }

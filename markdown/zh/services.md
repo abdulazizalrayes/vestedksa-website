@@ -1,5 +1,5 @@
 ---
-title: "服务 | Vested KSA"
+title: "沙特公司设立、供应商资质预审与本地运营 | Vested KSA"
 description: "了解 Vested KSA 在沙特提供的公司设立、投资部（MISA）投资登记、人力资源、财务、法律事务协调和供应商注册服务。"
 canonical: "https://vestedksa.com/zh/services"
 language: "zh-Hans"
@@ -10,7 +10,7 @@ direct_markdown: "/zh/services.md"
 alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},{"hreflang":"ar","href":"https://vestedksa.com/ar/services"},{"hreflang":"zh-Hans","href":"https://vestedksa.com/zh/services"},{"hreflang":"x-default","href":"https://vestedksa.com/services"}]
 ---
 
-# 服务 | Vested KSA
+# 沙特公司设立、供应商资质预审与本地运营 | Vested KSA
 > 了解 Vested KSA 在沙特提供的公司设立、投资部（MISA）投资登记、人力资源、财务、法律事务协调和供应商注册服务。
 ## Page Metadata
 - Canonical: https://vestedksa.com/zh/services
@@ -21,20 +21,20 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 - Alternate languages: en (https://vestedksa.com/services), ar (https://vestedksa.com/ar/services), zh-Hans (https://vestedksa.com/zh/services), x-default (https://vestedksa.com/services)
 ## Main Content
 ## 我们的服务
-我们在沙特当地为国际企业提供设立、招聘和日常运营支持。
-- [公司设立与筹备](#formation)
-- [运营事务全面外包](#operations)
-- [人员与人力资源](#hr)
-- [会计与财务](#finance)
-- [法律事务与合规协调](#legal)
-- [办公场所与设施](#workspace)
-- [配套与物流服务](#logistics)
-- [供应商注册与市场准入](#vendor)
-我们负责您在沙特的行政事务，从公司设立、招聘到发票核对和当地跟进。您可以先委托一项工作，也可以约定长期支持。
-我们会按您的需求安排服务。您可以通过 Vested 组建专属的内部团队，也可以按需使用各项服务。您选择合作方式，我们负责执行。
-#### 我们如何比较供应商
+我们协助国际企业在沙特设立公司、对接采购方并管理本地运营。
+- [公司设立与筹备](https://vestedksa.com/zh/services#formation)
+- [运营事务全面外包](https://vestedksa.com/zh/services#operations)
+- [人员与人力资源](https://vestedksa.com/zh/services#hr)
+- [会计与财务](https://vestedksa.com/zh/services#finance)
+- [法律事务与合规协调](https://vestedksa.com/zh/services#legal)
+- [办公场所与设施](https://vestedksa.com/zh/services#workspace)
+- [配套与物流服务](https://vestedksa.com/zh/services#logistics)
+- [供应商注册与市场准入](https://vestedksa.com/zh/services#vendor)
+请先确定最近一项需要兑现的承诺。项目进场、投标截止和首次发薪，各自所需的文件和审批都不同。
+[沙特市场进入](https://vestedksa.com/zh/saudi-market-entry) · [供应商资质预审](https://vestedksa.com/zh/saudi-supplier-qualification) · [本地运营托管](https://vestedksa.com/zh/saudi-managed-operations)
+### 我们如何比较供应商
 我们按相同的工作范围、交付日期和审批标准比较当地供应商。
-从办公室租赁和员工住宿，到法律服务、保险和政府手续，我们协助筛选供应商。我们明确工作范围，收集口径一致的报价，并保留清晰的审批记录，供您决策。
+例如，比较办公室租赁报价时，我们将租金与装修费、维护费和押金分开列示。您可以看出哪些费用需定期支付、各份报价遗漏了什么，以及由谁审批。
 ### 公司设立与筹备
 #### 服务内容
 我们协助比较在沙特设立公司、开设分支机构及在允许的情况下设立代表处等方案。我们协调办理沙特投资部（MISA）投资登记、商业登记（CR）、设立文件、商会注册以及必要的市政或行业许可。
@@ -43,6 +43,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 办理时间取决于经营活动、材料、审批和银行手续
 #### 服务范围
 我们审核拟开展的业务，确定登记路径，并准备投资部和商业登记材料。我们与具备资质的法律顾问协调准备公司章程或设立协议，跟进商会和市政要求及已提交的申请，留存文件副本，并编制设立后的待办清单。
+[投资登记与商业注册](https://vestedksa.com/zh/insights/misa-licensing-commercial-registration-saudi-arabia) · [外资持股规定](https://vestedksa.com/zh/insights/foreign-ownership-saudi-arabia)
 [咨询这项服务 →](https://vestedksa.com/zh/contact?service=formation)
 ### 运营事务全面外包
 #### 服务内容
@@ -51,6 +52,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 您的团队可以专注服务客户，由我们承担双方约定的供应商比选、文件跟进及当地报告等工作。
 #### 合作方式
 双方约定当地联系人、审核周期和审批权限。我们汇报未完成事项，并将需要决策的问题提交您的团队。
+[从公司设立到日常运营](https://vestedksa.com/zh/insights/ksa-market-entry-guide-2026)
 [咨询这项服务 →](https://vestedksa.com/zh/contact?service=operations)
 ### 人员与人力资源
 #### 服务内容
@@ -58,6 +60,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 #### 对您的帮助
 我们指出员工档案中的缺漏，并与您的人力资源团队协调跟进。需要法律解释的问题交由具备资质的法律顾问处理。
 **合规核查** 我们跟踪适用的沙特用工本地化目标、Nitaqat 分级情况、工资保护系统（WPS）记录和劳动用工要求的变化。
+[沙特化与 Nitaqat](https://vestedksa.com/zh/insights/saudization-nitaqat-hr-saudi-arabia)
 [咨询这项服务 →](https://vestedksa.com/zh/contact?service=hr)
 ### 会计与财务
 #### 服务内容
@@ -66,6 +69,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 我们按贵企业适用的财务报告框架整理记录，适用时采用沙特审计与会计师组织（SOCPA）认可的国际财务报告准则（IFRS）。所需审计证据由您的审计师确定。
 #### 报告安排
 我们与您约定月度财务报表、季度复核和年终审计资料的时间表，按需整理申报记录并跟进沙特天课、税务和海关总局（ZATCA）的相关事项。
+[增值税与天课](https://vestedksa.com/zh/insights/vat-zakat-saudi-arabia) · [电子发票管控](https://vestedksa.com/zh/insights/saudi-e-invoicing-operating-controls)
 [咨询这项服务 →](https://vestedksa.com/zh/contact?service=finance)
 ### 法律事务与合规协调
 #### 服务内容
@@ -74,12 +78,14 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 双方明确每一步的审批人。我们记录已提交的文件，并标明需要您批准的事项。
 #### 专业合作方
 法律咨询和正式意见由具备相应资质的专业人士提供。是否颁发许可或批准申请由主管部门决定。
+[地区总部要求](https://vestedksa.com/zh/insights/regional-headquarters-rhq-saudi-arabia)
 [咨询这项服务 →](https://vestedksa.com/zh/contact?service=legal)
 ### 办公场所与设施
 #### 服务内容
 我们协助寻找和选择办公场所，安排装修、家具和信息技术基础设施，协调前台及行政人员配置、设施维护与管理、高管住宿、机场接送和交通。
 #### 灵活安排
 从服务式办公室到按需定制装修，我们根据您的业务阶段和预算匹配办公场所。无论是扩展规模还是首次在沙特设点，我们都可以协助选址和管理。
+[沙特市场进入](https://vestedksa.com/zh/saudi-market-entry)
 [咨询这项服务 →](https://vestedksa.com/zh/contact?service=workspace)
 ### 配套与物流服务
 #### 办公室与设施管理
@@ -92,6 +98,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 我们核实相关行业登记要求，协调准备证明材料，并跟进申请直至主管部门作出决定。
 #### 其他支持
 我们协调翻译、文件认证、本地化用工与 Nitaqat 复核、医疗险、车险、财产险以及银行开户。其他运营需求由双方事先商定工作范围。
+[本地运营托管](https://vestedksa.com/zh/saudi-managed-operations)
 [咨询这项服务 →](https://vestedksa.com/zh/contact?service=logistics)
 ### 供应商注册与市场准入
 #### 服务内容
@@ -102,14 +109,15 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 银行证明函中的公司名称与登记名称不一致，可能导致申请延误。我们会指出差异，并明确每项更正的具体负责人。
 #### 政府采购
 我们协助准备在政府采购平台 Etimad 注册所需的材料，核查财政部或其他公共采购方的要求，并列出需要相关采购团队确认的资格问题。
+[各采购方的供应商注册流程](https://vestedksa.com/zh/insights/saudi-vendor-registration-aramco-pif)
 [咨询这项服务 →](https://vestedksa.com/zh/contact?service=vendor)
 ### 合作流程
-##### 初步沟通
-我们与您直接沟通，了解业务、目标、时间安排和具体需求。
-##### 定制方案
-我们根据您的需求提出服务方案，列明工作范围、交付成果、价格及交付时间。
-##### 启动执行
-我们负责执行，由专人对接，定期向您说明工作进展，让您专注于主营业务。
+#### 初步沟通
+请说明业务范围、在沙特的现有安排和最近的截止日期。
+#### 定制方案
+我们列明任务、交付内容、服务费和所需审批，并标出取决于第三方的费用，供您审核。
+#### 启动执行
+双方确定由谁在当地跟进，以及哪些事项需要如何提交给您审批。
 ### 一起明确您在沙特的运营需求。
 [获取定制方案 →](https://vestedksa.com/zh/contact)
 如有疑问，请发邮件至 [hello@vestedksa.com](mailto:hello@vestedksa.com)
@@ -118,13 +126,32 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 
 ### Links
 
+- [公司设立与筹备](https://vestedksa.com/zh/services#formation)
+- [运营事务全面外包](https://vestedksa.com/zh/services#operations)
+- [人员与人力资源](https://vestedksa.com/zh/services#hr)
+- [会计与财务](https://vestedksa.com/zh/services#finance)
+- [法律事务与合规协调](https://vestedksa.com/zh/services#legal)
+- [办公场所与设施](https://vestedksa.com/zh/services#workspace)
+- [配套与物流服务](https://vestedksa.com/zh/services#logistics)
+- [供应商注册与市场准入](https://vestedksa.com/zh/services#vendor)
+- [沙特市场进入](https://vestedksa.com/zh/saudi-market-entry)
+- [供应商资质预审](https://vestedksa.com/zh/saudi-supplier-qualification)
+- [本地运营托管](https://vestedksa.com/zh/saudi-managed-operations)
+- [投资登记与商业注册](https://vestedksa.com/zh/insights/misa-licensing-commercial-registration-saudi-arabia)
+- [外资持股规定](https://vestedksa.com/zh/insights/foreign-ownership-saudi-arabia)
 - [咨询这项服务 →](https://vestedksa.com/zh/contact?service=formation)
+- [从公司设立到日常运营](https://vestedksa.com/zh/insights/ksa-market-entry-guide-2026)
 - [咨询这项服务 →](https://vestedksa.com/zh/contact?service=operations)
+- [沙特化与 Nitaqat](https://vestedksa.com/zh/insights/saudization-nitaqat-hr-saudi-arabia)
 - [咨询这项服务 →](https://vestedksa.com/zh/contact?service=hr)
+- [增值税与天课](https://vestedksa.com/zh/insights/vat-zakat-saudi-arabia)
+- [电子发票管控](https://vestedksa.com/zh/insights/saudi-e-invoicing-operating-controls)
 - [咨询这项服务 →](https://vestedksa.com/zh/contact?service=finance)
+- [地区总部要求](https://vestedksa.com/zh/insights/regional-headquarters-rhq-saudi-arabia)
 - [咨询这项服务 →](https://vestedksa.com/zh/contact?service=legal)
 - [咨询这项服务 →](https://vestedksa.com/zh/contact?service=workspace)
 - [咨询这项服务 →](https://vestedksa.com/zh/contact?service=logistics)
+- [各采购方的供应商注册流程](https://vestedksa.com/zh/insights/saudi-vendor-registration-aramco-pif)
 - [咨询这项服务 →](https://vestedksa.com/zh/contact?service=vendor)
 - [获取定制方案 →](https://vestedksa.com/zh/contact)
 - [hello@vestedksa.com](mailto:hello@vestedksa.com)
@@ -137,7 +164,7 @@ alternate_languages: [{"hreflang":"en","href":"https://vestedksa.com/services"},
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "服务 | Vested KSA",
+  "name": "沙特公司设立、供应商资质预审与本地运营 | Vested KSA",
   "url": "https://vestedksa.com/zh/services",
   "description": "了解 Vested KSA 在沙特提供的公司设立、投资部（MISA）投资登记、人力资源、财务、法律事务协调和供应商注册服务。",
   "inLanguage": "zh-Hans",

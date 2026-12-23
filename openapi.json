@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Vested KSA Public Agent API",
-    "version": "2.2.0",
+    "version": "2.3.0",
     "description": "Public read-only data, A2A Agent Concierge, answer-engine resources, analytics taxonomy, schema versioning, MCP, and approved contact documentation for Vested KSA. Vested KSA is a Saudi market-entry and operations partner for international companies."
   },
   "servers": [
@@ -290,6 +290,11 @@
                       "metadata": {
                         "type": "object",
                         "properties": {
+                          "language": {
+                            "type": "string",
+                            "description": "Optional response language. Chinese aliases normalize to zh-Hans.",
+                            "enum": ["en", "ar", "zh-Hans", "zh", "zh-CN"]
+                          },
                           "skillId": {
                             "type": "string",
                             "enum": [
@@ -337,7 +342,10 @@
         "operationId": "getMcpMetadata",
         "responses": {
           "200": {
-            "description": "MCP endpoint metadata"
+            "description": "MCP endpoint metadata for ordinary discovery GET requests"
+          },
+          "405": {
+            "description": "Streaming GET is unavailable. Use JSON-RPC POST for MCP requests."
           }
         }
       },

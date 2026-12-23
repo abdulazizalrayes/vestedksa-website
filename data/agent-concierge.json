@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "2026-09-08",
+  "schemaVersion": "2026-12-23",
   "resourceType": "agent-concierge-contract",
   "company": "Vested KSA",
   "name": "Vested KSA Agent Concierge",
-  "description": "A bilingual English and Arabic public, read-only advisory agent for Saudi market-entry fit, Vested KSA services, operating-readiness briefs, procurement readiness, and inquiry preparation.",
+  "description": "Read-only guidance in English, Arabic and Simplified Chinese for Saudi market entry, supplier qualification and managed operations.",
   "status": "production-pilot",
   "protocol": {
     "name": "A2A",
@@ -17,10 +17,15 @@
     ],
     "outputModes": [
       "text/plain",
+      "text/markdown",
       "application/json"
     ],
-    "responseLanguages": ["en", "ar"],
-    "languageSelection": "Explicit metadata.language when it is en or ar; otherwise deterministic script detection with English as the conservative fallback."
+    "responseLanguages": [
+      "en",
+      "ar",
+      "zh-Hans"
+    ],
+    "languageSelection": "Use metadata.language with en, ar or zh-Hans. The aliases zh and zh-CN select zh-Hans. If omitted, the script is detected with English as fallback."
   },
   "skills": [
     {
@@ -92,14 +97,36 @@
     "automaticallyRetrainsPublicAgent": false,
     "publiclyAccessible": false,
     "eligibleTraffic": "Confirmed good-fit client or potential-client questions and successful good-fit contact inquiries only.",
-    "excludedTraffic": ["ambiguous supplier intent", "sensitive or confidential context", "careers", "internships", "training", "vendor pitches", "spam", "suspected prompt injection", "synthetic validation"],
-    "storedContent": "Sanitized question, deterministic agent reply, approved demand attributes, fit and answer-adequacy metadata.",
-    "neverStored": ["raw conversation", "names", "email addresses", "telephone numbers", "source identifiers", "IP addresses", "confidential attachments"],
+    "excludedTraffic": [
+      "ambiguous supplier intent",
+      "sensitive or confidential context",
+      "careers",
+      "internships",
+      "training",
+      "vendor pitches",
+      "spam",
+      "suspected prompt injection",
+      "synthetic validation",
+      "public reference questions",
+      "early research without a timeline",
+      "restaurant and retail projects",
+      "location without business intent"
+    ],
+    "storedContent": "Sanitized questions and replies with approved demand attributes. Chinese or mixed Han text is represented by approved topic labels only. General guidance is marked partial.",
+    "neverStored": [
+      "raw conversation",
+      "names",
+      "email addresses",
+      "telephone numbers",
+      "source identifiers",
+      "IP addresses",
+      "confidential attachments"
+    ],
     "ownerApprovalRequiredForChanges": true
   },
   "contentSignal": "search=yes, ai-input=yes, ai-train=no",
   "sourcePolicy": [
-    "Use only verified Vested KSA public data and cited public guides.",
+    "Use verified Vested KSA public data, localized guides and official regulator sources listed in the answer library.",
     "Do not invent legal identifiers, licenses, certifications, coordinates, clients, testimonials, case studies, approvals, outcomes, or timelines.",
     "For regulated matters, identify dependencies and verification questions rather than asserting eligibility or providing legal or tax advice."
   ]

@@ -18,10 +18,10 @@ Never reuse this store, its environment variables, reports or records for anothe
 
 ## Architecture
 
-The existing deterministic A2A endpoint remains the public conversation layer. It answers in English or Arabic and remains read-only. After it prepares the response, a separate capture path:
+The existing deterministic A2A endpoint remains the public conversation layer. It answers in English, Arabic and Simplified Chinese and remains read-only. After it prepares the response, a separate capture path:
 
 1. Classifies the request as genuine demand, synthetic, non-fit or suspected abuse.
-2. Rejects careers, internships, training, inbound supplier pitches, ambiguous supplier intent, spam, unrelated traffic and prompt injection from learning. Only confirmed good-fit client demand is eligible.
+2. Rejects careers, internships, training, inbound supplier pitches, ambiguous supplier intent, restaurant and retail projects, generic reference questions, early research without a timeline, spam, unrelated traffic and prompt injection from learning. Only confirmed good-fit client demand is eligible.
 3. Removes direct names, email addresses, telephone numbers, identifiers and non-Vested URLs.
 4. Extracts only approved demand attributes.
 5. Writes one immutable JSON event to a private Vested-only Vercel Blob store.
@@ -39,15 +39,15 @@ The production store is Vercel Private Blob within the existing Vested Vercel pr
 
 For eligible activity only:
 
-- Sanitized question.
-- Sanitized deterministic agent reply, when the source is A2A.
-- English or Arabic language.
+- Sanitized question. Chinese and mixed Han input is represented by fixed topic labels only.
+- Sanitized deterministic agent reply for A2A, omitted for Chinese or mixed Han content.
+- Language code `en`, `ar` or `zh-Hans`.
 - Fit, route and selected skill.
 - Matched Vested services and demand topics.
 - Allowlisted public platforms or buyer entities such as MISA, Qiwa, GOSI, ZATCA, Aramco and PIF.
 - Broad geography and sector.
 - Contextual team-size or timeline quantities.
-- Answer adequacy: answered, partial or unanswered.
+- Answer adequacy is partial for general guidance and unanswered for contact submissions. A relevant question alone cannot establish a qualified sales opportunity.
 - Record timestamp, deterministic duplicate key and retention deadline.
 
 Never stored:
@@ -156,7 +156,7 @@ After seven complete days:
 
 1. Confirm capture volume is within free Blob operations.
 2. Inspect exclusions for false positives without restoring raw traffic.
-3. Review every partial or unanswered client question in English and Arabic.
+3. Review every partial or unanswered client question in English, Arabic and Simplified Chinese using the available evidence.
 4. Compare recurring demand with GA4, Search Console and qualified inquiry evidence.
 5. Record owner feedback by record ID.
 6. Approve, reject or defer each proposed FAQ, service, sales or awareness improvement.
