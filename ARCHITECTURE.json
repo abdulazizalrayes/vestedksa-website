@@ -1361,7 +1361,7 @@
       "layer": "edge",
       "name": "Vercel edge",
       "kind": "infrastructure",
-      "description": "Applies redirects, rewrites, security headers, caching, dispatch, platform DDoS mitigation, and the Vested agent POST rate limit."
+      "description": "Six Vercel project rules send HTTPS www home, legacy HTML, trailing slash, blog and cookie paths directly to the apex canonical URL before cleanUrls runs. The domain stays attached with its blanket redirect unset. The deployment handles remaining www paths. HTTP upgrades to HTTPS first. Applies redirects, rewrites, security headers, caching, dispatch, platform DDoS mitigation, and the Vested agent POST rate limit."
     },
     {
       "id": "accept-middleware",
