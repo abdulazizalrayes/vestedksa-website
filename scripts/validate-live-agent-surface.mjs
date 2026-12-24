@@ -388,6 +388,41 @@ for (const pathname of [
   if (response) await response.arrayBuffer();
 }
 
+// Check the first response. Following redirects would hide an extra hop.
+if (BASE_URL === "https://vestedksa.com") {
+  const redirects = [
+    ["/", "/"],
+    ["/index.html", "/"],
+    ["/ar/index.html", "/ar"],
+    ["/zh/index.html", "/zh"],
+    ["/ar/", "/ar"],
+    ["/zh/saudi-market-entry/", "/zh/saudi-market-entry"],
+    ["/services.html", "/services"],
+    ["/ar/saudi-supplier-qualification.html", "/ar/saudi-supplier-qualification"],
+    ["/zh/saudi-managed-operations.html", "/zh/saudi-managed-operations"],
+    ["/insights/ksa-market-entry-guide-2026.html", "/insights/ksa-market-entry-guide-2026"],
+    ["/contact.html?service=operations", "/contact?service=operations"],
+    ["/contact?service=vendor", "/contact?service=vendor"],
+    ["/blog", "/insights"],
+    ["/cookies", "/privacy"],
+  ];
+  for (const [source, target] of redirects) {
+    try {
+      const response = await fetch("https://www.vestedksa.com" + source, {
+        headers: { "User-Agent": "Vested-Validation/1.0" },
+        redirect: "manual",
+        signal: AbortSignal.timeout(15000),
+      });
+      if (response.status !== 308 || response.headers.get("location") !== BASE_URL + target) {
+        fail("www" + source + " must redirect directly to " + BASE_URL + target);
+      }
+      await response.arrayBuffer();
+    } catch (error) {
+      fail("www" + source + " redirect check failed (" + error.message + ")");
+    }
+  }
+}
+
 if (failures.length) {
   console.error(failures.map((message) => `FAIL: ${message}`).join("\n"));
   process.exit(1);
